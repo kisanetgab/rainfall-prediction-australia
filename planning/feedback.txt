@@ -1,0 +1,5 @@
+- on the whole this seems like a reasonable project idea, with clearly thought out impacts
+
+- experimentally, it looks very similar to lab 4; this isn't bad, but it does mean that you've (hopefully) already done a lot of the hard work to get hyperparameter tuning and model comparison set up.
+
+- as a result, I'd encourage you to think about ways to extend this idea, since I think you may find the core of this goes quite quickly once you've gotten past the exploratory analysis phase.  There's several directions you could go here (e.g. more data sets, more different models, more complex neural net architectures, more analysis, etc.), so give it some thought.

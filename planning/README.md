@@ -141,6 +141,7 @@ We need advice about/help with ... (optional):
 * Submission of all project materials (code, data, etc.).
 
 
+## Extra ##
 * Experimental work should ideally complete a week ahead of time so you can focus on writing
 * Paper due on last day of classes
 * Work on Final presentation, to be delivered during final exam slot

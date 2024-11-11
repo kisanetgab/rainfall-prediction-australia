@@ -11,14 +11,19 @@ Each week, for the checkpoint you need to fill out by **Monday Night** (so I hav
 -------
 ## Week 1 Planning
 
+Update after each checkpoint as necessary (i.e. as your plan evolves, 
+this document should reflect the changes). 
+
 ### Goals ###
-This is what you plan to accomplish in the first week of the project, leading up
-to our lab meeting.  You must fill this in as part of your proposal.
+
 * Hand in the full proposal
-* **TODO:  Fill in this section for each week as part of the proposal**
-* Task/Goal 1
-* Task/Goal 2
-* etc.
+* Conduct Exploratory Data Analysis 
+* Implement baseline models (KNN, Logistic Regression, Decision Trees, RF).
+  
+#### Deliverables ####
+* EDA report with visualizations.
+* Baseline model performance metrics.
+
 
 ### Update ###
 
@@ -33,18 +38,19 @@ We need advice about/help with ... (optional):
 ------
 ## Week 2 Planning
 
-This is what you plan to accomplish in the second week of the project, leading up
-to our lab meeting.  You must fill this in as part of your proposal; update after
-each checkpoint as necessary (i.e. as your plan evolves, this document should
-reflect the changes). 
+Update after each checkpoint as necessary (i.e. as your plan evolves, 
+this document should reflect the changes). 
 
 ### Goals ###
 
-* **TODO:  Fill in this section for each week as part of the proposal**
 * Present mid-project review in lab
-* Task/Goal 1
-* Task/Goal 2
-* etc.
+* Implement advanced models (Neural Networks).
+* Begin hyperparameter tuning for all models.
+  
+#### Deliverables ####
+* Initial results from advanced models.
+* Hyperparameter tuning plans.
+
 
 ### Update ###
 
@@ -58,17 +64,19 @@ We need advice about/help with ... (optional):
 ------
 ## Week 3 Planning
 
-This is what you plan to accomplish in the third week of the project, leading up
-to our lab meeting.  You must fill this in as part of your proposal; update after
-each checkpoint as necessary (i.e. as your plan evolves, this document should
-reflect the changes). 
+Update after each checkpoint as necessary (i.e. as your plan evolves, 
+this document should reflect the changes). 
 
 ### Goals ###
 
-* **TODO:  Fill in this section for each week as part of the proposal**
-* Task/Goal 1
-* Task/Goal 2
-* etc.
+* Complete hyperparameter tuning using cross-validation.
+* Evaluate and compare all models.
+* Start drafting the paper (Introduction, Methodology).
+  
+#### Deliverables ####
+* Finalized model results and comparisons.
+* Draft sections of the paper.
+
 
 ### Update ###
 
@@ -84,17 +92,19 @@ We need advice about/help with ... (optional):
 ------
 ## Week 4 Planning
 
-This is what you plan to accomplish in the fourth week of the project, leading up
-to our lab meeting.  You must fill this in as part of your proposal; update after
-each checkpoint as necessary (i.e. as your plan evolves, this document should
-reflect the changes). 
+Update after each checkpoint as necessary (i.e. as your plan evolves, 
+this document should reflect the changes). 
 
 ### Goals ###
 
-* **TODO:  Fill in this section for each week as part of the proposal**
-* Task/Goal 1
-* Task/Goal 2
-* etc.
+* Interpret model results (feature importance, model explainability).
+* Complete the paper (Results, Discussion, Impacts).
+* Prepare visualizations for the presentation.
+  
+#### Deliverables ####
+* **Completed paper ready for submission  (December 6-8)**
+* Presentation slides outline.
+
 
 ### Update ###
 
@@ -110,9 +120,28 @@ We need advice about/help with ... (optional):
 
 ## Post-Week 4 Planning
 
-### Goals ###
+### Week 5 (Dec 9 - Dec 12) ###
 
-* Our last Lab meeting is April 26th
+#### Goals ####
+* Submit the paper by December 11.
+* Finalize presentation slides. (Dec 16).
+  
+#### Deliverables ####
+* Submitted paper.
+* Polished presentation slides.
+
+### Week 6 (Dec 18 - Dec 19) ###
+
+#### Goals ####
+* **Practice the presentation (Final Practice) (Dec 18).**
+* Deliver the final presentation during the exam slot on December 19 at 2 pm.
+
+#### Deliverables ####
+* Presentation delivered.
+* Submission of all project materials (code, data, etc.).
+
+
+## Extra ##
 * Experimental work should ideally complete a week ahead of time so you can focus on writing
-* Paper due on last day of classes (April 28th)
+* Paper due on last day of classes
 * Work on Final presentation, to be delivered during final exam slot

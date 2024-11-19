@@ -1,0 +1,58 @@
+RUNNING 5-FOLD CV on MLP Classifier
+-----------------------------------
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (5, 2, 1), 'random_state': 0, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8516714633606376
+
+	Fold 2:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.8537967677662165
+
+	Fold 3:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (5,), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.849811822005756
+
+	Fold 4:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (5, 2, 1), 'random_state': 0, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8507859198583131
+
+	Fold 5:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 5), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.8531326101394731
+
+Test set results
+----------------
+RUNNING 5-FOLD CV on MLP Classifier
+-----------------------------------
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10), 'random_state': 0, 'solver': 'sgd'}
+	Tuning Set Score: 0.8507859198583131
+
+	Fold 2:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.8537967677662165
+
+	Fold 3:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10), 'random_state': 0, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8509187513836617
+
+	Fold 4:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (5,), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.8492804959043613
+
+	Fold 5:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 5), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.8531326101394731
+
+Test set results
+----------------

@@ -41,13 +41,15 @@ In Progress:
 - Debugging hyperparameter optimization issues for baseline models.
 - Testing feature imputation methods for handling missing data.
 - Training regression models to predict missing values and evaluate their accuracy for potential imputation use.
+- Modifying external weather datasets (from ERA5) to match up with fields from the original dataset, so
+that eventually we have more data for training and testing, as well as comparing between locations
 
 Next Steps:
 
 Finalize feature imputation strategy.
 Complete debugging of baseline model hyperparameters.
 Begin designing a pipeline for advanced models, including neural networks.
-
+Finish modifying ERA5 datasets
 
 
 

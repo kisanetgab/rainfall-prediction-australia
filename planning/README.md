@@ -27,10 +27,30 @@ this document should reflect the changes).
 
 ### Update ###
 
-Complete this section ahead of lab for week 1 of the project
-* We handed in our proposal and created this timeline
-* We have also completed ...
-* We are stuck on ...
+Week 1 Checkpoint Progress:
+Accomplished Goals:
+
+Conducted initial Exploratory Data Analysis (EDA):
+- Removed features with excessive NaN values or low relevance.
+- Normalized data for consistency and stored it in a new file: /scratch/bwright1/weatherAUS_trimmed_continuous_normed.csv.
+Baseline Models:
+- Implemented KNN, Logistic Regression, Decision Trees, and RF.
+- Trained some basic neural networks
+
+In Progress:
+- Debugging hyperparameter optimization issues for baseline models.
+- Testing feature imputation methods for handling missing data.
+- Training regression models to predict missing values and evaluate their accuracy for potential imputation use.
+
+Next Steps:
+
+Finalize feature imputation strategy.
+Complete debugging of baseline model hyperparameters.
+Begin designing a pipeline for advanced models, including neural networks.
+
+
+
+
 
 ### Requests ###
 We need advice about/help with ... (optional):

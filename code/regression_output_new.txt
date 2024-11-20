@@ -1,0 +1,1538 @@
+RUNNING 5-FOLD CV on Linear Regressor on MinTemp
+-----------------------------------
+RUNNING 5-FOLD CV on Linear Regressor on MinTemp
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.8835928643996588
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.8840829906304509
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.8848290368843692
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.8864552665430672
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.8834709349467375
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.8826059178101792
+
+RUNNING 5-FOLD CV on RF Regressor on MinTemp
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.8941257711627038
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.8933520752949174
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.8947137970855351
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.8959499463941322
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.893615019890423
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.8928164934161924
+
+Test set results
+----------------
+Fold, LR, RFR
+0, 0.884, 0.894
+1, 0.884, 0.893
+2, 0.885, 0.895
+3, 0.886, 0.896
+4, 0.883, 0.894
+5, 0.883, 0.893
+RUNNING 5-FOLD CV on Linear Regressor on MaxTemp
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'fit_intercept': False}
+	Tuning Set Score: 0.9775515537424214
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'fit_intercept': False}
+	Tuning Set Score: 0.9766643440250614
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'fit_intercept': False}
+	Tuning Set Score: 0.9771955529208698
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'fit_intercept': False}
+	Tuning Set Score: 0.9773899703938932
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'fit_intercept': False}
+	Tuning Set Score: 0.9771407825031667
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'fit_intercept': False}
+	Tuning Set Score: 0.9768756437843333
+
+RUNNING 5-FOLD CV on RF Regressor on MaxTemp
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.9824031334966403
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.9817843976336025
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.9821319531093399
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.9821056202990857
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.9823177610383117
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.9820750476322949
+
+Test set results
+----------------
+Fold, LR, RFR
+0, 0.978, 0.982
+1, 0.977, 0.982
+2, 0.977, 0.982
+3, 0.977, 0.982
+4, 0.977, 0.982
+5, 0.977, 0.982
+RUNNING 5-FOLD CV on Linear Regressor on Rainfall
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.2691924132837158
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.27356515562828787
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.2739814834937845
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.2618201884185458
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.28002347300937014
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.27546881506277276
+
+RUNNING 5-FOLD CV on RF Regressor on Rainfall
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'max_depth': 5, 'n_estimators': 100}
+	Tuning Set Score: 0.360731200736775
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'max_depth': 5, 'n_estimators': 50}
+	Tuning Set Score: 0.37726220389476584
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'max_depth': 10, 'n_estimators': 50}
+	Tuning Set Score: 0.3780340035070081
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.39259952383019037
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'max_depth': 5, 'n_estimators': 100}
+	Tuning Set Score: 0.3814481323581558
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.39061681442848706
+
+Test set results
+----------------
+Fold, LR, RFR
+0, 0.269, 0.361
+1, 0.274, 0.377
+2, 0.274, 0.378
+3, 0.262, 0.393
+4, 0.280, 0.381
+5, 0.275, 0.391
+RUNNING 5-FOLD CV on Linear Regressor on WindGustDir
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'fit_intercept': False}
+	Tuning Set Score: 0.08716314215370569
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'fit_intercept': False}
+	Tuning Set Score: 0.08570331658723884
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'fit_intercept': False}
+	Tuning Set Score: 0.0845505004466327
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'fit_intercept': False}
+	Tuning Set Score: 0.08505130136601191
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'fit_intercept': False}
+	Tuning Set Score: 0.08523811455369512
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'fit_intercept': False}
+	Tuning Set Score: 0.08691150118947055
+
+RUNNING 5-FOLD CV on RF Regressor on WindGustDir
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.36278747381186904
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.35574638865370223
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.3604977494625554
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.3621898485330448
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.36395367073384466
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.35458160896904367
+
+Test set results
+----------------
+Fold, LR, RFR
+0, 0.087, 0.363
+1, 0.086, 0.356
+2, 0.085, 0.360
+3, 0.085, 0.362
+4, 0.085, 0.364
+5, 0.087, 0.355
+RUNNING 5-FOLD CV on Linear Regressor on WindGustSpeed
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.6374757482388405
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.6315307420279923
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.6285116065721965
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.6340235143253322
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.628211018264085
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.6348923147219294
+
+RUNNING 5-FOLD CV on RF Regressor on WindGustSpeed
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.6812971665722622
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.6822845128539018
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.6773535303097948
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.6840086686564257
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.6752636856536172
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.6792060334967263
+
+Test set results
+----------------
+Fold, LR, RFR
+0, 0.637, 0.681
+1, 0.632, 0.682
+2, 0.629, 0.677
+3, 0.634, 0.684
+4, 0.628, 0.675
+5, 0.635, 0.679
+RUNNING 5-FOLD CV on Linear Regressor on WindDir9am
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.01742385637929933
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.015469241168712955
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.018060094012848693
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.014814467177770574
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.01730653235159385
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.019091294969551864
+
+RUNNING 5-FOLD CV on RF Regressor on WindDir9am
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'max_depth': 5, 'n_estimators': 100}
+	Tuning Set Score: 0.05072101121746886
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.06565983265118269
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.06759738438417229
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.06255738987013792
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.069463824273308
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.07142773624420173
+
+Test set results
+----------------
+Fold, LR, RFR
+0, 0.017, 0.051
+1, 0.015, 0.066
+2, 0.018, 0.068
+3, 0.015, 0.063
+4, 0.017, 0.069
+5, 0.019, 0.071
+RUNNING 5-FOLD CV on Linear Regressor on WindDir3pm
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'fit_intercept': False}
+	Tuning Set Score: 0.06661853266054729
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'fit_intercept': False}
+	Tuning Set Score: 0.06903919455600349
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'fit_intercept': False}
+	Tuning Set Score: 0.06561597466986224
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'fit_intercept': False}
+	Tuning Set Score: 0.07116181827926316
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'fit_intercept': False}
+	Tuning Set Score: 0.06494523621480497
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'fit_intercept': False}
+	Tuning Set Score: 0.06483291233818878
+
+RUNNING 5-FOLD CV on RF Regressor on WindDir3pm
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.2831975572980774
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.2765743930239014
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.2783435497182396
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.2827502375648069
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.27537870597507286
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.27904558035989846
+
+Test set results
+----------------
+Fold, LR, RFR
+0, 0.067, 0.283
+1, 0.069, 0.277
+2, 0.066, 0.278
+3, 0.071, 0.283
+4, 0.065, 0.275
+5, 0.065, 0.279
+RUNNING 5-FOLD CV on Linear Regressor on WindSpeed9am
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.4494758860752629
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.446704549668278
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.4394704962635849
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.4531351165663339
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.44113042726943696
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.44174567231206174
+
+RUNNING 5-FOLD CV on RF Regressor on WindSpeed9am
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.5248581613572008
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.5203876234829776
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.5148918925266637
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.526808161507613
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.5196532799986938
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.5221191723405653
+
+Test set results
+----------------
+Fold, LR, RFR
+0, 0.449, 0.525
+1, 0.447, 0.520
+2, 0.439, 0.515
+3, 0.453, 0.527
+4, 0.441, 0.520
+5, 0.442, 0.522
+RUNNING 5-FOLD CV on Linear Regressor on WindSpeed3pm
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.513264810199487
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.5091570914945651
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.5066803370825071
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.506886110576261
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.5079961211573591
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.5141689141466008
+
+RUNNING 5-FOLD CV on RF Regressor on WindSpeed3pm
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.5989637591678842
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.5955445896797189
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.5950430912939442
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.5942110224787771
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.597214427131072
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.5975918358972678
+
+Test set results
+----------------
+Fold, LR, RFR
+0, 0.513, 0.599
+1, 0.509, 0.596
+2, 0.507, 0.595
+3, 0.507, 0.594
+4, 0.508, 0.597
+5, 0.514, 0.598
+RUNNING 5-FOLD CV on Linear Regressor on Humidity9am
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.7624455327498957
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.7607970918784126
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.7607336373390422
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.7602814383932018
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.7603646584384809
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.7632386921351904
+
+RUNNING 5-FOLD CV on RF Regressor on Humidity9am
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.7906374536964977
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.7907073872789383
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.7926079412120481
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.7896165681366573
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.7910507688182381
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.7924213995813815
+
+Test set results
+----------------
+Fold, LR, RFR
+0, 0.762, 0.791
+1, 0.761, 0.791
+2, 0.761, 0.793
+3, 0.760, 0.790
+4, 0.760, 0.791
+5, 0.763, 0.792
+RUNNING 5-FOLD CV on Linear Regressor on Humidity3pm
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.8453477550495767
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.8439040152992557
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.8430020577480976
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.8441851946369002
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.8443190753424572
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.8437114543560686
+
+RUNNING 5-FOLD CV on RF Regressor on Humidity3pm
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.8583499536475878
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.8550399112653833
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.8559956498523842
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.8566177357067156
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.8577332923084591
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.8563338323429974
+
+Test set results
+----------------
+Fold, LR, RFR
+0, 0.845, 0.858
+1, 0.844, 0.855
+2, 0.843, 0.856
+3, 0.844, 0.857
+4, 0.844, 0.858
+5, 0.844, 0.856
+RUNNING 5-FOLD CV on Linear Regressor on Pressure9am
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.9483104477144858
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.9472650622074122
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.9479267774185407
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.9479834872529593
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.9481645920644869
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.9474308497209156
+
+RUNNING 5-FOLD CV on RF Regressor on Pressure9am
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.9584144009842611
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.9577829609253512
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.9583276590998704
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.9579121446176672
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.9583648627880605
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.9579383077220793
+
+Test set results
+----------------
+Fold, LR, RFR
+0, 0.948, 0.958
+1, 0.947, 0.958
+2, 0.948, 0.958
+3, 0.948, 0.958
+4, 0.948, 0.958
+5, 0.947, 0.958
+RUNNING 5-FOLD CV on Linear Regressor on Pressure3pm
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.9471911165477408
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.9463259370010697
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.9469239188696787
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.947085033086494
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.9470751428096612
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.9463523526742246
+
+RUNNING 5-FOLD CV on RF Regressor on Pressure3pm
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.958668203461937
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.9580258965638487
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.9584289141394334
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.9582251037672134
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.9584788729136133
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.9580704384169082
+
+Test set results
+----------------
+Fold, LR, RFR
+0, 0.947, 0.959
+1, 0.946, 0.958
+2, 0.947, 0.958
+3, 0.947, 0.958
+4, 0.947, 0.958
+5, 0.946, 0.958
+RUNNING 5-FOLD CV on Linear Regressor on Temp9am
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.9539992759324396
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.9535947774803402
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.9540655021651929
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.9544669033124786
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.9535722995229785
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.9536277021448322
+
+RUNNING 5-FOLD CV on RF Regressor on Temp9am
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.9615139870850601
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.960870595453647
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.9613080765091307
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.9616784876409482
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.9609100098923357
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.9609555612618592
+
+Test set results
+----------------
+Fold, LR, RFR
+0, 0.954, 0.962
+1, 0.954, 0.961
+2, 0.954, 0.961
+3, 0.954, 0.962
+4, 0.954, 0.961
+5, 0.954, 0.961
+RUNNING 5-FOLD CV on Linear Regressor on Temp3pm
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.9813176768176505
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.9806403083401696
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.9809127201195815
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.9810903601382238
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.9808928510187757
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.9808831962867808
+
+RUNNING 5-FOLD CV on RF Regressor on Temp3pm
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.9843543755579839
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.9839630644434892
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.9838683624280434
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.9842133280790105
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.9837832239952126
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.9840582959732119
+
+Test set results
+----------------
+Fold, LR, RFR
+0, 0.981, 0.984
+1, 0.981, 0.984
+2, 0.981, 0.984
+3, 0.981, 0.984
+4, 0.981, 0.984
+5, 0.981, 0.984
+RUNNING 5-FOLD CV on Linear Regressor on RainToday
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'fit_intercept': False}
+	Tuning Set Score: 0.38840858489136776
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'fit_intercept': False}
+	Tuning Set Score: 0.3930430628835172
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'fit_intercept': False}
+	Tuning Set Score: 0.39635266022210836
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'fit_intercept': False}
+	Tuning Set Score: 0.38983155866697095
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'fit_intercept': False}
+	Tuning Set Score: 0.3954067218279397
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'fit_intercept': False}
+	Tuning Set Score: 0.3920204034187448
+
+RUNNING 5-FOLD CV on RF Regressor on RainToday
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'max_depth': 10, 'n_estimators': 25}
+	Tuning Set Score: 1.0
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 1.0
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'max_depth': 10, 'n_estimators': 25}
+	Tuning Set Score: 1.0
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.9999992688751395
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'max_depth': 5, 'n_estimators': 25}
+	Tuning Set Score: 0.9999992688751395
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'max_depth': 10, 'n_estimators': 25}
+	Tuning Set Score: 1.0
+
+Test set results
+----------------
+Fold, LR, RFR
+0, 0.388, 1.000
+1, 0.393, 1.000
+2, 0.396, 1.000
+3, 0.390, 1.000
+4, 0.395, 1.000
+5, 0.392, 1.000
+
+
+// New
+RUNNING 5-FOLD CV on Linear Regressor on Evaporation
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.5452585242852706
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.5435931170415189
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.5767016435170363
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.5644735943752689
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.5463658971660259
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.5524863972937379
+
+RUNNING 5-FOLD CV on RF Regressor on Evaporation
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.605571481502382
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.6035785940631797
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.633262780855224
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'max_depth': 20, 'n_estimators': 50}
+	Tuning Set Score: 0.6180044766706994
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.605418396806382
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.6135783109628883
+
+Test set results
+----------------
+Fold, LR, RFR
+0, 0.545, 0.606
+1, 0.544, 0.604
+2, 0.577, 0.633
+3, 0.564, 0.618
+4, 0.546, 0.605
+5, 0.552, 0.614
+RUNNING 5-FOLD CV on Linear Regressor on Sunshine
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.6991066686074856
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.6956287746680795
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.6997892013844695
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.700474226459017
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.6974143161522596
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.6965057719247937
+
+RUNNING 5-FOLD CV on RF Regressor on Sunshine
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.785395857740444
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.7750063082461986
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.7837998740901374
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.7796434106370815
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.7829033511326415
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.7810961119847307
+
+Test set results
+----------------
+Fold, LR, RFR
+0, 0.699, 0.785
+1, 0.696, 0.775
+2, 0.700, 0.784
+3, 0.700, 0.780
+4, 0.697, 0.783
+5, 0.697, 0.781
+RUNNING 5-FOLD CV on Linear Regressor on Cloud9am
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.5509764886218025
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.5453149179781847
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.5632547149766525
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.559104027885352
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.5508487398883226
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.5499151354607774
+
+RUNNING 5-FOLD CV on RF Regressor on Cloud9am
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.609083414913837
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.6008571792533688
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.6106620172007758
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.6072756347637418
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.6053581154541027
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.606635248835979
+
+Test set results
+----------------
+Fold, LR, RFR
+0, 0.551, 0.609
+1, 0.545, 0.601
+2, 0.563, 0.611
+3, 0.559, 0.607
+4, 0.551, 0.605
+5, 0.550, 0.607
+RUNNING 5-FOLD CV on Linear Regressor on Cloud3pm
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.5647330724928655
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.5549280723901828
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.5620652018645347
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.5604446863622583
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.5617269645722389
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.5591553625120785
+
+RUNNING 5-FOLD CV on RF Regressor on Cloud3pm
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.6175877579849607
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.610139019131195
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.6174203735275594
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.6139410860150782
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.6162159777843901
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.6157352012975492
+
+Test set results
+----------------
+Fold, LR, RFR
+0, 0.565, 0.618
+1, 0.555, 0.610
+2, 0.562, 0.617
+3, 0.560, 0.614
+4, 0.562, 0.616
+5, 0.559, 0.616
+RUNNING 5-FOLD CV on Linear Regressor on MinTemp
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.9054624114115261
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.9078507420550121
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.9087855840229282
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.9062721338468057
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.9070502307788989
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'fit_intercept': True}
+	Tuning Set Score: 0.9088210862140141
+
+RUNNING 5-FOLD CV on RF Regressor on MinTemp
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.9224171301030863
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.9229913694661737
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.9245640099435118
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.9220465463732521
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.923261323247336
+
+Executing fold 6
+	Fold 6:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.9236152946187575
+
+Test set results
+----------------
+Fold, LR, RFR
+0, 0.905, 0.922
+1, 0.908, 0.923
+2, 0.909, 0.925
+3, 0.906, 0.922
+4, 0.907, 0.923
+5, 0.909, 0.924

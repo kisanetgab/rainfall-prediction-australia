@@ -49,7 +49,7 @@ Next Steps:
 Finalize feature imputation strategy.
 Complete debugging of baseline model hyperparameters.
 Begin designing a pipeline for advanced models, including neural networks.
-Finish modifying ERA5 datasets
+Finish modifying ERA5 datasets.
 
 
 

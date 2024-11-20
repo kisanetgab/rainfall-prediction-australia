@@ -1,3 +1,7 @@
+"""
+This is a python file and not a notebook because I was having trouble
+    running the notebook in the background while the mlp models trained. 
+"""
 import pandas as pd 
 import numpy as np
 import pickle
@@ -95,9 +99,9 @@ def runPipeline(dataSetName):
     print("Test set results")
     print("----------------")
 
-    print("%s, %s, %s" % ("Fold", "MLP"))
+    print("%s, %s" % ("Fold", "MLP"))
     for i in range(5):
-        print("%d, %.3f, %.3f" % (i, MLP_Scores[i]))
+        print("%d, %.3f" % (i, MLP_Scores[i]))
 
 def __get_dataset(dataSetName):
     """

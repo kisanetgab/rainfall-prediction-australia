@@ -148,11 +148,11 @@ def _runRegressionPipeline(dataSetName, column):
     RFR_Max_index = np.argmax(RFR_Scores)
 
     if RFR_Max > LR_Max:
-        with open("/home/bwright1/scratch/regression_feature_models_new/"+ column + "_" +"RFR.pkl", "wb") as f:
+        with open("/home/bwright1/scratch/regression_feature_models_new_new/"+ column + "_" +"RFR.pkl", "wb") as f:
             model = RFR_Models[RFR_Max_index]
             pickle.dump(model, f)
     else:
-        with open("/home/bwright1/scratch/regression_feature_models_new/"+ column + "_" +"LR.pkl", "wb") as f:
+        with open("/home/bwright1/scratch/regression_feature_models_new_new/"+ column + "_" +"LR.pkl", "wb") as f:
             model = LR_Models[LR_Max_index]
             pickle.dump(model, f)
 
@@ -166,9 +166,9 @@ def _runRegressionPipeline(dataSetName, column):
 
 def runRegressionPipeline(dataSetName):
     if dataSetName == "rain":
-        #columns = ['MinTemp', 'MaxTemp', 'Rainfall', 'WindGustDir', 'WindGustSpeed', 'WindDir9am', 'WindDir3pm', 'WindSpeed9am', 'WindSpeed3pm', 'Humidity9am', 'Humidity3pm', 'Pressure9am', 'Pressure3pm', 'Temp9am', 'Temp3pm', 'RainToday']
-        #columns = ['Evaporation', 'Sunshine', 'Cloud9am', 'Cloud3am', 'MinTemp']
-        columns = ['Cloud3pm', 'MinTemp']
+        columns = ['MinTemp', 'MaxTemp', 'Rainfall', 'Evaporation', 'Sunshine', 'Cloud9am', 'Cloud3pm', 'WindGustDir', 'WindGustSpeed', 'WindDir9am', 'WindDir3pm', 'WindSpeed9am', 'WindSpeed3pm', 'Humidity9am', 'Humidity3pm', 'Pressure9am', 'Pressure3pm', 'Temp9am', 'Temp3pm', 'RainToday']
+        #columns = ['Evaporation', 'Sunshine', 'Cloud9am', 'Cloud3pm', 'MinTemp']
+        #columns = ['Cloud3pm', 'MinTemp']
         for column in columns:
             _runRegressionPipeline(dataSetName, column)
 

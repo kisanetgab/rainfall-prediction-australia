@@ -1,3 +1,5 @@
+// These models were trained on the data with no imputation
+
 RUNNING 5-FOLD CV on MLP Classifier
 -----------------------------------
 Executing fold 1

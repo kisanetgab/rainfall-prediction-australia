@@ -1,0 +1,37 @@
+// These models were trained on the regression and mean/mode imputated data
+
+RUNNING 5-FOLD CV on MLP Classifier
+-----------------------------------
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 5), 'random_state': 66, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.773605265997626
+
+	Fold 2:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 5, 2), 'random_state': 66, 'solver': 'adam'}
+	Tuning Set Score: 0.773605265997626
+
+	Fold 3:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 5, 2), 'random_state': 66, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.773605265997626
+
+	Fold 4:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 5), 'random_state': 0, 'solver': 'sgd'}
+	Tuning Set Score: 0.7736330935251798
+
+	Fold 5:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10, 10), 'random_state': 66, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.7736330935251798
+
+Test set results
+----------------
+Fold, MLP
+0, 0.774
+1, 0.774
+2, 0.774
+3, 0.774
+4, 0.774

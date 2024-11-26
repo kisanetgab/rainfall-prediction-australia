@@ -1,0 +1,4568 @@
+
+Training Locations
+
+
+Running pipeline for 'Cobar'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.9252336448598131
+
+	Fold 2:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.897196261682243
+
+	Fold 3:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.9252336448598131
+
+	Fold 4:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.9065420560747663
+
+	Fold 5:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.9150943396226415
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.9439252336448598
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.9252336448598131
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8691588785046729
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.897196261682243
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.9056603773584906
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.9158878504672897
+
+	Fold 2:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.9158878504672897
+
+	Fold 3:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.9065420560747663
+
+	Fold 4:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.9158878504672897
+
+	Fold 5:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.9056603773584906
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.9065420560747663
+
+	Fold 2:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.9439252336448598
+
+	Fold 3:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.897196261682243
+
+	Fold 4:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.9158878504672897
+
+	Fold 5:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.9245283018867925
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10, 10), 'random_state': 66, 'solver': 'adam'}
+	Tuning Set Score: 0.8878504672897196
+
+	Fold 2:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10), 'random_state': 42, 'solver': 'adam'}
+	Tuning Set Score: 0.9158878504672897
+
+	Fold 3:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10, 10, 5), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.897196261682243
+
+	Fold 4:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 5, 2), 'random_state': 66, 'solver': 'adam'}
+	Tuning Set Score: 0.9158878504672897
+
+	Fold 5:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10, 10, 5), 'random_state': 66, 'solver': 'adam'}
+	Tuning Set Score: 0.9245283018867925
+
+Identifier: Cobar
+RandomForest, Fold 1: 92.52%
+RandomForest, Fold 2: 89.72%
+RandomForest, Fold 3: 92.52%
+RandomForest, Fold 4: 90.65%
+RandomForest, Fold 5: 91.51%
+KNN, Fold 1: 94.39%
+KNN, Fold 2: 92.52%
+KNN, Fold 3: 86.92%
+KNN, Fold 4: 89.72%
+KNN, Fold 5: 90.57%
+DecisionTree, Fold 1: 91.59%
+DecisionTree, Fold 2: 91.59%
+DecisionTree, Fold 3: 90.65%
+DecisionTree, Fold 4: 91.59%
+DecisionTree, Fold 5: 90.57%
+SGD, Fold 1: 90.65%
+SGD, Fold 2: 94.39%
+SGD, Fold 3: 89.72%
+SGD, Fold 4: 91.59%
+SGD, Fold 5: 92.45%
+MLP, Fold 1: 88.79%
+MLP, Fold 2: 91.59%
+MLP, Fold 3: 89.72%
+MLP, Fold 4: 91.59%
+MLP, Fold 5: 92.45%
+Running pipeline for 'CoffsHarbour'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.7898550724637681
+
+	Fold 2:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.7862318840579711
+
+	Fold 3:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8043478260869565
+
+	Fold 4:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8297101449275363
+
+	Fold 5:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.7753623188405797
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.7391304347826086
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.7971014492753623
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8188405797101449
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8079710144927537
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.7862318840579711
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.782608695652174
+
+	Fold 2:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.7789855072463768
+
+	Fold 3:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8043478260869565
+
+	Fold 4:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8115942028985508
+
+	Fold 5:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.7536231884057971
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.7681159420289855
+
+	Fold 2:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8007246376811594
+
+	Fold 3:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.7971014492753623
+
+	Fold 4:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8152173913043478
+
+	Fold 5:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.7862318840579711
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10), 'random_state': 42, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.7934782608695652
+
+	Fold 2:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10, 10, 5), 'random_state': 42, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8260869565217391
+
+	Fold 3:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10), 'random_state': 66, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.7898550724637681
+
+	Fold 4:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 5), 'random_state': 42, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8369565217391305
+
+	Fold 5:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10, 10), 'random_state': 0, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8043478260869565
+
+Identifier: CoffsHarbour
+RandomForest, Fold 1: 78.99%
+RandomForest, Fold 2: 78.62%
+RandomForest, Fold 3: 80.43%
+RandomForest, Fold 4: 82.97%
+RandomForest, Fold 5: 77.54%
+KNN, Fold 1: 73.91%
+KNN, Fold 2: 79.71%
+KNN, Fold 3: 81.88%
+KNN, Fold 4: 80.80%
+KNN, Fold 5: 78.62%
+DecisionTree, Fold 1: 78.26%
+DecisionTree, Fold 2: 77.90%
+DecisionTree, Fold 3: 80.43%
+DecisionTree, Fold 4: 81.16%
+DecisionTree, Fold 5: 75.36%
+SGD, Fold 1: 76.81%
+SGD, Fold 2: 80.07%
+SGD, Fold 3: 79.71%
+SGD, Fold 4: 81.52%
+SGD, Fold 5: 78.62%
+MLP, Fold 1: 79.35%
+MLP, Fold 2: 82.61%
+MLP, Fold 3: 78.99%
+MLP, Fold 4: 83.70%
+MLP, Fold 5: 80.43%
+Running pipeline for 'Moree'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.9033942558746736
+
+	Fold 2:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.9086161879895561
+
+	Fold 3:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8903394255874674
+
+	Fold 4:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.9267015706806283
+
+	Fold 5:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8979057591623036
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8851174934725848
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.9086161879895561
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.9060052219321149
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.918848167539267
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8900523560209425
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.9086161879895561
+
+	Fold 2:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.9112271540469974
+
+	Fold 3:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8981723237597912
+
+	Fold 4:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.9293193717277487
+
+	Fold 5:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.900523560209424
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.9138381201044387
+
+	Fold 2:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.9138381201044387
+
+	Fold 3:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.9007832898172323
+
+	Fold 4:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.9397905759162304
+
+	Fold 5:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.9031413612565445
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 5), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.9399477806788512
+
+	Fold 2:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10, 10), 'random_state': 42, 'solver': 'adam'}
+	Tuning Set Score: 0.9112271540469974
+
+	Fold 3:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 5), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.9060052219321149
+
+	Fold 4:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 5), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.9397905759162304
+
+	Fold 5:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10, 10), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.9057591623036649
+
+Identifier: Moree
+RandomForest, Fold 1: 90.34%
+RandomForest, Fold 2: 90.86%
+RandomForest, Fold 3: 89.03%
+RandomForest, Fold 4: 92.67%
+RandomForest, Fold 5: 89.79%
+KNN, Fold 1: 88.51%
+KNN, Fold 2: 90.86%
+KNN, Fold 3: 90.60%
+KNN, Fold 4: 91.88%
+KNN, Fold 5: 89.01%
+DecisionTree, Fold 1: 90.86%
+DecisionTree, Fold 2: 91.12%
+DecisionTree, Fold 3: 89.82%
+DecisionTree, Fold 4: 92.93%
+DecisionTree, Fold 5: 90.05%
+SGD, Fold 1: 91.38%
+SGD, Fold 2: 91.38%
+SGD, Fold 3: 90.08%
+SGD, Fold 4: 93.98%
+SGD, Fold 5: 90.31%
+MLP, Fold 1: 93.99%
+MLP, Fold 2: 91.12%
+MLP, Fold 3: 90.60%
+MLP, Fold 4: 93.98%
+MLP, Fold 5: 90.58%
+Running pipeline for 'NorfolkIsland'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.7748478701825557
+
+	Fold 2:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.7606490872210954
+
+	Fold 3:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.7849898580121704
+
+	Fold 4:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.768762677484787
+
+	Fold 5:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.766260162601626
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.7606490872210954
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.7464503042596349
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.7545638945233266
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.7464503042596349
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.7682926829268293
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.7748478701825557
+
+	Fold 2:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.7525354969574036
+
+	Fold 3:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.7849898580121704
+
+	Fold 4:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.7342799188640974
+
+	Fold 5:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.7703252032520326
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.7829614604462475
+
+	Fold 2:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.7809330628803245
+
+	Fold 3:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.7849898580121704
+
+	Fold 4:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.7829614604462475
+
+	Fold 5:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8048780487804879
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 5, 2), 'random_state': 42, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.7991886409736308
+
+	Fold 2:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10, 10, 5), 'random_state': 66, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.7849898580121704
+
+	Fold 3:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10, 10), 'random_state': 0, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8113590263691683
+
+	Fold 4:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10), 'random_state': 42, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.7910750507099391
+
+	Fold 5:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10), 'random_state': 0, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8170731707317073
+
+Identifier: NorfolkIsland
+RandomForest, Fold 1: 77.48%
+RandomForest, Fold 2: 76.06%
+RandomForest, Fold 3: 78.50%
+RandomForest, Fold 4: 76.88%
+RandomForest, Fold 5: 76.63%
+KNN, Fold 1: 76.06%
+KNN, Fold 2: 74.65%
+KNN, Fold 3: 75.46%
+KNN, Fold 4: 74.65%
+KNN, Fold 5: 76.83%
+DecisionTree, Fold 1: 77.48%
+DecisionTree, Fold 2: 75.25%
+DecisionTree, Fold 3: 78.50%
+DecisionTree, Fold 4: 73.43%
+DecisionTree, Fold 5: 77.03%
+SGD, Fold 1: 78.30%
+SGD, Fold 2: 78.09%
+SGD, Fold 3: 78.50%
+SGD, Fold 4: 78.30%
+SGD, Fold 5: 80.49%
+MLP, Fold 1: 79.92%
+MLP, Fold 2: 78.50%
+MLP, Fold 3: 81.14%
+MLP, Fold 4: 79.11%
+MLP, Fold 5: 81.71%
+Running pipeline for 'Sydney'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8461538461538461
+
+	Fold 2:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8313609467455622
+
+	Fold 3:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8017751479289941
+
+	Fold 4:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8461538461538461
+
+	Fold 5:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8224852071005917
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8372781065088757
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8224852071005917
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.7958579881656804
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8106508875739645
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8224852071005917
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8402366863905325
+
+	Fold 2:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8254437869822485
+
+	Fold 3:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8047337278106509
+
+	Fold 4:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.834319526627219
+
+	Fold 5:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8224852071005917
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.849112426035503
+
+	Fold 2:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8402366863905325
+
+	Fold 3:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8017751479289941
+
+	Fold 4:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8224852071005917
+
+	Fold 5:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8461538461538461
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10, 10), 'random_state': 0, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8461538461538461
+
+	Fold 2:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10, 10), 'random_state': 42, 'solver': 'adam'}
+	Tuning Set Score: 0.8431952662721893
+
+	Fold 3:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10, 10), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.8224852071005917
+
+	Fold 4:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (5, 2, 1), 'random_state': 66, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8313609467455622
+
+	Fold 5:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10, 10), 'random_state': 66, 'solver': 'adam'}
+	Tuning Set Score: 0.8461538461538461
+
+Identifier: Sydney
+RandomForest, Fold 1: 84.62%
+RandomForest, Fold 2: 83.14%
+RandomForest, Fold 3: 80.18%
+RandomForest, Fold 4: 84.62%
+RandomForest, Fold 5: 82.25%
+KNN, Fold 1: 83.73%
+KNN, Fold 2: 82.25%
+KNN, Fold 3: 79.59%
+KNN, Fold 4: 81.07%
+KNN, Fold 5: 82.25%
+DecisionTree, Fold 1: 84.02%
+DecisionTree, Fold 2: 82.54%
+DecisionTree, Fold 3: 80.47%
+DecisionTree, Fold 4: 83.43%
+DecisionTree, Fold 5: 82.25%
+SGD, Fold 1: 84.91%
+SGD, Fold 2: 84.02%
+SGD, Fold 3: 80.18%
+SGD, Fold 4: 82.25%
+SGD, Fold 5: 84.62%
+MLP, Fold 1: 84.62%
+MLP, Fold 2: 84.32%
+MLP, Fold 3: 82.25%
+MLP, Fold 4: 83.14%
+MLP, Fold 5: 84.62%
+Running pipeline for 'SydneyAirport'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8222996515679443
+
+	Fold 2:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8327526132404182
+
+	Fold 3:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8222996515679443
+
+	Fold 4:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8048780487804879
+
+	Fold 5:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8205574912891986
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8013937282229965
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.813588850174216
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8118466898954704
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.813588850174216
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8118466898954704
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8083623693379791
+
+	Fold 2:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.818815331010453
+
+	Fold 3:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.794425087108014
+
+	Fold 4:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8048780487804879
+
+	Fold 5:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8083623693379791
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8240418118466899
+
+	Fold 2:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8362369337979094
+
+	Fold 3:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8344947735191638
+
+	Fold 4:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8205574912891986
+
+	Fold 5:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8501742160278746
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 5, 2), 'random_state': 42, 'solver': 'adam'}
+	Tuning Set Score: 0.8310104529616724
+
+	Fold 2:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10, 10, 5), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.8362369337979094
+
+	Fold 3:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 5), 'random_state': 42, 'solver': 'adam'}
+	Tuning Set Score: 0.8362369337979094
+
+	Fold 4:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 5, 2), 'random_state': 66, 'solver': 'adam'}
+	Tuning Set Score: 0.8222996515679443
+
+	Fold 5:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 5, 2), 'random_state': 42, 'solver': 'adam'}
+	Tuning Set Score: 0.8484320557491289
+
+Identifier: SydneyAirport
+RandomForest, Fold 1: 82.23%
+RandomForest, Fold 2: 83.28%
+RandomForest, Fold 3: 82.23%
+RandomForest, Fold 4: 80.49%
+RandomForest, Fold 5: 82.06%
+KNN, Fold 1: 80.14%
+KNN, Fold 2: 81.36%
+KNN, Fold 3: 81.18%
+KNN, Fold 4: 81.36%
+KNN, Fold 5: 81.18%
+DecisionTree, Fold 1: 80.84%
+DecisionTree, Fold 2: 81.88%
+DecisionTree, Fold 3: 79.44%
+DecisionTree, Fold 4: 80.49%
+DecisionTree, Fold 5: 80.84%
+SGD, Fold 1: 82.40%
+SGD, Fold 2: 83.62%
+SGD, Fold 3: 83.45%
+SGD, Fold 4: 82.06%
+SGD, Fold 5: 85.02%
+MLP, Fold 1: 83.10%
+MLP, Fold 2: 83.62%
+MLP, Fold 3: 83.62%
+MLP, Fold 4: 82.23%
+MLP, Fold 5: 84.84%
+Running pipeline for 'WaggaWagga'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8574380165289256
+
+	Fold 2:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.9006211180124224
+
+	Fold 3:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8861283643892339
+
+	Fold 4:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8737060041407867
+
+	Fold 5:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.865424430641822
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.871900826446281
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8861283643892339
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8861283643892339
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8757763975155279
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8633540372670807
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8574380165289256
+
+	Fold 2:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8530020703933747
+
+	Fold 3:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8757763975155279
+
+	Fold 4:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.865424430641822
+
+	Fold 5:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8757763975155279
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8822314049586777
+
+	Fold 2:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8985507246376812
+
+	Fold 3:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.9006211180124224
+
+	Fold 4:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8881987577639752
+
+	Fold 5:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8778467908902692
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10, 10), 'random_state': 66, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8946280991735537
+
+	Fold 2:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10, 10), 'random_state': 66, 'solver': 'adam'}
+	Tuning Set Score: 0.9026915113871635
+
+	Fold 3:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10, 10), 'random_state': 66, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.9109730848861284
+
+	Fold 4:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10), 'random_state': 42, 'solver': 'adam'}
+	Tuning Set Score: 0.8902691511387164
+
+	Fold 5:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10, 10), 'random_state': 66, 'solver': 'adam'}
+	Tuning Set Score: 0.8881987577639752
+
+Identifier: WaggaWagga
+RandomForest, Fold 1: 85.74%
+RandomForest, Fold 2: 90.06%
+RandomForest, Fold 3: 88.61%
+RandomForest, Fold 4: 87.37%
+RandomForest, Fold 5: 86.54%
+KNN, Fold 1: 87.19%
+KNN, Fold 2: 88.61%
+KNN, Fold 3: 88.61%
+KNN, Fold 4: 87.58%
+KNN, Fold 5: 86.34%
+DecisionTree, Fold 1: 85.74%
+DecisionTree, Fold 2: 85.30%
+DecisionTree, Fold 3: 87.58%
+DecisionTree, Fold 4: 86.54%
+DecisionTree, Fold 5: 87.58%
+SGD, Fold 1: 88.22%
+SGD, Fold 2: 89.86%
+SGD, Fold 3: 90.06%
+SGD, Fold 4: 88.82%
+SGD, Fold 5: 87.78%
+MLP, Fold 1: 89.46%
+MLP, Fold 2: 90.27%
+MLP, Fold 3: 91.10%
+MLP, Fold 4: 89.03%
+MLP, Fold 5: 88.82%
+Running pipeline for 'Williamtown'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8166666666666667
+
+	Fold 2:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8041666666666667
+
+	Fold 3:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8291666666666667
+
+	Fold 4:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.7949790794979079
+
+	Fold 5:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.803347280334728
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.7958333333333333
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8125
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8075313807531381
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.7615062761506276
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8166666666666667
+
+	Fold 2:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.7875
+
+	Fold 3:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.825
+
+	Fold 4:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.7907949790794979
+
+	Fold 5:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.7949790794979079
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8041666666666667
+
+	Fold 2:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8125
+
+	Fold 3:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8125
+
+	Fold 4:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.7907949790794979
+
+	Fold 5:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.803347280334728
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10, 10), 'random_state': 66, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.7958333333333333
+
+	Fold 2:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10), 'random_state': 42, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8333333333333334
+
+	Fold 3:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10, 10, 5), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.8041666666666667
+
+	Fold 4:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10, 10, 5), 'random_state': 66, 'solver': 'adam'}
+	Tuning Set Score: 0.8075313807531381
+
+	Fold 5:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10, 10, 5), 'random_state': 66, 'solver': 'adam'}
+	Tuning Set Score: 0.8117154811715481
+
+Identifier: Williamtown
+RandomForest, Fold 1: 81.67%
+RandomForest, Fold 2: 80.42%
+RandomForest, Fold 3: 82.92%
+RandomForest, Fold 4: 79.50%
+RandomForest, Fold 5: 80.33%
+KNN, Fold 1: 80.00%
+KNN, Fold 2: 79.58%
+KNN, Fold 3: 81.25%
+KNN, Fold 4: 80.75%
+KNN, Fold 5: 76.15%
+DecisionTree, Fold 1: 81.67%
+DecisionTree, Fold 2: 78.75%
+DecisionTree, Fold 3: 82.50%
+DecisionTree, Fold 4: 79.08%
+DecisionTree, Fold 5: 79.50%
+SGD, Fold 1: 80.42%
+SGD, Fold 2: 81.25%
+SGD, Fold 3: 81.25%
+SGD, Fold 4: 79.08%
+SGD, Fold 5: 80.33%
+MLP, Fold 1: 79.58%
+MLP, Fold 2: 83.33%
+MLP, Fold 3: 80.42%
+MLP, Fold 4: 80.75%
+MLP, Fold 5: 81.17%
+Running pipeline for 'Canberra'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8194444444444444
+
+	Fold 2:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8287037037037037
+
+	Fold 3:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8657407407407407
+
+	Fold 4:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8418604651162791
+
+	Fold 5:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8604651162790697
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8194444444444444
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8240740740740741
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8703703703703703
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8465116279069768
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8232558139534883
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8148148148148148
+
+	Fold 2:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8194444444444444
+
+	Fold 3:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8611111111111112
+
+	Fold 4:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.7906976744186046
+
+	Fold 5:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8604651162790697
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8472222222222222
+
+	Fold 2:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8611111111111112
+
+	Fold 3:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8425925925925926
+
+	Fold 4:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8465116279069768
+
+	Fold 5:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8465116279069768
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10, 10, 5), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.8425925925925926
+
+	Fold 2:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10, 10, 5), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.8611111111111112
+
+	Fold 3:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10, 10, 5), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.8472222222222222
+
+	Fold 4:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10, 10), 'random_state': 66, 'solver': 'adam'}
+	Tuning Set Score: 0.8465116279069768
+
+	Fold 5:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10, 10, 5), 'random_state': 66, 'solver': 'adam'}
+	Tuning Set Score: 0.8697674418604651
+
+Identifier: Canberra
+RandomForest, Fold 1: 81.94%
+RandomForest, Fold 2: 82.87%
+RandomForest, Fold 3: 86.57%
+RandomForest, Fold 4: 84.19%
+RandomForest, Fold 5: 86.05%
+KNN, Fold 1: 81.94%
+KNN, Fold 2: 82.41%
+KNN, Fold 3: 87.04%
+KNN, Fold 4: 84.65%
+KNN, Fold 5: 82.33%
+DecisionTree, Fold 1: 81.48%
+DecisionTree, Fold 2: 81.94%
+DecisionTree, Fold 3: 86.11%
+DecisionTree, Fold 4: 79.07%
+DecisionTree, Fold 5: 86.05%
+SGD, Fold 1: 84.72%
+SGD, Fold 2: 86.11%
+SGD, Fold 3: 84.26%
+SGD, Fold 4: 84.65%
+SGD, Fold 5: 84.65%
+MLP, Fold 1: 84.26%
+MLP, Fold 2: 86.11%
+MLP, Fold 3: 84.72%
+MLP, Fold 4: 84.65%
+MLP, Fold 5: 86.98%
+Running pipeline for 'Sale'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8154761904761905
+
+	Fold 2:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8244047619047619
+
+	Fold 3:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8184523809523809
+
+	Fold 4:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8298507462686567
+
+	Fold 5:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8059701492537313
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.7559523809523809
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8244047619047619
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8184523809523809
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8208955223880597
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.7940298507462686
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8273809523809523
+
+	Fold 2:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8125
+
+	Fold 3:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8303571428571429
+
+	Fold 4:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8328358208955224
+
+	Fold 5:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.808955223880597
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8095238095238095
+
+	Fold 2:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8601190476190477
+
+	Fold 3:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8214285714285714
+
+	Fold 4:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8567164179104477
+
+	Fold 5:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8208955223880597
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 5, 2), 'random_state': 0, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8154761904761905
+
+	Fold 2:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10, 10, 5), 'random_state': 66, 'solver': 'adam'}
+	Tuning Set Score: 0.8511904761904762
+
+	Fold 3:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (5, 2, 1), 'random_state': 0, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8125
+
+	Fold 4:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10, 10, 5), 'random_state': 42, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8477611940298507
+
+	Fold 5:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 5), 'random_state': 66, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.808955223880597
+
+Identifier: Sale
+RandomForest, Fold 1: 81.55%
+RandomForest, Fold 2: 82.44%
+RandomForest, Fold 3: 81.85%
+RandomForest, Fold 4: 82.99%
+RandomForest, Fold 5: 80.60%
+KNN, Fold 1: 75.60%
+KNN, Fold 2: 82.44%
+KNN, Fold 3: 81.85%
+KNN, Fold 4: 82.09%
+KNN, Fold 5: 79.40%
+DecisionTree, Fold 1: 82.74%
+DecisionTree, Fold 2: 81.25%
+DecisionTree, Fold 3: 83.04%
+DecisionTree, Fold 4: 83.28%
+DecisionTree, Fold 5: 80.90%
+SGD, Fold 1: 80.95%
+SGD, Fold 2: 86.01%
+SGD, Fold 3: 82.14%
+SGD, Fold 4: 85.67%
+SGD, Fold 5: 82.09%
+MLP, Fold 1: 81.55%
+MLP, Fold 2: 85.12%
+MLP, Fold 3: 81.25%
+MLP, Fold 4: 84.78%
+MLP, Fold 5: 80.90%
+Running pipeline for 'MelbourneAirport'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8361774744027304
+
+	Fold 2:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8122866894197952
+
+	Fold 3:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8361774744027304
+
+	Fold 4:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8208191126279863
+
+	Fold 5:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8393162393162393
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8156996587030717
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8156996587030717
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8242320819112628
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8122866894197952
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8273504273504273
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8293515358361775
+
+	Fold 2:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8020477815699659
+
+	Fold 3:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8276450511945392
+
+	Fold 4:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8293515358361775
+
+	Fold 5:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8376068376068376
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8361774744027304
+
+	Fold 2:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8293515358361775
+
+	Fold 3:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.825938566552901
+
+	Fold 4:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8447098976109215
+
+	Fold 5:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8444444444444444
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10), 'random_state': 42, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8310580204778157
+
+	Fold 2:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 5), 'random_state': 42, 'solver': 'adam'}
+	Tuning Set Score: 0.8361774744027304
+
+	Fold 3:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10), 'random_state': 42, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8549488054607508
+
+	Fold 4:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10), 'random_state': 42, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8344709897610921
+
+	Fold 5:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 5, 2), 'random_state': 0, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8564102564102564
+
+Identifier: MelbourneAirport
+RandomForest, Fold 1: 83.62%
+RandomForest, Fold 2: 81.23%
+RandomForest, Fold 3: 83.62%
+RandomForest, Fold 4: 82.08%
+RandomForest, Fold 5: 83.93%
+KNN, Fold 1: 81.57%
+KNN, Fold 2: 81.57%
+KNN, Fold 3: 82.42%
+KNN, Fold 4: 81.23%
+KNN, Fold 5: 82.74%
+DecisionTree, Fold 1: 82.94%
+DecisionTree, Fold 2: 80.20%
+DecisionTree, Fold 3: 82.76%
+DecisionTree, Fold 4: 82.94%
+DecisionTree, Fold 5: 83.76%
+SGD, Fold 1: 83.62%
+SGD, Fold 2: 82.94%
+SGD, Fold 3: 82.59%
+SGD, Fold 4: 84.47%
+SGD, Fold 5: 84.44%
+MLP, Fold 1: 83.11%
+MLP, Fold 2: 83.62%
+MLP, Fold 3: 85.49%
+MLP, Fold 4: 83.45%
+MLP, Fold 5: 85.64%
+Running pipeline for 'Melbourne'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.7973684210526316
+
+	Fold 2:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8210526315789474
+
+	Fold 3:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8210526315789474
+
+	Fold 4:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.7941952506596306
+
+	Fold 5:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8073878627968337
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.7789473684210526
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.7947368421052632
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.781578947368421
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.7915567282321899
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.7941952506596306
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.7763157894736842
+
+	Fold 2:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8026315789473685
+
+	Fold 3:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8026315789473685
+
+	Fold 4:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.7862796833773087
+
+	Fold 5:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.7994722955145118
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8026315789473685
+
+	Fold 2:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8
+
+	Fold 3:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.7894736842105263
+
+	Fold 4:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8284960422163589
+
+	Fold 5:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8126649076517151
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (5, 2, 1), 'random_state': 0, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8157894736842105
+
+	Fold 2:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.8131578947368421
+
+	Fold 3:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10, 10), 'random_state': 0, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8026315789473685
+
+	Fold 4:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (5, 2, 1), 'random_state': 42, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8311345646437994
+
+	Fold 5:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 5, 2), 'random_state': 42, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8364116094986808
+
+Identifier: Melbourne
+RandomForest, Fold 1: 79.74%
+RandomForest, Fold 2: 82.11%
+RandomForest, Fold 3: 82.11%
+RandomForest, Fold 4: 79.42%
+RandomForest, Fold 5: 80.74%
+KNN, Fold 1: 77.89%
+KNN, Fold 2: 79.47%
+KNN, Fold 3: 78.16%
+KNN, Fold 4: 79.16%
+KNN, Fold 5: 79.42%
+DecisionTree, Fold 1: 77.63%
+DecisionTree, Fold 2: 80.26%
+DecisionTree, Fold 3: 80.26%
+DecisionTree, Fold 4: 78.63%
+DecisionTree, Fold 5: 79.95%
+SGD, Fold 1: 80.26%
+SGD, Fold 2: 80.00%
+SGD, Fold 3: 78.95%
+SGD, Fold 4: 82.85%
+SGD, Fold 5: 81.27%
+MLP, Fold 1: 81.58%
+MLP, Fold 2: 81.32%
+MLP, Fold 3: 80.26%
+MLP, Fold 4: 83.11%
+MLP, Fold 5: 83.64%
+Running pipeline for 'Mildura'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.9171483622350675
+
+	Fold 2:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.9017341040462428
+
+	Fold 3:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.9075144508670521
+
+	Fold 4:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.9094412331406551
+
+	Fold 5:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.915057915057915
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.905587668593449
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.9036608863198459
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.9210019267822736
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8959537572254336
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.9073359073359073
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.9152215799614644
+
+	Fold 2:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8998073217726397
+
+	Fold 3:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.9132947976878613
+
+	Fold 4:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.9075144508670521
+
+	Fold 5:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.9111969111969112
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.9171483622350675
+
+	Fold 2:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.9152215799614644
+
+	Fold 3:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.9094412331406551
+
+	Fold 4:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.905587668593449
+
+	Fold 5:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.916988416988417
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10, 10, 5), 'random_state': 66, 'solver': 'adam'}
+	Tuning Set Score: 0.9267822736030829
+
+	Fold 2:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10, 10), 'random_state': 0, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.9113680154142582
+
+	Fold 3:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10, 10), 'random_state': 42, 'solver': 'adam'}
+	Tuning Set Score: 0.9152215799614644
+
+	Fold 4:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 5, 2), 'random_state': 42, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.9171483622350675
+
+	Fold 5:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10, 10, 5), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.9266409266409267
+
+Identifier: Mildura
+RandomForest, Fold 1: 91.71%
+RandomForest, Fold 2: 90.17%
+RandomForest, Fold 3: 90.75%
+RandomForest, Fold 4: 90.94%
+RandomForest, Fold 5: 91.51%
+KNN, Fold 1: 90.56%
+KNN, Fold 2: 90.37%
+KNN, Fold 3: 92.10%
+KNN, Fold 4: 89.60%
+KNN, Fold 5: 90.73%
+DecisionTree, Fold 1: 91.52%
+DecisionTree, Fold 2: 89.98%
+DecisionTree, Fold 3: 91.33%
+DecisionTree, Fold 4: 90.75%
+DecisionTree, Fold 5: 91.12%
+SGD, Fold 1: 91.71%
+SGD, Fold 2: 91.52%
+SGD, Fold 3: 90.94%
+SGD, Fold 4: 90.56%
+SGD, Fold 5: 91.70%
+MLP, Fold 1: 92.68%
+MLP, Fold 2: 91.14%
+MLP, Fold 3: 91.52%
+MLP, Fold 4: 91.71%
+MLP, Fold 5: 92.66%
+Running pipeline for 'Portland'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.7989276139410187
+
+	Fold 2:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.774798927613941
+
+	Fold 3:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.7935656836461126
+
+	Fold 4:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.7741935483870968
+
+	Fold 5:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.7956989247311828
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.7587131367292225
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.739946380697051
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.7319034852546917
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.728494623655914
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.706989247311828
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.7372654155495979
+
+	Fold 2:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.6916890080428955
+
+	Fold 3:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.7587131367292225
+
+	Fold 4:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.7473118279569892
+
+	Fold 5:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.7768817204301075
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.7962466487935657
+
+	Fold 2:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.7989276139410187
+
+	Fold 3:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.7774798927613941
+
+	Fold 4:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.7311827956989247
+
+	Fold 5:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.793010752688172
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (5, 2, 1), 'random_state': 0, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8016085790884718
+
+	Fold 2:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 5, 2), 'random_state': 66, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.7828418230563002
+
+	Fold 3:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (5, 2, 1), 'random_state': 0, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8016085790884718
+
+	Fold 4:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10, 10, 5), 'random_state': 42, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.7661290322580645
+
+	Fold 5:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 5), 'random_state': 0, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8091397849462365
+
+Identifier: Portland
+RandomForest, Fold 1: 79.89%
+RandomForest, Fold 2: 77.48%
+RandomForest, Fold 3: 79.36%
+RandomForest, Fold 4: 77.42%
+RandomForest, Fold 5: 79.57%
+KNN, Fold 1: 75.87%
+KNN, Fold 2: 73.99%
+KNN, Fold 3: 73.19%
+KNN, Fold 4: 72.85%
+KNN, Fold 5: 70.70%
+DecisionTree, Fold 1: 73.73%
+DecisionTree, Fold 2: 69.17%
+DecisionTree, Fold 3: 75.87%
+DecisionTree, Fold 4: 74.73%
+DecisionTree, Fold 5: 77.69%
+SGD, Fold 1: 79.62%
+SGD, Fold 2: 79.89%
+SGD, Fold 3: 77.75%
+SGD, Fold 4: 73.12%
+SGD, Fold 5: 79.30%
+MLP, Fold 1: 80.16%
+MLP, Fold 2: 78.28%
+MLP, Fold 3: 80.16%
+MLP, Fold 4: 76.61%
+MLP, Fold 5: 80.91%
+Running pipeline for 'Watsonia'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8241758241758241
+
+	Fold 2:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8241758241758241
+
+	Fold 3:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.793040293040293
+
+	Fold 4:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8131868131868132
+
+	Fold 5:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8296703296703297
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8186813186813187
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.7967032967032966
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.793040293040293
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.7893772893772893
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.7967032967032966
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.815018315018315
+
+	Fold 2:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8003663003663004
+
+	Fold 3:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.7857142857142857
+
+	Fold 4:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8021978021978022
+
+	Fold 5:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.815018315018315
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8351648351648352
+
+	Fold 2:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8168498168498168
+
+	Fold 3:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8095238095238095
+
+	Fold 4:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8186813186813187
+
+	Fold 5:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8296703296703297
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10, 10, 5), 'random_state': 42, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8388278388278388
+
+	Fold 2:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10, 10, 5), 'random_state': 66, 'solver': 'adam'}
+	Tuning Set Score: 0.8168498168498168
+
+	Fold 3:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 5, 2), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.8131868131868132
+
+	Fold 4:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10), 'random_state': 42, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8076923076923077
+
+	Fold 5:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 5), 'random_state': 0, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8186813186813187
+
+Identifier: Watsonia
+RandomForest, Fold 1: 82.42%
+RandomForest, Fold 2: 82.42%
+RandomForest, Fold 3: 79.30%
+RandomForest, Fold 4: 81.32%
+RandomForest, Fold 5: 82.97%
+KNN, Fold 1: 81.87%
+KNN, Fold 2: 79.67%
+KNN, Fold 3: 79.30%
+KNN, Fold 4: 78.94%
+KNN, Fold 5: 79.67%
+DecisionTree, Fold 1: 81.50%
+DecisionTree, Fold 2: 80.04%
+DecisionTree, Fold 3: 78.57%
+DecisionTree, Fold 4: 80.22%
+DecisionTree, Fold 5: 81.50%
+SGD, Fold 1: 83.52%
+SGD, Fold 2: 81.68%
+SGD, Fold 3: 80.95%
+SGD, Fold 4: 81.87%
+SGD, Fold 5: 82.97%
+MLP, Fold 1: 83.88%
+MLP, Fold 2: 81.68%
+MLP, Fold 3: 81.32%
+MLP, Fold 4: 80.77%
+MLP, Fold 5: 81.87%
+Running pipeline for 'Brisbane'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8612521150592216
+
+	Fold 2:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8612521150592216
+
+	Fold 3:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8527918781725888
+
+	Fold 4:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.847457627118644
+
+	Fold 5:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8338983050847457
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8494077834179357
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8274111675126904
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8477157360406091
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8254237288135593
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8271186440677966
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8663282571912013
+
+	Fold 2:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8646362098138748
+
+	Fold 3:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8527918781725888
+
+	Fold 4:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.847457627118644
+
+	Fold 5:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8305084745762712
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.871404399323181
+
+	Fold 2:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8544839255499154
+
+	Fold 3:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8358714043993232
+
+	Fold 4:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.847457627118644
+
+	Fold 5:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8271186440677966
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10, 10), 'random_state': 66, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8646362098138748
+
+	Fold 2:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10, 10, 5), 'random_state': 66, 'solver': 'adam'}
+	Tuning Set Score: 0.8612521150592216
+
+	Fold 3:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 5), 'random_state': 66, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8578680203045685
+
+	Fold 4:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 5, 2), 'random_state': 66, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8457627118644068
+
+	Fold 5:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10, 10), 'random_state': 42, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8457627118644068
+
+Identifier: Brisbane
+RandomForest, Fold 1: 86.13%
+RandomForest, Fold 2: 86.13%
+RandomForest, Fold 3: 85.28%
+RandomForest, Fold 4: 84.75%
+RandomForest, Fold 5: 83.39%
+KNN, Fold 1: 84.94%
+KNN, Fold 2: 82.74%
+KNN, Fold 3: 84.77%
+KNN, Fold 4: 82.54%
+KNN, Fold 5: 82.71%
+DecisionTree, Fold 1: 86.63%
+DecisionTree, Fold 2: 86.46%
+DecisionTree, Fold 3: 85.28%
+DecisionTree, Fold 4: 84.75%
+DecisionTree, Fold 5: 83.05%
+SGD, Fold 1: 87.14%
+SGD, Fold 2: 85.45%
+SGD, Fold 3: 83.59%
+SGD, Fold 4: 84.75%
+SGD, Fold 5: 82.71%
+MLP, Fold 1: 86.46%
+MLP, Fold 2: 86.13%
+MLP, Fold 3: 85.79%
+MLP, Fold 4: 84.58%
+MLP, Fold 5: 84.58%
+Running pipeline for 'Cairns'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.7934560327198364
+
+	Fold 2:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.7811860940695297
+
+	Fold 3:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.7995910020449898
+
+	Fold 4:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8179959100204499
+
+	Fold 5:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8073770491803278
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.7975460122699386
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8159509202453987
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.7750511247443763
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.7627811860940695
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8135245901639344
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.7914110429447853
+
+	Fold 2:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.7648261758691206
+
+	Fold 3:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.7770961145194274
+
+	Fold 4:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.7934560327198364
+
+	Fold 5:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.7950819672131147
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.7995910020449898
+
+	Fold 2:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.7934560327198364
+
+	Fold 3:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.803680981595092
+
+	Fold 4:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8139059304703476
+
+	Fold 5:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8258196721311475
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 5, 2), 'random_state': 42, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8139059304703476
+
+	Fold 2:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 5, 2), 'random_state': 42, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8241308793456033
+
+	Fold 3:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10, 10, 5), 'random_state': 0, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8057259713701431
+
+	Fold 4:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 5), 'random_state': 0, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.83640081799591
+
+	Fold 5:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10, 10, 5), 'random_state': 0, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8340163934426229
+
+Identifier: Cairns
+RandomForest, Fold 1: 79.35%
+RandomForest, Fold 2: 78.12%
+RandomForest, Fold 3: 79.96%
+RandomForest, Fold 4: 81.80%
+RandomForest, Fold 5: 80.74%
+KNN, Fold 1: 79.75%
+KNN, Fold 2: 81.60%
+KNN, Fold 3: 77.51%
+KNN, Fold 4: 76.28%
+KNN, Fold 5: 81.35%
+DecisionTree, Fold 1: 79.14%
+DecisionTree, Fold 2: 76.48%
+DecisionTree, Fold 3: 77.71%
+DecisionTree, Fold 4: 79.35%
+DecisionTree, Fold 5: 79.51%
+SGD, Fold 1: 79.96%
+SGD, Fold 2: 79.35%
+SGD, Fold 3: 80.37%
+SGD, Fold 4: 81.39%
+SGD, Fold 5: 82.58%
+MLP, Fold 1: 81.39%
+MLP, Fold 2: 82.41%
+MLP, Fold 3: 80.57%
+MLP, Fold 4: 83.64%
+MLP, Fold 5: 83.40%
+Running pipeline for 'Townsville'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8884297520661157
+
+	Fold 2:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8884297520661157
+
+	Fold 3:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8842975206611571
+
+	Fold 4:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8801652892561983
+
+	Fold 5:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8944099378881988
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.871900826446281
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8574380165289256
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8636363636363636
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8636363636363636
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8716356107660456
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8822314049586777
+
+	Fold 2:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.890495867768595
+
+	Fold 3:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.878099173553719
+
+	Fold 4:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8739669421487604
+
+	Fold 5:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8861283643892339
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8822314049586777
+
+	Fold 2:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8884297520661157
+
+	Fold 3:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8863636363636364
+
+	Fold 4:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.878099173553719
+
+	Fold 5:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8923395445134575
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (5, 2, 1), 'random_state': 0, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8884297520661157
+
+	Fold 2:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.9049586776859504
+
+	Fold 3:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10, 10, 5), 'random_state': 42, 'solver': 'adam'}
+	Tuning Set Score: 0.8863636363636364
+
+	Fold 4:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10, 10), 'random_state': 42, 'solver': 'adam'}
+	Tuning Set Score: 0.8739669421487604
+
+	Fold 5:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.9006211180124224
+
+Identifier: Townsville
+RandomForest, Fold 1: 88.84%
+RandomForest, Fold 2: 88.84%
+RandomForest, Fold 3: 88.43%
+RandomForest, Fold 4: 88.02%
+RandomForest, Fold 5: 89.44%
+KNN, Fold 1: 87.19%
+KNN, Fold 2: 85.74%
+KNN, Fold 3: 86.36%
+KNN, Fold 4: 86.36%
+KNN, Fold 5: 87.16%
+DecisionTree, Fold 1: 88.22%
+DecisionTree, Fold 2: 89.05%
+DecisionTree, Fold 3: 87.81%
+DecisionTree, Fold 4: 87.40%
+DecisionTree, Fold 5: 88.61%
+SGD, Fold 1: 88.22%
+SGD, Fold 2: 88.84%
+SGD, Fold 3: 88.64%
+SGD, Fold 4: 87.81%
+SGD, Fold 5: 89.23%
+MLP, Fold 1: 88.84%
+MLP, Fold 2: 90.50%
+MLP, Fold 3: 88.64%
+MLP, Fold 4: 87.40%
+MLP, Fold 5: 90.06%
+Running pipeline for 'MountGambier'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8052738336713996
+
+	Fold 2:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8052738336713996
+
+	Fold 3:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8174442190669371
+
+	Fold 4:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8377281947261663
+
+	Fold 5:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.821501014198783
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.7971602434077079
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8052738336713996
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8113590263691683
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8235294117647058
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8073022312373225
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.7870182555780934
+
+	Fold 2:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.7789046653144016
+
+	Fold 3:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.7890466531440162
+
+	Fold 4:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.7647058823529411
+
+	Fold 5:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.7890466531440162
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8255578093306288
+
+	Fold 2:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8235294117647058
+
+	Fold 3:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8073022312373225
+
+	Fold 4:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8438133874239351
+
+	Fold 5:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8336713995943205
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10, 10), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.8336713995943205
+
+	Fold 2:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 5), 'random_state': 42, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8336713995943205
+
+	Fold 3:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (5, 2, 1), 'random_state': 0, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8356997971602435
+
+	Fold 4:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 5), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.8701825557809331
+
+	Fold 5:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (5, 2, 1), 'random_state': 42, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8417849898580122
+
+Identifier: MountGambier
+RandomForest, Fold 1: 80.53%
+RandomForest, Fold 2: 80.53%
+RandomForest, Fold 3: 81.74%
+RandomForest, Fold 4: 83.77%
+RandomForest, Fold 5: 82.15%
+KNN, Fold 1: 79.72%
+KNN, Fold 2: 80.53%
+KNN, Fold 3: 81.14%
+KNN, Fold 4: 82.35%
+KNN, Fold 5: 80.73%
+DecisionTree, Fold 1: 78.70%
+DecisionTree, Fold 2: 77.89%
+DecisionTree, Fold 3: 78.90%
+DecisionTree, Fold 4: 76.47%
+DecisionTree, Fold 5: 78.90%
+SGD, Fold 1: 82.56%
+SGD, Fold 2: 82.35%
+SGD, Fold 3: 80.73%
+SGD, Fold 4: 84.38%
+SGD, Fold 5: 83.37%
+MLP, Fold 1: 83.37%
+MLP, Fold 2: 83.37%
+MLP, Fold 3: 83.57%
+MLP, Fold 4: 87.02%
+MLP, Fold 5: 84.18%
+Running pipeline for 'Nuriootpa'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8507462686567164
+
+	Fold 2:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8855721393034826
+
+	Fold 3:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8681592039800995
+
+	Fold 4:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8478802992518704
+
+	Fold 5:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8329177057356608
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8532338308457711
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8532338308457711
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8731343283582089
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8628428927680798
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.830423940149626
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8507462686567164
+
+	Fold 2:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8781094527363185
+
+	Fold 3:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8681592039800995
+
+	Fold 4:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8478802992518704
+
+	Fold 5:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8254364089775561
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8731343283582089
+
+	Fold 2:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8880597014925373
+
+	Fold 3:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8781094527363185
+
+	Fold 4:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8827930174563591
+
+	Fold 5:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.85785536159601
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 5, 2), 'random_state': 42, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8781094527363185
+
+	Fold 2:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 5), 'random_state': 66, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8781094527363185
+
+	Fold 3:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 5), 'random_state': 66, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8781094527363185
+
+	Fold 4:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10, 10, 5), 'random_state': 66, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.885286783042394
+
+	Fold 5:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 5, 2), 'random_state': 42, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8528678304239401
+
+Identifier: Nuriootpa
+RandomForest, Fold 1: 85.07%
+RandomForest, Fold 2: 88.56%
+RandomForest, Fold 3: 86.82%
+RandomForest, Fold 4: 84.79%
+RandomForest, Fold 5: 83.29%
+KNN, Fold 1: 85.32%
+KNN, Fold 2: 85.32%
+KNN, Fold 3: 87.31%
+KNN, Fold 4: 86.28%
+KNN, Fold 5: 83.04%
+DecisionTree, Fold 1: 85.07%
+DecisionTree, Fold 2: 87.81%
+DecisionTree, Fold 3: 86.82%
+DecisionTree, Fold 4: 84.79%
+DecisionTree, Fold 5: 82.54%
+SGD, Fold 1: 87.31%
+SGD, Fold 2: 88.81%
+SGD, Fold 3: 87.81%
+SGD, Fold 4: 88.28%
+SGD, Fold 5: 85.79%
+MLP, Fold 1: 87.81%
+MLP, Fold 2: 87.81%
+MLP, Fold 3: 87.81%
+MLP, Fold 4: 88.53%
+MLP, Fold 5: 85.29%
+Running pipeline for 'Woomera'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.9423631123919308
+
+	Fold 2:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.930835734870317
+
+	Fold 3:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.9510086455331412
+
+	Fold 4:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.9452449567723343
+
+	Fold 5:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.9450867052023122
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.9423631123919308
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.9365994236311239
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.9481268011527377
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.9452449567723343
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.9393063583815029
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.9365994236311239
+
+	Fold 2:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.9221902017291066
+
+	Fold 3:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.9423631123919308
+
+	Fold 4:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.9481268011527377
+
+	Fold 5:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.9479768786127167
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.9452449567723343
+
+	Fold 2:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.9452449567723343
+
+	Fold 3:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.9481268011527377
+
+	Fold 4:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.9538904899135446
+
+	Fold 5:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.9393063583815029
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 5), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.9538904899135446
+
+	Fold 2:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 5), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.9510086455331412
+
+	Fold 3:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 5), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.9394812680115274
+
+	Fold 4:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 5), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.962536023054755
+
+	Fold 5:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 5), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.9393063583815029
+
+Identifier: Woomera
+RandomForest, Fold 1: 94.24%
+RandomForest, Fold 2: 93.08%
+RandomForest, Fold 3: 95.10%
+RandomForest, Fold 4: 94.52%
+RandomForest, Fold 5: 94.51%
+KNN, Fold 1: 94.24%
+KNN, Fold 2: 93.66%
+KNN, Fold 3: 94.81%
+KNN, Fold 4: 94.52%
+KNN, Fold 5: 93.93%
+DecisionTree, Fold 1: 93.66%
+DecisionTree, Fold 2: 92.22%
+DecisionTree, Fold 3: 94.24%
+DecisionTree, Fold 4: 94.81%
+DecisionTree, Fold 5: 94.80%
+SGD, Fold 1: 94.52%
+SGD, Fold 2: 94.52%
+SGD, Fold 3: 94.81%
+SGD, Fold 4: 95.39%
+SGD, Fold 5: 93.93%
+MLP, Fold 1: 95.39%
+MLP, Fold 2: 95.10%
+MLP, Fold 3: 93.95%
+MLP, Fold 4: 96.25%
+MLP, Fold 5: 93.93%
+Running pipeline for 'PerthAirport'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8850771869639794
+
+	Fold 2:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8799313893653516
+
+	Fold 3:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8662092624356775
+
+	Fold 4:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8865979381443299
+
+	Fold 5:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8694158075601375
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8987993138936535
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.9108061749571184
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8782161234991424
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8883161512027491
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8780068728522337
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8576329331046312
+
+	Fold 2:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8782161234991424
+
+	Fold 3:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8370497427101201
+
+	Fold 4:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8676975945017182
+
+	Fold 5:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8642611683848798
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.9090909090909091
+
+	Fold 2:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8850771869639794
+
+	Fold 3:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8782161234991424
+
+	Fold 4:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.9072164948453608
+
+	Fold 5:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8900343642611683
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10, 10, 5), 'random_state': 42, 'solver': 'adam'}
+	Tuning Set Score: 0.9193825042881647
+
+	Fold 2:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10, 10, 5), 'random_state': 42, 'solver': 'adam'}
+	Tuning Set Score: 0.9090909090909091
+
+	Fold 3:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (5, 2, 1), 'random_state': 42, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8936535162950258
+
+	Fold 4:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10, 10, 5), 'random_state': 42, 'solver': 'adam'}
+	Tuning Set Score: 0.9054982817869416
+
+	Fold 5:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 5), 'random_state': 0, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.9140893470790378
+
+Identifier: PerthAirport
+RandomForest, Fold 1: 88.51%
+RandomForest, Fold 2: 87.99%
+RandomForest, Fold 3: 86.62%
+RandomForest, Fold 4: 88.66%
+RandomForest, Fold 5: 86.94%
+KNN, Fold 1: 89.88%
+KNN, Fold 2: 91.08%
+KNN, Fold 3: 87.82%
+KNN, Fold 4: 88.83%
+KNN, Fold 5: 87.80%
+DecisionTree, Fold 1: 85.76%
+DecisionTree, Fold 2: 87.82%
+DecisionTree, Fold 3: 83.70%
+DecisionTree, Fold 4: 86.77%
+DecisionTree, Fold 5: 86.43%
+SGD, Fold 1: 90.91%
+SGD, Fold 2: 88.51%
+SGD, Fold 3: 87.82%
+SGD, Fold 4: 90.72%
+SGD, Fold 5: 89.00%
+MLP, Fold 1: 91.94%
+MLP, Fold 2: 90.91%
+MLP, Fold 3: 89.37%
+MLP, Fold 4: 90.55%
+MLP, Fold 5: 91.41%
+Running pipeline for 'Perth'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8628099173553719
+
+	Fold 2:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8677685950413223
+
+	Fold 3:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8991735537190083
+
+	Fold 4:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8727272727272727
+
+	Fold 5:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8628099173553719
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.9074380165289256
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8892561983471075
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8809917355371901
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8793388429752066
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8892561983471075
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.856198347107438
+
+	Fold 2:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8578512396694215
+
+	Fold 3:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8661157024793389
+
+	Fold 4:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8578512396694215
+
+	Fold 5:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.859504132231405
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8925619834710744
+
+	Fold 2:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8776859504132232
+
+	Fold 3:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.9057851239669421
+
+	Fold 4:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8892561983471075
+
+	Fold 5:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8991735537190083
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (5, 2, 1), 'random_state': 42, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.9008264462809917
+
+	Fold 2:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10), 'random_state': 66, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8826446280991735
+
+	Fold 3:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10, 10, 5), 'random_state': 42, 'solver': 'adam'}
+	Tuning Set Score: 0.9074380165289256
+
+	Fold 4:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 5, 2), 'random_state': 66, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8975206611570248
+
+	Fold 5:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 5, 2), 'random_state': 66, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.912396694214876
+
+Identifier: Perth
+RandomForest, Fold 1: 86.28%
+RandomForest, Fold 2: 86.78%
+RandomForest, Fold 3: 89.92%
+RandomForest, Fold 4: 87.27%
+RandomForest, Fold 5: 86.28%
+KNN, Fold 1: 90.74%
+KNN, Fold 2: 88.93%
+KNN, Fold 3: 88.10%
+KNN, Fold 4: 87.93%
+KNN, Fold 5: 88.93%
+DecisionTree, Fold 1: 85.62%
+DecisionTree, Fold 2: 85.79%
+DecisionTree, Fold 3: 86.61%
+DecisionTree, Fold 4: 85.79%
+DecisionTree, Fold 5: 85.95%
+SGD, Fold 1: 89.26%
+SGD, Fold 2: 87.77%
+SGD, Fold 3: 90.58%
+SGD, Fold 4: 88.93%
+SGD, Fold 5: 89.92%
+MLP, Fold 1: 90.08%
+MLP, Fold 2: 88.26%
+MLP, Fold 3: 90.74%
+MLP, Fold 4: 89.75%
+MLP, Fold 5: 91.24%
+Running pipeline for 'Hobart'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.7963917525773195
+
+	Fold 2:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8015463917525774
+
+	Fold 3:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.7938144329896907
+
+	Fold 4:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8195876288659794
+
+	Fold 5:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8036175710594315
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.7809278350515464
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.7835051546391752
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8067010309278351
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8041237113402062
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.7855297157622739
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.7989690721649485
+
+	Fold 2:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.7963917525773195
+
+	Fold 3:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.7783505154639175
+
+	Fold 4:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8015463917525774
+
+	Fold 5:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.7803617571059431
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.7963917525773195
+
+	Fold 2:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8195876288659794
+
+	Fold 3:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8402061855670103
+
+	Fold 4:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8144329896907216
+
+	Fold 5:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8087855297157622
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 5), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.8041237113402062
+
+	Fold 2:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (5, 2, 1), 'random_state': 0, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8092783505154639
+
+	Fold 3:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10, 10), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.8402061855670103
+
+	Fold 4:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 5), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.8195876288659794
+
+	Fold 5:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10, 10), 'random_state': 42, 'solver': 'adam'}
+	Tuning Set Score: 0.8087855297157622
+
+Identifier: Hobart
+RandomForest, Fold 1: 79.64%
+RandomForest, Fold 2: 80.15%
+RandomForest, Fold 3: 79.38%
+RandomForest, Fold 4: 81.96%
+RandomForest, Fold 5: 80.36%
+KNN, Fold 1: 78.09%
+KNN, Fold 2: 78.35%
+KNN, Fold 3: 80.67%
+KNN, Fold 4: 80.41%
+KNN, Fold 5: 78.55%
+DecisionTree, Fold 1: 79.90%
+DecisionTree, Fold 2: 79.64%
+DecisionTree, Fold 3: 77.84%
+DecisionTree, Fold 4: 80.15%
+DecisionTree, Fold 5: 78.04%
+SGD, Fold 1: 79.64%
+SGD, Fold 2: 81.96%
+SGD, Fold 3: 84.02%
+SGD, Fold 4: 81.44%
+SGD, Fold 5: 80.88%
+MLP, Fold 1: 80.41%
+MLP, Fold 2: 80.93%
+MLP, Fold 3: 84.02%
+MLP, Fold 4: 81.96%
+MLP, Fold 5: 80.88%
+Running pipeline for 'AliceSprings'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.9393258426966292
+
+	Fold 2:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.9258426966292135
+
+	Fold 3:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.9415730337078652
+
+	Fold 4:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.9414414414414415
+
+	Fold 5:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.9481981981981982
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.9303370786516854
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.9235955056179775
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.9325842696629213
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.9369369369369369
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.9504504504504504
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.9393258426966292
+
+	Fold 2:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.9258426966292135
+
+	Fold 3:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.9415730337078652
+
+	Fold 4:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.9391891891891891
+
+	Fold 5:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.9436936936936937
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.9325842696629213
+
+	Fold 2:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.9280898876404494
+
+	Fold 3:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.946067415730337
+
+	Fold 4:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.9436936936936937
+
+	Fold 5:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.9481981981981982
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10, 10), 'random_state': 42, 'solver': 'adam'}
+	Tuning Set Score: 0.9370786516853933
+
+	Fold 2:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10, 10, 5), 'random_state': 42, 'solver': 'adam'}
+	Tuning Set Score: 0.9280898876404494
+
+	Fold 3:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.946067415730337
+
+	Fold 4:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 5), 'random_state': 42, 'solver': 'adam'}
+	Tuning Set Score: 0.9459459459459459
+
+	Fold 5:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10, 10), 'random_state': 0, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.9481981981981982
+
+Identifier: AliceSprings
+RandomForest, Fold 1: 93.93%
+RandomForest, Fold 2: 92.58%
+RandomForest, Fold 3: 94.16%
+RandomForest, Fold 4: 94.14%
+RandomForest, Fold 5: 94.82%
+KNN, Fold 1: 93.03%
+KNN, Fold 2: 92.36%
+KNN, Fold 3: 93.26%
+KNN, Fold 4: 93.69%
+KNN, Fold 5: 95.05%
+DecisionTree, Fold 1: 93.93%
+DecisionTree, Fold 2: 92.58%
+DecisionTree, Fold 3: 94.16%
+DecisionTree, Fold 4: 93.92%
+DecisionTree, Fold 5: 94.37%
+SGD, Fold 1: 93.26%
+SGD, Fold 2: 92.81%
+SGD, Fold 3: 94.61%
+SGD, Fold 4: 94.37%
+SGD, Fold 5: 94.82%
+MLP, Fold 1: 93.71%
+MLP, Fold 2: 92.81%
+MLP, Fold 3: 94.61%
+MLP, Fold 4: 94.59%
+MLP, Fold 5: 94.82%
+Running pipeline for 'Darwin'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8613376835236541
+
+	Fold 2:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.831973898858075
+
+	Fold 3:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.826797385620915
+
+	Fold 4:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8480392156862745
+
+	Fold 5:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8545751633986928
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8548123980424144
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8189233278955954
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8235294117647058
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8480392156862745
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8431372549019608
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8629690048939641
+
+	Fold 2:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.831973898858075
+
+	Fold 3:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8218954248366013
+
+	Fold 4:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8464052287581699
+
+	Fold 5:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8513071895424836
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.866231647634584
+
+	Fold 2:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8482871125611745
+
+	Fold 3:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8366013071895425
+
+	Fold 4:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8709150326797386
+
+	Fold 5:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8480392156862745
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 5), 'random_state': 0, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8874388254486134
+
+	Fold 2:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10, 10, 5), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.8711256117455138
+
+	Fold 3:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10), 'random_state': 42, 'solver': 'adam'}
+	Tuning Set Score: 0.8480392156862745
+
+	Fold 4:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10, 10), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.8643790849673203
+
+	Fold 5:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10, 10), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.8709150326797386
+
+Identifier: Darwin
+RandomForest, Fold 1: 86.13%
+RandomForest, Fold 2: 83.20%
+RandomForest, Fold 3: 82.68%
+RandomForest, Fold 4: 84.80%
+RandomForest, Fold 5: 85.46%
+KNN, Fold 1: 85.48%
+KNN, Fold 2: 81.89%
+KNN, Fold 3: 82.35%
+KNN, Fold 4: 84.80%
+KNN, Fold 5: 84.31%
+DecisionTree, Fold 1: 86.30%
+DecisionTree, Fold 2: 83.20%
+DecisionTree, Fold 3: 82.19%
+DecisionTree, Fold 4: 84.64%
+DecisionTree, Fold 5: 85.13%
+SGD, Fold 1: 86.62%
+SGD, Fold 2: 84.83%
+SGD, Fold 3: 83.66%
+SGD, Fold 4: 87.09%
+SGD, Fold 5: 84.80%
+MLP, Fold 1: 88.74%
+MLP, Fold 2: 87.11%
+MLP, Fold 3: 84.80%
+MLP, Fold 4: 86.44%
+MLP, Fold 5: 87.09%
+
+Training Seasons
+
+
+Running pipeline for 'Spring'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8352152434721242
+
+	Fold 2:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8376279562301447
+
+	Fold 3:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8397458524532297
+
+	Fold 4:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8383339216378397
+
+	Fold 5:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8393928697493823
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.839802399435427
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8351570773032121
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8330391810801271
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8404518178609248
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8450405930109425
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8330980945659845
+
+	Fold 2:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.830921284857042
+
+	Fold 3:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8333921637839746
+
+	Fold 4:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8242146134839393
+
+	Fold 5:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8263325097070243
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8496824276640791
+
+	Fold 2:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8471584892340275
+
+	Fold 3:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8485704200494176
+
+	Fold 4:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8545711260148253
+
+	Fold 5:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8464525238263325
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 5, 2), 'random_state': 66, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8602681721947777
+
+	Fold 2:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 5, 2), 'random_state': 0, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.84680550653018
+
+	Fold 3:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 5, 2), 'random_state': 42, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8623367454994705
+
+	Fold 4:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 5), 'random_state': 0, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8595128838686904
+
+	Fold 5:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (5, 2, 1), 'random_state': 0, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.862689728203318
+
+Identifier: Spring
+RandomForest, Fold 1: 83.52%
+RandomForest, Fold 2: 83.76%
+RandomForest, Fold 3: 83.97%
+RandomForest, Fold 4: 83.83%
+RandomForest, Fold 5: 83.94%
+KNN, Fold 1: 83.98%
+KNN, Fold 2: 83.52%
+KNN, Fold 3: 83.30%
+KNN, Fold 4: 84.05%
+KNN, Fold 5: 84.50%
+DecisionTree, Fold 1: 83.31%
+DecisionTree, Fold 2: 83.09%
+DecisionTree, Fold 3: 83.34%
+DecisionTree, Fold 4: 82.42%
+DecisionTree, Fold 5: 82.63%
+SGD, Fold 1: 84.97%
+SGD, Fold 2: 84.72%
+SGD, Fold 3: 84.86%
+SGD, Fold 4: 85.46%
+SGD, Fold 5: 84.65%
+MLP, Fold 1: 86.03%
+MLP, Fold 2: 84.68%
+MLP, Fold 3: 86.23%
+MLP, Fold 4: 85.95%
+MLP, Fold 5: 86.27%
+Running pipeline for 'Summer'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8401162790697675
+
+	Fold 2:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8524709302325582
+
+	Fold 3:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8553779069767442
+
+	Fold 4:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.857921511627907
+
+	Fold 5:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8444767441860465
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8521075581395349
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8535610465116279
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.860828488372093
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8582848837209303
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8531976744186046
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8277616279069767
+
+	Fold 2:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8350290697674418
+
+	Fold 3:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8473837209302325
+
+	Fold 4:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8386627906976745
+
+	Fold 5:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8386627906976745
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8561046511627907
+
+	Fold 2:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8619186046511628
+
+	Fold 3:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8539244186046512
+
+	Fold 4:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8648255813953488
+
+	Fold 5:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.856468023255814
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (5, 2, 1), 'random_state': 42, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8640988372093024
+
+	Fold 2:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10, 10), 'random_state': 66, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8597383720930233
+
+	Fold 3:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 5, 2), 'random_state': 42, 'solver': 'adam'}
+	Tuning Set Score: 0.8655523255813954
+
+	Fold 4:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (5, 2, 1), 'random_state': 66, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8710029069767442
+
+	Fold 5:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 5), 'random_state': 42, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8619186046511628
+
+Identifier: Summer
+RandomForest, Fold 1: 84.01%
+RandomForest, Fold 2: 85.25%
+RandomForest, Fold 3: 85.54%
+RandomForest, Fold 4: 85.79%
+RandomForest, Fold 5: 84.45%
+KNN, Fold 1: 85.21%
+KNN, Fold 2: 85.36%
+KNN, Fold 3: 86.08%
+KNN, Fold 4: 85.83%
+KNN, Fold 5: 85.32%
+DecisionTree, Fold 1: 82.78%
+DecisionTree, Fold 2: 83.50%
+DecisionTree, Fold 3: 84.74%
+DecisionTree, Fold 4: 83.87%
+DecisionTree, Fold 5: 83.87%
+SGD, Fold 1: 85.61%
+SGD, Fold 2: 86.19%
+SGD, Fold 3: 85.39%
+SGD, Fold 4: 86.48%
+SGD, Fold 5: 85.65%
+MLP, Fold 1: 86.41%
+MLP, Fold 2: 85.97%
+MLP, Fold 3: 86.56%
+MLP, Fold 4: 87.10%
+MLP, Fold 5: 86.19%
+Running pipeline for 'Fall'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8337357709555019
+
+	Fold 2:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8358054501552259
+
+	Fold 3:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.836783988957902
+
+	Fold 4:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.839544513457557
+
+	Fold 5:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8360938578329883
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.824767161090031
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8427043808209728
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8354037267080745
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.839544513457557
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8329882677708764
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8299413590893412
+
+	Fold 2:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8254570541566058
+
+	Fold 3:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8233264320220842
+
+	Fold 4:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.828847481021394
+
+	Fold 5:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8243616287094548
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8430493273542601
+
+	Fold 2:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8492583649534322
+
+	Fold 3:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8474810213940649
+
+	Fold 4:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.852311939268461
+
+	Fold 5:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.844375431331953
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10, 10, 5), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.8558123490858917
+
+	Fold 2:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10, 10, 5), 'random_state': 66, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8661607450845119
+
+	Fold 3:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 5, 2), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.8585231193926847
+
+	Fold 4:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10), 'random_state': 42, 'solver': 'adam'}
+	Tuning Set Score: 0.8561076604554866
+
+	Fold 5:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10, 10, 5), 'random_state': 42, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8464458247066943
+
+Identifier: Fall
+RandomForest, Fold 1: 83.37%
+RandomForest, Fold 2: 83.58%
+RandomForest, Fold 3: 83.68%
+RandomForest, Fold 4: 83.95%
+RandomForest, Fold 5: 83.61%
+KNN, Fold 1: 82.48%
+KNN, Fold 2: 84.27%
+KNN, Fold 3: 83.54%
+KNN, Fold 4: 83.95%
+KNN, Fold 5: 83.30%
+DecisionTree, Fold 1: 82.99%
+DecisionTree, Fold 2: 82.55%
+DecisionTree, Fold 3: 82.33%
+DecisionTree, Fold 4: 82.88%
+DecisionTree, Fold 5: 82.44%
+SGD, Fold 1: 84.30%
+SGD, Fold 2: 84.93%
+SGD, Fold 3: 84.75%
+SGD, Fold 4: 85.23%
+SGD, Fold 5: 84.44%
+MLP, Fold 1: 85.58%
+MLP, Fold 2: 86.62%
+MLP, Fold 3: 85.85%
+MLP, Fold 4: 85.61%
+MLP, Fold 5: 84.64%
+Running pipeline for 'Winter'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.826490539093181
+
+	Fold 2:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8225633702249197
+
+	Fold 3:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8303571428571429
+
+	Fold 4:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8307142857142857
+
+	Fold 5:
+	Best parameters: {'max_depth': 2, 'max_features': 0.5}
+	Tuning Set Score: 0.8178571428571428
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8325598000714031
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.835415922884684
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.825
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8389285714285715
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 5, 'weights': 'uniform'}
+	Tuning Set Score: 0.8346428571428571
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8182791860049982
+
+	Fold 2:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8129239557300963
+
+	Fold 3:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8121428571428572
+
+	Fold 4:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8196428571428571
+
+	Fold 5:
+	Best parameters: {'max_depth': 2}
+	Tuning Set Score: 0.8089285714285714
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.841485183862906
+
+	Fold 2:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8375580149946448
+
+	Fold 3:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8285714285714286
+
+	Fold 4:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8464285714285714
+
+	Fold 5:
+	Best parameters: {'alpha': 0.01}
+	Tuning Set Score: 0.8296428571428571
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10), 'random_state': 66, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8518386290610497
+
+	Fold 2:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (5, 2, 1), 'random_state': 0, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8521956444127098
+
+	Fold 3:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 10), 'random_state': 42, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8328571428571429
+
+	Fold 4:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 5, 2), 'random_state': 42, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8567857142857143
+
+	Fold 5:
+	Best parameters: {'activation': 'relu', 'hidden_layer_sizes': (10, 5), 'random_state': 66, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8417857142857142
+
+Identifier: Winter
+RandomForest, Fold 1: 82.65%
+RandomForest, Fold 2: 82.26%
+RandomForest, Fold 3: 83.04%
+RandomForest, Fold 4: 83.07%
+RandomForest, Fold 5: 81.79%
+KNN, Fold 1: 83.26%
+KNN, Fold 2: 83.54%
+KNN, Fold 3: 82.50%
+KNN, Fold 4: 83.89%
+KNN, Fold 5: 83.46%
+DecisionTree, Fold 1: 81.83%
+DecisionTree, Fold 2: 81.29%
+DecisionTree, Fold 3: 81.21%
+DecisionTree, Fold 4: 81.96%
+DecisionTree, Fold 5: 80.89%
+SGD, Fold 1: 84.15%
+SGD, Fold 2: 83.76%
+SGD, Fold 3: 82.86%
+SGD, Fold 4: 84.64%
+SGD, Fold 5: 82.96%
+MLP, Fold 1: 85.18%
+MLP, Fold 2: 85.22%
+MLP, Fold 3: 83.29%
+MLP, Fold 4: 85.68%
+MLP, Fold 5: 84.18%

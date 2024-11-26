@@ -11,7 +11,9 @@ from concurrent.futures import ThreadPoolExecutor
 
 from sklearn.model_selection import StratifiedKFold
 from sklearn.model_selection import GridSearchCV
-file = "/scratch/bwright1/weatherAUS_trimmed_continous_normed.csv"
+#file = "/scratch/bwright1/weatherAUS_trimmed_continous_normed.csv"
+#file = "/home/bwright1/scratch/weatherAUS_full_regression_imputation.csv"
+file = "/scratch/bwright1/weatherAUS_regression_and_mean_mode.csv"
 
 from warnings import filterwarnings #to remove warnings about convergence when altering max_iter
 
@@ -55,7 +57,7 @@ def __do_single_split(train, test, i, X, y, learner, parameters):
     trainX = X.iloc[train]
     trainY = y.iloc[train]
     clf.fit(trainX, trainY)
-    with open("mlp_models/mlp_fold_"+str(i)+".pkl", "wb") as f:
+    with open("models_w_some_regression_imputation/mlp_fold_"+str(i)+".pkl", "wb") as f:
         pickle.dump(clf, f)
     #print("did_fit")
     testX = X.iloc[test]
@@ -90,8 +92,8 @@ def runPipeline(dataSetName):
     parameters = {}
     parameters['solver'] = ['lbfgs', 'sgd', 'adam']
     parameters['activation'] = ['relu', 'tanh']
-    parameters['hidden_layer_sizes'] = [(5,), (10, 5), (10, 10), (5, 2, 1)]
-    parameters['random_state'] = [0]
+    parameters['hidden_layer_sizes'] = [(10, 5), (10, 5, 2), (10, 10), (10, 10, 10), (10, 10, 10, 5), (5, 2, 1)]
+    parameters['random_state'] = [0, 42, 66]
     clf = MLPClassifier()
     MLP_Scores = runTuneTest(clf, parameters, X, y)
 

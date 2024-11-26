@@ -1,0 +1,476 @@
+RUNNING 5-FOLD CV on RF Classifier on WindGustDir
+-----------------------------------
+Executing fold 1
+RUNNING 5-FOLD CV on RF Classifier on WindGustDir
+-----------------------------------
+Executing fold 1
+RUNNING 5-FOLD CV on RF Classifier on WindGustDir
+-----------------------------------
+RUNNING 5-FOLD CV on RF Classifier on WindGustDir
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.35147110953562566
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'max_depth': 10, 'n_estimators': 50}
+	Tuning Set Score: 0.35847217298830203
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'max_depth': 10, 'n_estimators': 50}
+	Tuning Set Score: 0.348192130450195
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.35076214108472176
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'max_depth': 10, 'n_estimators': 50}
+	Tuning Set Score: 0.358915278270117
+
+Test set results
+----------------
+Fold, RFC
+0, 0.351
+1, 0.358
+2, 0.348
+3, 0.351
+4, 0.359
+
+//New//
+## Training without the other discrete features
+## Already better accuracy than the regressors
+
+RUNNING 5-FOLD CV on RF Classifier on WindGustDir
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.22837646224743
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.22881956752924495
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.2227047146401985
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.2293512938674229
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.22926267281105991
+
+Test set results
+----------------
+Fold, RFC
+0, 0.228
+1, 0.229
+2, 0.223
+3, 0.229
+4, 0.229
+RUNNING 5-FOLD CV on RF Classifier on WindDir9am
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.23901098901098902
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.23936547323644097
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.23520028358738035
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.23971995746189295
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.23936547323644097
+
+Test set results
+----------------
+Fold, RFC
+0, 0.239
+1, 0.239
+2, 0.235
+3, 0.240
+4, 0.239
+RUNNING 5-FOLD CV on RF Classifier on WindDir3pm
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.23945409429280398
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.23617511520737328
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.2381247784473591
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.2359092520382843
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.23644097837646225
+
+Test set results
+----------------
+Fold, RFC
+0, 0.239
+1, 0.236
+2, 0.238
+3, 0.236
+4, 0.236
+RUNNING 5-FOLD CV on RF Classifier on RainToday
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'max_depth': 5, 'n_estimators': 25}
+	Tuning Set Score: 0.999911378943637
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'max_depth': 5, 'n_estimators': 25}
+	Tuning Set Score: 1.0
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'max_depth': 5, 'n_estimators': 25}
+	Tuning Set Score: 1.0
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'max_depth': 5, 'n_estimators': 25}
+	Tuning Set Score: 1.0
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'max_depth': 5, 'n_estimators': 25}
+	Tuning Set Score: 1.0
+
+Test set results
+----------------
+Fold, RFC
+0, 1.000
+1, 1.000
+2, 1.000
+3, 1.000
+4, 1.000
+
+
+//new//
+## Training on all features
+RUNNING 5-FOLD CV on RF Classifier on WindGustDir
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.3513824884792627
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.36024459411556187
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.3509393831974477
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.3512938674228997
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.3626373626373626
+
+Test set results
+----------------
+Fold, RFC
+0, 0.351
+1, 0.360
+2, 0.351
+3, 0.351
+4, 0.363
+RUNNING 5-FOLD CV on RF Classifier on WindDir9am
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.30928748670684153
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.3055654023395959
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.30627437079049985
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.3112371499468274
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.3206309819213045
+
+Test set results
+----------------
+Fold, RFC
+0, 0.309
+1, 0.306
+2, 0.306
+3, 0.311
+4, 0.321
+RUNNING 5-FOLD CV on RF Classifier on WindDir3pm
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.34544487770294224
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'max_depth': 10, 'n_estimators': 50}
+	Tuning Set Score: 0.3402162353775257
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.3424317617866005
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.3394186458702588
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.33348103509393834
+
+Test set results
+----------------
+Fold, RFC
+0, 0.345
+1, 0.340
+2, 0.342
+3, 0.339
+4, 0.333
+RUNNING 5-FOLD CV on RF Classifier on RainToday
+-----------------------------------
+Executing fold 1
+	Fold 1:
+	Best parameters: {'max_depth': 5, 'n_estimators': 25}
+	Tuning Set Score: 0.999911378943637
+
+Executing fold 2
+	Fold 2:
+	Best parameters: {'max_depth': 5, 'n_estimators': 25}
+	Tuning Set Score: 1.0
+
+Executing fold 3
+	Fold 3:
+	Best parameters: {'max_depth': 5, 'n_estimators': 50}
+	Tuning Set Score: 1.0
+
+Executing fold 4
+	Fold 4:
+	Best parameters: {'max_depth': 5, 'n_estimators': 50}
+	Tuning Set Score: 1.0
+
+Executing fold 5
+	Fold 5:
+	Best parameters: {'max_depth': 5, 'n_estimators': 25}
+	Tuning Set Score: 1.0
+
+Test set results
+----------------
+Fold, RFC
+0, 1.000
+1, 1.000
+2, 1.000
+3, 1.000
+4, 1.000
+
+
+## Including the rainTomorrow feature
+
+RUNNING 5-FOLD CV on RF Classifier on WindGustDir
+-----------------------------------
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 10, 'n_estimators': 50}
+	Tuning Set Score: 0.3490783410138249
+
+	Fold 2:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.35342077277561146
+
+	Fold 3:
+	Best parameters: {'max_depth': 10, 'n_estimators': 50}
+	Tuning Set Score: 0.34544487770294224
+
+	Fold 4:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.347483161999291
+
+	Fold 5:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.3702587734845799
+
+Test set results
+----------------
+Fold, RFC
+0, 0.349
+1, 0.353
+2, 0.345
+3, 0.347
+4, 0.370
+RUNNING 5-FOLD CV on RF Classifier on WindDir9am
+-----------------------------------
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.3134526763559022
+
+	Fold 2:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.3109712867777384
+
+	Fold 3:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.3056540233959589
+
+	Fold 4:
+	Best parameters: {'max_depth': 50, 'n_estimators': 100}
+	Tuning Set Score: 0.31389578163771714
+
+	Fold 5:
+	Best parameters: {'max_depth': 20, 'n_estimators': 100}
+	Tuning Set Score: 0.3141616448068061
+
+Test set results
+----------------
+Fold, RFC
+0, 0.313
+1, 0.311
+2, 0.306
+3, 0.314
+4, 0.314
+RUNNING 5-FOLD CV on RF Classifier on WindDir3pm
+-----------------------------------
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.3487238567883729
+
+	Fold 2:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.33959588798298473
+
+	Fold 3:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.3362282878411911
+
+	Fold 4:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.3424317617866005
+
+	Fold 5:
+	Best parameters: {'max_depth': 10, 'n_estimators': 100}
+	Tuning Set Score: 0.3315313718539525
+
+Test set results
+----------------
+Fold, RFC
+0, 0.349
+1, 0.340
+2, 0.336
+3, 0.342
+4, 0.332
+RUNNING 5-FOLD CV on RF Classifier on RainToday
+-----------------------------------
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 5, 'n_estimators': 25}
+	Tuning Set Score: 0.999911378943637
+
+	Fold 2:
+	Best parameters: {'max_depth': 5, 'n_estimators': 50}
+	Tuning Set Score: 1.0
+
+	Fold 3:
+	Best parameters: {'max_depth': 5, 'n_estimators': 25}
+	Tuning Set Score: 1.0
+
+	Fold 4:
+	Best parameters: {'max_depth': 5, 'n_estimators': 25}
+	Tuning Set Score: 1.0
+
+	Fold 5:
+	Best parameters: {'max_depth': 5, 'n_estimators': 25}
+	Tuning Set Score: 1.0
+
+Test set results
+----------------
+Fold, RFC
+0, 1.000
+1, 1.000
+2, 1.000
+3, 1.000
+4, 1.000

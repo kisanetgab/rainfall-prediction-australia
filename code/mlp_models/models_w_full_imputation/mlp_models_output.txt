@@ -1,0 +1,37 @@
+// These models were trained on the full-regression imputated data
+
+RUNNING 5-FOLD CV on MLP Classifier
+-----------------------------------
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 5), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.8487288582580259
+
+	Fold 2:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (5, 2, 1), 'random_state': 0, 'solver': 'sgd'}
+	Tuning Set Score: 0.8465487534723443
+
+	Fold 3:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.8489046731600971
+
+	Fold 4:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 10), 'random_state': 0, 'solver': 'adam'}
+	Tuning Set Score: 0.8477741050706801
+
+	Fold 5:
+	Best parameters: {'activation': 'tanh', 'hidden_layer_sizes': (10, 5), 'random_state': 0, 'solver': 'lbfgs'}
+	Tuning Set Score: 0.8470004922990365
+
+Test set results
+----------------
+Fold, MLP
+0, 0.849
+1, 0.847
+2, 0.849
+3, 0.848
+4, 0.847

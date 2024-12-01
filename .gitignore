@@ -22,3 +22,5 @@ __pycache__/
 *.synctex.gz
 
 .ipynb_checkpoints/
+.venv
+

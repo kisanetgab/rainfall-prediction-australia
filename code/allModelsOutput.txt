@@ -1,0 +1,8 @@
+STARTING FOR LOOP
+STARTING FOR LOOP
+Running pipeline for 'remove_drop-loc+date'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5

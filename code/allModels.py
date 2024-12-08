@@ -109,14 +109,20 @@ def __do_single_split(train, test, i, X, y, learner, parameters):
     """
     print(f"Executing fold {i}")
     clf = GridSearchCV(learner, parameters, cv=3)
+    #print("did_grid_search")
     trainX = X.iloc[train]
     trainY = y.iloc[train]
+    if isinstance(learner, SGDClassifier) and len(np.unique(trainY)) < 2:
+        print("Skipping uneven test labels for SGD Classifier on fold", str(i))
+        return i, {"accuracy": 0.0, "no_precision": 0.0, "no_recall": 0.0, "yes_precision": 0.0, "yes_recall": 0.0}, {}
     clf.fit(trainX, trainY)
+    #print("did_fit")
     testX = X.iloc[test]
     testY = y.iloc[test]
     score = clf.score(testX, testY)
     y_predicted = clf.predict(testX)
     report = classification_report(testY, y_predicted, output_dict=True)
+    # print((report))
     scores = {"accuracy": score, "no_precision": report['No']['precision'], "no_recall": report['No']['recall'], "yes_precision": report['Yes']['precision'], "yes_recall": report['Yes']['recall']}
     best_params = clf.best_params_
     return i, scores, best_params
@@ -187,16 +193,17 @@ imputations = ['remove', 'reg-class', 'mean-mode', 'hybrid']
 variations = ['drop-loc+date', 'drop-loc-(month-disc)', 'drop-loc-(month-circ)', 'drop-date-(lat-long)', 
               'disc-month-lat-long', 'disc-month+loc', 'month-circ-lat-long', 'month-circ-lat-long-wind-circ', 
               'split-loc-(drop-date)', 'split-season-(drop-loc)', 'split-loc+season',
-              'split-loc-(month-disc)', 'split-season-(month-circ)', 'split-season-(lat-long)',
-              'rm-temp1', 'rm-temp2', 'rm-temp3', 'rm-temp4', 'rm-temp5', 'rm-temp6', 'rm-pres1', 'rm-pres2', 
-              'rm-hum1', 'rm-hum2', 'rm-1', 'rm-2', 'rm-3', 'rm-4']
+              'split-loc-(month-disc)', 'split-loc-(month-circ)', 'split-season-(lat-long)',
+              'rm-temp1', 'rm-temp2', 'rm-pres1', 'rm-pres2', 'rm-hum1', 'rm-hum2', 'rm-1', 'rm-2', 'rm-3', 'rm-4',
+               'rm-rain', 'rm-all-but-rain', 'rm-all-but-rain+temp']
 
 print("STARTING FOR LOOP")
 dictionary = {}
 for imp in imputations:
     dictionary[imp] = {}
     for var in variations:
-        data = pd.read_csv(f'/scratch/srebarb1/NewCSVs/{imp}_{var}.csv')
+        print("\n\n")
+        data = pd.read_csv(f'/scratch/srebarb1/NewNewCSVs/{imp}_{var}.csv')
         if 'split-loc' in var:
             new_dict = {}
             locs = data.Location.unique()

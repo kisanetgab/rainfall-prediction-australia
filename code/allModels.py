@@ -209,6 +209,7 @@ for imp in imputations:
             locs = data.Location.unique()
             for loc in locs:
                 new_data = data[data.Location == loc]
+                
                 new_dict[loc] = new_runPipeline(new_data, identifier=f'{imp}_{var}_{loc}')
         elif 'split-season' in var:
             new_dict = {}

@@ -191,17 +191,18 @@ def new_runPipeline(data, identifier=""):
 
 imputations = ['remove', 'reg-class', 'mean-mode', 'hybrid']
 variations = ['drop-loc+date', 'drop-loc-(month-disc)', 'drop-loc-(month-circ)', 'drop-date-(lat-long)', 
+              'disc-month-lat-long', 'disc-month+loc', 'month-circ-lat-long', 'month-circ-lat-long-wind-circ']
+'''variations = ['drop-loc+date', 'drop-loc-(month-disc)', 'drop-loc-(month-circ)', 'drop-date-(lat-long)', 
               'disc-month-lat-long', 'disc-month+loc', 'month-circ-lat-long', 'month-circ-lat-long-wind-circ', 
               'split-loc-(drop-date)', 'split-season-(drop-loc)', 'split-loc+season',
               'split-loc-(month-disc)', 'split-loc-(month-circ)', 'split-season-(lat-long)',
               'rm-temp1', 'rm-temp2', 'rm-pres1', 'rm-pres2', 'rm-hum1', 'rm-hum2', 'rm-1', 'rm-2', 'rm-3', 'rm-4',
-               'rm-rain', 'rm-all-but-rain', 'rm-all-but-rain+temp']
+               'rm-rain', 'rm-all-but-rain', 'rm-all-but-rain+temp']'''
 
 print("STARTING FOR LOOP")
 dictionary = {}
 for imp in imputations:
     dictionary[imp] = {}
-    if imp=='remove': variations = []
     for var in variations:
         print("\n\n")
         data = pd.read_csv(f'/scratch/srebarb1/NewNewCSVs/{imp}_{var}.csv')

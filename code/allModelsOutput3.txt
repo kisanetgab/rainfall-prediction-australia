@@ -1,0 +1,3001 @@
+STARTING FOR LOOP
+
+
+
+Running pipeline for 'reg-class_drop-loc+date'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': None, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8503111923766659, 'no_precision': 0.8664745832475818, 'no_recall': 0.954088107324148, 'yes_precision': 0.755550193050193, 'yes_recall': 0.4911372549019608}
+
+	Fold 2:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 10, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8483772284538837, 'no_precision': 0.8608953767332168, 'no_recall': 0.9596156461043376, 'yes_precision': 0.7683307332293292, 'yes_recall': 0.463456712672522}
+
+	Fold 3:
+	Best parameters: {'max_depth': 20, 'min_samples_split': 50, 'n_estimators': 50}
+	Tuning Set Score: {'accuracy': 0.85034635535708, 'no_precision': 0.8659323496773663, 'no_recall': 0.9549471966640982, 'yes_precision': 0.7580331061343719, 'yes_recall': 0.4883939774153074}
+
+	Fold 4:
+	Best parameters: {'max_depth': None, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8490400168788241, 'no_precision': 0.8647971752340285, 'no_recall': 0.9546752481530164, 'yes_precision': 0.7550220480156786, 'yes_recall': 0.48345098039215684}
+
+	Fold 5:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 10, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8486532104930024, 'no_precision': 0.862532152043441, 'no_recall': 0.9575307075193763, 'yes_precision': 0.7624841571609633, 'yes_recall': 0.47184313725490196}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 20, 'weights': 'uniform'}
+	Tuning Set Score: {'accuracy': 0.8376173564471324, 'no_precision': 0.8486410871302957, 'no_recall': 0.9623368382886149, 'yes_precision': 0.7569464755776543, 'yes_recall': 0.4059607843137255}
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8435950631175498, 'no_precision': 0.8573457215888344, 'no_recall': 0.9577573312786113, 'yes_precision': 0.7542194092827004, 'yes_recall': 0.4485570890840652}
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 20, 'weights': 'uniform'}
+	Tuning Set Score: {'accuracy': 0.8381448011533458, 'no_precision': 0.8483361264065119, 'no_recall': 0.9636495490187191, 'yes_precision': 0.7625111045306485, 'yes_recall': 0.4038582183186951}
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8385259160278501, 'no_precision': 0.8536496498117485, 'no_recall': 0.9557177174454969, 'yes_precision': 0.7385603425207385, 'yes_recall': 0.4329411764705882}
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8399676489204585, 'no_precision': 0.8559349593495935, 'no_recall': 0.9543579748900874, 'yes_precision': 0.7376237623762376, 'yes_recall': 0.44407843137254904}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8382502900945884, 'no_precision': 0.8603796945934792, 'no_recall': 0.9448422770123278, 'yes_precision': 0.7108576859111428, 'yes_recall': 0.4693333333333333}
+
+	Fold 2:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8380041492316889, 'no_precision': 0.8650966284614741, 'no_recall': 0.9373611929474686, 'yes_precision': 0.6951246415177587, 'yes_recall': 0.4941969887076537}
+
+	Fold 3:
+	Best parameters: {'criterion': 'gini', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8387425718203875, 'no_precision': 0.8628493127932566, 'no_recall': 0.94184834338032, 'yes_precision': 0.7054637281910009, 'yes_recall': 0.4819636135508156}
+
+	Fold 4:
+	Best parameters: {'criterion': 'gini', 'max_depth': 10, 'min_samples_split': 2}
+	Tuning Set Score: {'accuracy': 0.8290667416836627, 'no_precision': 0.8573030907278165, 'no_recall': 0.9353669038662014, 'yes_precision': 0.6733852496564361, 'yes_recall': 0.4611764705882353}
+
+	Fold 5:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8401083057880301, 'no_precision': 0.8689443087033448, 'no_recall': 0.9349136563477315, 'yes_precision': 0.694468085106383, 'yes_recall': 0.512}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8406062097823411, 'no_precision': 0.8600829807336812, 'no_recall': 0.9489213197969543, 'yes_precision': 0.724853515625, 'yes_recall': 0.46572549019607845}
+
+	Fold 2:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8411688174689687, 'no_precision': 0.8557871684645957, 'no_recall': 0.9564429134750487, 'yes_precision': 0.7458344353345676, 'yes_recall': 0.44228356336260977}
+
+	Fold 3:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8400787650761279, 'no_precision': 0.852286898105314, 'no_recall': 0.9602955173820423, 'yes_precision': 0.7553072625698324, 'yes_recall': 0.424090338770389}
+
+	Fold 4:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8409874112103524, 'no_precision': 0.8591964614817545, 'no_recall': 0.9508679689978697, 'yes_precision': 0.7304153195722457, 'yes_recall': 0.4607058823529412}
+
+	Fold 5:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8403192910893874, 'no_precision': 0.8638893503904304, 'no_recall': 0.9427095136654127, 'yes_precision': 0.7102246675836772, 'yes_recall': 0.48596078431372547}
+
+Identifier: reg-class_drop-loc+date
+RandomForest, Fold 1: 85.03%
+RandomForest, Fold 2: 84.84%
+RandomForest, Fold 3: 85.03%
+RandomForest, Fold 4: 84.90%
+RandomForest, Fold 5: 84.87%
+KNN, Fold 1: 83.76%
+KNN, Fold 2: 84.36%
+KNN, Fold 3: 83.81%
+KNN, Fold 4: 83.85%
+KNN, Fold 5: 84.00%
+DecisionTree, Fold 1: 83.83%
+DecisionTree, Fold 2: 83.80%
+DecisionTree, Fold 3: 83.87%
+DecisionTree, Fold 4: 82.91%
+DecisionTree, Fold 5: 84.01%
+SGD, Fold 1: 84.06%
+SGD, Fold 2: 84.12%
+SGD, Fold 3: 84.01%
+SGD, Fold 4: 84.10%
+SGD, Fold 5: 84.03%
+
+
+
+Running pipeline for 'reg-class_drop-loc-(month-disc)'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 20, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8503815183374943, 'no_precision': 0.8663649454844682, 'no_recall': 0.9543600435097898, 'yes_precision': 0.7564102564102564, 'yes_recall': 0.4905098039215686}
+
+	Fold 2:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 2, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8485530433559548, 'no_precision': 0.8612761455196549, 'no_recall': 0.9592983728414087, 'yes_precision': 0.7676584734799482, 'yes_recall': 0.4653387703889586}
+
+	Fold 3:
+	Best parameters: {'max_depth': 20, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8506276592003938, 'no_precision': 0.8659162798340385, 'no_recall': 0.9554004441825681, 'yes_precision': 0.759765625, 'yes_recall': 0.4880803011292346}
+
+	Fold 4:
+	Best parameters: {'max_depth': 20, 'min_samples_split': 10, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8513608551937548, 'no_precision': 0.8681776897035752, 'no_recall': 0.953134206590219, 'yes_precision': 0.7547438330170778, 'yes_recall': 0.49913725490196076}
+
+	Fold 5:
+	Best parameters: {'max_depth': None, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8514311836275407, 'no_precision': 0.8678544914625093, 'no_recall': 0.9537234283642297, 'yes_precision': 0.7564408396946565, 'yes_recall': 0.49741176470588233}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8387425718203875, 'no_precision': 0.8532621877273829, 'no_recall': 0.9566715010877448, 'yes_precision': 0.7416914347473655, 'yes_recall': 0.43058823529411766}
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8443686486866627, 'no_precision': 0.8574729417487535, 'no_recall': 0.9587544758192449, 'yes_precision': 0.7586206896551724, 'yes_recall': 0.4485570890840652}
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8387777348008018, 'no_precision': 0.8534336326134433, 'no_recall': 0.9564429134750487, 'yes_precision': 0.7411796391058443, 'yes_recall': 0.4316185696361355}
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8382797665095998, 'no_precision': 0.8534650259067358, 'no_recall': 0.955627067941803, 'yes_precision': 0.737814675950723, 'yes_recall': 0.432156862745098}
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.841128068077924, 'no_precision': 0.8552626250354352, 'no_recall': 0.9572134342564474, 'yes_precision': 0.7479305740987984, 'yes_recall': 0.4393725490196078}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8391293646049439, 'no_precision': 0.8618064462741528, 'no_recall': 0.9440264684554025, 'yes_precision': 0.7107728337236534, 'yes_recall': 0.476078431372549}
+
+	Fold 2:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8376173564471324, 'no_precision': 0.8611950805416373, 'no_recall': 0.9426188641617187, 'yes_precision': 0.7048951048951049, 'yes_recall': 0.4742785445420326}
+
+	Fold 3:
+	Best parameters: {'criterion': 'gini', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8387074088399733, 'no_precision': 0.8629641937359808, 'no_recall': 0.9416217196210851, 'yes_precision': 0.7049255441008019, 'yes_recall': 0.4825909661229611}
+
+	Fold 4:
+	Best parameters: {'criterion': 'gini', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8306491314438428, 'no_precision': 0.8584015626948174, 'no_recall': 0.9361374246476001, 'yes_precision': 0.678090015992689, 'yes_recall': 0.4655686274509804}
+
+	Fold 5:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8404247837400661, 'no_precision': 0.8697101388127083, 'no_recall': 0.9342791098218737, 'yes_precision': 0.6938990922524805, 'yes_recall': 0.5156078431372549}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8410984915081402, 'no_precision': 0.8522102220259364, 'no_recall': 0.9620195794053662, 'yes_precision': 0.7627406568516422, 'yes_recall': 0.42258823529411765}
+
+	Fold 2:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.841696262175182, 'no_precision': 0.8546960210058574, 'no_recall': 0.9589810995784798, 'yes_precision': 0.754343105320304, 'yes_recall': 0.43585319949811796}
+
+	Fold 3:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8428918035092654, 'no_precision': 0.8620519362936746, 'no_recall': 0.9494175769387663, 'yes_precision': 0.7304347826086957, 'yes_recall': 0.4742785445420326}
+
+	Fold 4:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8401083057880301, 'no_precision': 0.8600559118566026, 'no_recall': 0.9481938086388977, 'yes_precision': 0.7221682061254254, 'yes_recall': 0.4660392156862745}
+
+	Fold 5:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8412335607286026, 'no_precision': 0.8648232848232849, 'no_recall': 0.9427095136654127, 'yes_precision': 0.7119416590701915, 'yes_recall': 0.4900392156862745}
+
+Identifier: reg-class_drop-loc-(month-disc)
+RandomForest, Fold 1: 85.04%
+RandomForest, Fold 2: 84.86%
+RandomForest, Fold 3: 85.06%
+RandomForest, Fold 4: 85.14%
+RandomForest, Fold 5: 85.14%
+KNN, Fold 1: 83.87%
+KNN, Fold 2: 84.44%
+KNN, Fold 3: 83.88%
+KNN, Fold 4: 83.83%
+KNN, Fold 5: 84.11%
+DecisionTree, Fold 1: 83.91%
+DecisionTree, Fold 2: 83.76%
+DecisionTree, Fold 3: 83.87%
+DecisionTree, Fold 4: 83.06%
+DecisionTree, Fold 5: 84.04%
+SGD, Fold 1: 84.11%
+SGD, Fold 2: 84.17%
+SGD, Fold 3: 84.29%
+SGD, Fold 4: 84.01%
+SGD, Fold 5: 84.12%
+
+
+
+Running pipeline for 'reg-class_drop-loc-(month-circ)'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': None, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8504518442983228, 'no_precision': 0.8661951560508244, 'no_recall': 0.9547226250906454, 'yes_precision': 0.7575242718446602, 'yes_recall': 0.4895686274509804}
+
+	Fold 2:
+	Best parameters: {'max_depth': None, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8520693413973769, 'no_precision': 0.867316711922982, 'no_recall': 0.9554910936862621, 'yes_precision': 0.7624001935639971, 'yes_recall': 0.4941969887076537}
+
+	Fold 3:
+	Best parameters: {'max_depth': 20, 'min_samples_split': 10, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8527726010056612, 'no_precision': 0.8685165333553229, 'no_recall': 0.9547658976567104, 'yes_precision': 0.7615292712066906, 'yes_recall': 0.4998431618569636}
+
+	Fold 4:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 2, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8458400731415712, 'no_precision': 0.85809195867936, 'no_recall': 0.9600688936228075, 'yes_precision': 0.7652544630961897, 'yes_recall': 0.45050980392156864}
+
+	Fold 5:
+	Best parameters: {'max_depth': 20, 'min_samples_split': 50, 'n_estimators': 50}
+	Tuning Set Score: {'accuracy': 0.8511850341092904, 'no_precision': 0.8677859824264675, 'no_recall': 0.9534514798531478, 'yes_precision': 0.7553014057660233, 'yes_recall': 0.4972549019607843}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.836421815113049, 'no_precision': 0.8497509239916439, 'no_recall': 0.9586656997824511, 'yes_precision': 0.7428813081477305, 'yes_recall': 0.41333333333333333}
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8387425718203875, 'no_precision': 0.8524299253881831, 'no_recall': 0.9579839550378462, 'yes_precision': 0.745609220636663, 'yes_recall': 0.42612923462986196}
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8384261049966595, 'no_precision': 0.8511296936560264, 'no_recall': 0.9595703213524905, 'yes_precision': 0.7497896213183731, 'yes_recall': 0.419228356336261}
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8348336732540966, 'no_precision': 0.8492478481216315, 'no_recall': 0.9569868104972126, 'yes_precision': 0.7346196868008948, 'yes_recall': 0.412078431372549}
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8386665728954216, 'no_precision': 0.8523327553530384, 'no_recall': 0.9580292797896931, 'yes_precision': 0.745534487496565, 'yes_recall': 0.4255686274509804}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.838988712683287, 'no_precision': 0.8624435139504996, 'no_recall': 0.9428480783176215, 'yes_precision': 0.7079666512274201, 'yes_recall': 0.47952941176470587}
+
+	Fold 2:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8396568093111572, 'no_precision': 0.8645395093097846, 'no_recall': 0.9407152245841454, 'yes_precision': 0.7048736462093863, 'yes_recall': 0.48996235884567124}
+
+	Fold 3:
+	Best parameters: {'criterion': 'gini', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8385667569183164, 'no_precision': 0.8640910227556889, 'no_recall': 0.9397180800435118, 'yes_precision': 0.7007874015748031, 'yes_recall': 0.4885508155583438}
+
+	Fold 4:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8347985090372038, 'no_precision': 0.8571428571428571, 'no_recall': 0.9444771789874451, 'yes_precision': 0.7031742185606978, 'yes_recall': 0.4552156862745098}
+
+	Fold 5:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8410577396441381, 'no_precision': 0.8681946018553499, 'no_recall': 0.9374518424511625, 'yes_precision': 0.7009750812567714, 'yes_recall': 0.5074509803921569}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8432785962938218, 'no_precision': 0.8630458987999505, 'no_recall': 0.9485134155184917, 'yes_precision': 0.7288782816229117, 'yes_recall': 0.47905882352941176}
+
+	Fold 2:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8424346847638806, 'no_precision': 0.8654997505404955, 'no_recall': 0.9435253591986584, 'yes_precision': 0.715979028949168, 'yes_recall': 0.49262860727728985}
+
+	Fold 3:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8433137592742361, 'no_precision': 0.864881667841008, 'no_recall': 0.9457915967910075, 'yes_precision': 0.7226345083487941, 'yes_recall': 0.4887076537013802}
+
+	Fold 4:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8407060974752092, 'no_precision': 0.8663240148761021, 'no_recall': 0.9396727552916648, 'yes_precision': 0.70468160639006, 'yes_recall': 0.49819607843137254}
+
+	Fold 5:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8403544553062803, 'no_precision': 0.8547884187082405, 'no_recall': 0.9567601867379776, 'yes_precision': 0.7451242318995458, 'yes_recall': 0.43749019607843137}
+
+Identifier: reg-class_drop-loc-(month-circ)
+RandomForest, Fold 1: 85.05%
+RandomForest, Fold 2: 85.21%
+RandomForest, Fold 3: 85.28%
+RandomForest, Fold 4: 84.58%
+RandomForest, Fold 5: 85.12%
+KNN, Fold 1: 83.64%
+KNN, Fold 2: 83.87%
+KNN, Fold 3: 83.84%
+KNN, Fold 4: 83.48%
+KNN, Fold 5: 83.87%
+DecisionTree, Fold 1: 83.90%
+DecisionTree, Fold 2: 83.97%
+DecisionTree, Fold 3: 83.86%
+DecisionTree, Fold 4: 83.48%
+DecisionTree, Fold 5: 84.11%
+SGD, Fold 1: 84.33%
+SGD, Fold 2: 84.24%
+SGD, Fold 3: 84.33%
+SGD, Fold 4: 84.07%
+SGD, Fold 5: 84.04%
+
+
+
+Running pipeline for 'reg-class_drop-date-(lat-long)'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8501002144941805, 'no_precision': 0.8617942360066664, 'no_recall': 0.9608865119651921, 'yes_precision': 0.7751433038040646, 'yes_recall': 0.4666666666666667}
+
+	Fold 2:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 10, 'n_estimators': 50}
+	Tuning Set Score: {'accuracy': 0.8530187418685607, 'no_precision': 0.8627236217597664, 'no_recall': 0.963921497529801, 'yes_precision': 0.7898627243928195, 'yes_recall': 0.46925972396486826}
+
+	Fold 3:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 10, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8517177115932346, 'no_precision': 0.8621347402597402, 'no_recall': 0.9628337034854734, 'yes_precision': 0.7841537246643854, 'yes_recall': 0.4672208281053952}
+
+	Fold 4:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 10, 'n_estimators': 50}
+	Tuning Set Score: {'accuracy': 0.8485828820592165, 'no_precision': 0.8596427269413052, 'no_recall': 0.9618818836966868, 'yes_precision': 0.7757931218341776, 'yes_recall': 0.45647058823529413}
+
+	Fold 5:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.851642168928898, 'no_precision': 0.8629484989016354, 'no_recall': 0.9614739609300639, 'yes_precision': 0.7795643153526971, 'yes_recall': 0.47152941176470586}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8440170188825205, 'no_precision': 0.8571602236810114, 'no_recall': 0.958711022480058, 'yes_precision': 0.7577771869183728, 'yes_recall': 0.4470588235294118}
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8446499525299764, 'no_precision': 0.8586236331856428, 'no_recall': 0.9573947332638354, 'yes_precision': 0.7550807712350183, 'yes_recall': 0.4545169385194479}
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8432434333134077, 'no_precision': 0.8567665058971345, 'no_recall': 0.9581199292933871, 'yes_precision': 0.7546468401486989, 'yes_recall': 0.4457340025094103}
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8409170827765665, 'no_precision': 0.8554002026342452, 'no_recall': 0.9566695372342836, 'yes_precision': 0.7459473824076535, 'yes_recall': 0.4403137254901961}
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8429214431394613, 'no_precision': 0.856772100567721, 'no_recall': 0.9576213570230703, 'yes_precision': 0.7525145579671784, 'yes_recall': 0.4459607843137255}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'criterion': 'gini', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8422940328422237, 'no_precision': 0.8656958602038693, 'no_recall': 0.9430293691080494, 'yes_precision': 0.7145776566757494, 'yes_recall': 0.49364705882352944}
+
+	Fold 2:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8395161573895004, 'no_precision': 0.8623731621453717, 'no_recall': 0.9437519829578933, 'yes_precision': 0.7109920819748486, 'yes_recall': 0.47882685069008785}
+
+	Fold 3:
+	Best parameters: {'criterion': 'gini', 'max_depth': 10, 'min_samples_split': 2}
+	Tuning Set Score: {'accuracy': 0.8403600689194416, 'no_precision': 0.8640159541318708, 'no_recall': 0.9425735394098718, 'yes_precision': 0.7100686498855835, 'yes_recall': 0.48666875784190716}
+
+	Fold 4:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8395808425346367, 'no_precision': 0.8596145152673325, 'no_recall': 0.9480578343833568, 'yes_precision': 0.7208282582216808, 'yes_recall': 0.46415686274509804}
+
+	Fold 5:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8422533230184964, 'no_precision': 0.8677658283466544, 'no_recall': 0.9398993790508997, 'yes_precision': 0.7079938339572781, 'yes_recall': 0.504313725490196}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8438763669608637, 'no_precision': 0.8667998667998668, 'no_recall': 0.9437998549673676, 'yes_precision': 0.7191392978482446, 'yes_recall': 0.4980392156862745}
+
+	Fold 2:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8429621294700939, 'no_precision': 0.8644629468539, 'no_recall': 0.9458822462947015, 'yes_precision': 0.7221963704048394, 'yes_recall': 0.4868255959849435}
+
+	Fold 3:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8420830549597383, 'no_precision': 0.8537321845559224, 'no_recall': 0.9611113629152881, 'yes_precision': 0.7617328519855595, 'yes_recall': 0.43020702634880803}
+
+	Fold 4:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8417258597651031, 'no_precision': 0.8581450362998613, 'no_recall': 0.9536327788605358, 'yes_precision': 0.739030612244898, 'yes_recall': 0.4544313725490196}
+
+	Fold 5:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.841128068077924, 'no_precision': 0.8606372045220966, 'no_recall': 0.9488736799166024, 'yes_precision': 0.7257476294675419, 'yes_recall': 0.4682352941176471}
+
+Identifier: reg-class_drop-date-(lat-long)
+RandomForest, Fold 1: 85.01%
+RandomForest, Fold 2: 85.30%
+RandomForest, Fold 3: 85.17%
+RandomForest, Fold 4: 84.86%
+RandomForest, Fold 5: 85.16%
+KNN, Fold 1: 84.40%
+KNN, Fold 2: 84.46%
+KNN, Fold 3: 84.32%
+KNN, Fold 4: 84.09%
+KNN, Fold 5: 84.29%
+DecisionTree, Fold 1: 84.23%
+DecisionTree, Fold 2: 83.95%
+DecisionTree, Fold 3: 84.04%
+DecisionTree, Fold 4: 83.96%
+DecisionTree, Fold 5: 84.23%
+SGD, Fold 1: 84.39%
+SGD, Fold 2: 84.30%
+SGD, Fold 3: 84.21%
+SGD, Fold 4: 84.17%
+SGD, Fold 5: 84.11%
+
+
+
+Running pipeline for 'reg-class_disc-month-lat-long'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 2, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8507683111220508, 'no_precision': 0.8617833360402793, 'no_recall': 0.9619289340101523, 'yes_precision': 0.7795854106533718, 'yes_recall': 0.4660392156862745}
+
+	Fold 2:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8513309188086782, 'no_precision': 0.8620731657801778, 'no_recall': 0.9623351312151566, 'yes_precision': 0.7818897637795276, 'yes_recall': 0.4672208281053952}
+
+	Fold 3:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 10, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8521748303386195, 'no_precision': 0.8622662176964583, 'no_recall': 0.9633322757557903, 'yes_precision': 0.7865435356200527, 'yes_recall': 0.467534504391468}
+
+	Fold 4:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 2, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8490048526619313, 'no_precision': 0.8597400493987124, 'no_recall': 0.9623804559670036, 'yes_precision': 0.7781341887195937, 'yes_recall': 0.45662745098039215}
+
+	Fold 5:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 50, 'n_estimators': 50}
+	Tuning Set Score: {'accuracy': 0.8508333919403614, 'no_precision': 0.8623480135008743, 'no_recall': 0.961156687667135, 'yes_precision': 0.7772290096178841, 'yes_recall': 0.46901960784313723}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 10, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.822040156123633, 'no_precision': 0.8404821979254276, 'no_recall': 0.9511421319796954, 'yes_precision': 0.6893371757925072, 'yes_recall': 0.3752156862745098}
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 10, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8241499349484862, 'no_precision': 0.8424454078355812, 'no_recall': 0.9512305670126456, 'yes_precision': 0.6949248653246385, 'yes_recall': 0.3844102885821832}
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 10, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8222862969865325, 'no_precision': 0.8409300461014231, 'no_recall': 0.9507773194941758, 'yes_precision': 0.6891814539210075, 'yes_recall': 0.37766624843161856}
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 10, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8188691187847247, 'no_precision': 0.8398167497186947, 'no_recall': 0.9471966640982641, 'yes_precision': 0.6722003376477209, 'yes_recall': 0.3747450980392157}
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 10, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8245657219213728, 'no_precision': 0.843624215102238, 'no_recall': 0.9499614739609301, 'yes_precision': 0.6928213689482471, 'yes_recall': 0.3905882352941176}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'criterion': 'gini', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8418017511164246, 'no_precision': 0.8650704576630502, 'no_recall': 0.9432106598984772, 'yes_precision': 0.7140575079872205, 'yes_recall': 0.4908235294117647}
+
+	Fold 2:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8396919722915714, 'no_precision': 0.8633042756330428, 'no_recall': 0.9426188641617187, 'yes_precision': 0.7088985973787078, 'yes_recall': 0.48353199498117944}
+
+	Fold 3:
+	Best parameters: {'criterion': 'gini', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.840887513625655, 'no_precision': 0.8642216315002492, 'no_recall': 0.9430721116801886, 'yes_precision': 0.7121246848498739, 'yes_recall': 0.4872961104140527}
+
+	Fold 4:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8389478866305647, 'no_precision': 0.8591265765580708, 'no_recall': 0.9478312106241218, 'yes_precision': 0.7190627288259702, 'yes_recall': 0.4621176470588235}
+
+	Fold 5:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8424291441029609, 'no_precision': 0.8682865521575199, 'no_recall': 0.9394008067805829, 'yes_precision': 0.7073117338003503, 'yes_recall': 0.5068235294117647}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.01, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8146207672562327, 'no_precision': 0.8138926274861672, 'no_recall': 0.9866751269035533, 'yes_precision': 0.8261383796570076, 'yes_recall': 0.2191372549019608}
+
+	Fold 2:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8387425718203875, 'no_precision': 0.8613488814456436, 'no_recall': 0.9441145809726692, 'yes_precision': 0.7102913533834586, 'yes_recall': 0.47412170639899626}
+
+	Fold 3:
+	Best parameters: {'alpha': 0.01, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8286156334610921, 'no_precision': 0.8597680941018879, 'no_recall': 0.930925078185197, 'yes_precision': 0.665054945054945, 'yes_recall': 0.47459222082810537}
+
+	Fold 4:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.6201561291230044, 'no_precision': 0.9564653425212809, 'no_recall': 0.534741422290713, 'yes_precision': 0.3625411414022232, 'yes_recall': 0.9157647058823529}
+
+	Fold 5:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.6916801462831422, 'no_precision': 0.9434918940556408, 'no_recall': 0.6409826406200426, 'yes_precision': 0.41103427764146033, 'yes_recall': 0.8671372549019608}
+
+Identifier: reg-class_disc-month-lat-long
+RandomForest, Fold 1: 85.08%
+RandomForest, Fold 2: 85.13%
+RandomForest, Fold 3: 85.22%
+RandomForest, Fold 4: 84.90%
+RandomForest, Fold 5: 85.08%
+KNN, Fold 1: 82.20%
+KNN, Fold 2: 82.41%
+KNN, Fold 3: 82.23%
+KNN, Fold 4: 81.89%
+KNN, Fold 5: 82.46%
+DecisionTree, Fold 1: 84.18%
+DecisionTree, Fold 2: 83.97%
+DecisionTree, Fold 3: 84.09%
+DecisionTree, Fold 4: 83.89%
+DecisionTree, Fold 5: 84.24%
+SGD, Fold 1: 81.46%
+SGD, Fold 2: 83.87%
+SGD, Fold 3: 82.86%
+SGD, Fold 4: 62.02%
+SGD, Fold 5: 69.17%
+
+
+
+Running pipeline for 'reg-class_disc-month+loc'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 2, 'n_estimators': 50}
+	Tuning Set Score: {'accuracy': 0.8494672808467245, 'no_precision': 0.8611641415167147, 'no_recall': 0.9608865119651921, 'yes_precision': 0.7740837696335079, 'yes_recall': 0.46384313725490195}
+
+	Fold 2:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 10, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8491859770034108, 'no_precision': 0.8611427178153446, 'no_recall': 0.9604768163894303, 'yes_precision': 0.7723831897676847, 'yes_recall': 0.4640840652446675}
+
+	Fold 3:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8496430957487957, 'no_precision': 0.860630144762986, 'no_recall': 0.9619725332003807, 'yes_precision': 0.777924827951297, 'yes_recall': 0.46094730238393977}
+
+	Fold 4:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 50, 'n_estimators': 50}
+	Tuning Set Score: {'accuracy': 0.8479499261551445, 'no_precision': 0.8594237549134822, 'no_recall': 0.961247337170829, 'yes_precision': 0.7726668439244881, 'yes_recall': 0.45584313725490194}
+
+	Fold 5:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8505520782052184, 'no_precision': 0.8623621790959762, 'no_recall': 0.9607034401486652, 'yes_precision': 0.775330396475771, 'yes_recall': 0.4693333333333333}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8399732761348851, 'no_precision': 0.8540125328481908, 'no_recall': 0.9573966642494561, 'yes_precision': 0.7462203023758099, 'yes_recall': 0.4335686274509804}
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8429269664896797, 'no_precision': 0.8563097359468654, 'no_recall': 0.9583465530526221, 'yes_precision': 0.7547371230317588, 'yes_recall': 0.44353826850690087}
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 20, 'weights': 'uniform'}
+	Tuning Set Score: {'accuracy': 0.8385667569183164, 'no_precision': 0.8475493316359007, 'no_recall': 0.9655985133481394, 'yes_precision': 0.7702089009990918, 'yes_recall': 0.3989962358845671}
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8401083057880301, 'no_precision': 0.8542880258899677, 'no_recall': 0.9571681095046005, 'yes_precision': 0.7458310919849381, 'yes_recall': 0.43498039215686274}
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 20, 'weights': 'uniform'}
+	Tuning Set Score: {'accuracy': 0.8394753498839581, 'no_precision': 0.8488158839008053, 'no_recall': 0.9649639668222817, 'yes_precision': 0.7696662693682956, 'yes_recall': 0.4051764705882353}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.840571046801927, 'no_precision': 0.8618909991742362, 'no_recall': 0.9461113125453227, 'yes_precision': 0.7181796634273524, 'yes_recall': 0.4752941176470588}
+
+	Fold 2:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8407116987235838, 'no_precision': 0.8639515091127994, 'no_recall': 0.9432080859357295, 'yes_precision': 0.7120863970588235, 'yes_recall': 0.4860414052697616}
+
+	Fold 3:
+	Best parameters: {'criterion': 'gini', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8404655578606842, 'no_precision': 0.8669290679172599, 'no_recall': 0.9384036622399492, 'yes_precision': 0.7017774851876234, 'yes_recall': 0.5015683814303639}
+
+	Fold 4:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8368731978338843, 'no_precision': 0.8589321028345419, 'no_recall': 0.9449304265059149, 'yes_precision': 0.7083533365338455, 'yes_recall': 0.4629019607843137}
+
+	Fold 5:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8413038891623884, 'no_precision': 0.867277749874435, 'no_recall': 0.9391741830213479, 'yes_precision': 0.7047954245490541, 'yes_recall': 0.5025882352941177}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8421182179401526, 'no_precision': 0.8542002579812964, 'no_recall': 0.9604332849891225, 'yes_precision': 0.7595703662902782, 'yes_recall': 0.4326274509803922}
+
+	Fold 2:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8422237068813953, 'no_precision': 0.861229858599145, 'no_recall': 0.9496442006980012, 'yes_precision': 0.7297494526879105, 'yes_recall': 0.47051442910915936}
+
+	Fold 3:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8401490910369563, 'no_precision': 0.8534075777750878, 'no_recall': 0.958618501563704, 'yes_precision': 0.75027352297593, 'yes_recall': 0.43020702634880803}
+
+	Fold 4:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8397566636191012, 'no_precision': 0.8529720138720864, 'no_recall': 0.958709151067398, 'yes_precision': 0.7497252747252747, 'yes_recall': 0.42807843137254903}
+
+	Fold 5:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8390182150643505, 'no_precision': 0.8545646266780225, 'no_recall': 0.9550378461677922, 'yes_precision': 0.7376355461518117, 'yes_recall': 0.43749019607843137}
+
+Identifier: reg-class_disc-month+loc
+RandomForest, Fold 1: 84.95%
+RandomForest, Fold 2: 84.92%
+RandomForest, Fold 3: 84.96%
+RandomForest, Fold 4: 84.79%
+RandomForest, Fold 5: 85.06%
+KNN, Fold 1: 84.00%
+KNN, Fold 2: 84.29%
+KNN, Fold 3: 83.86%
+KNN, Fold 4: 84.01%
+KNN, Fold 5: 83.95%
+DecisionTree, Fold 1: 84.06%
+DecisionTree, Fold 2: 84.07%
+DecisionTree, Fold 3: 84.05%
+DecisionTree, Fold 4: 83.69%
+DecisionTree, Fold 5: 84.13%
+SGD, Fold 1: 84.21%
+SGD, Fold 2: 84.22%
+SGD, Fold 3: 84.01%
+SGD, Fold 4: 83.98%
+SGD, Fold 5: 83.90%
+
+
+
+Running pipeline for 'reg-class_month-circ-lat-long'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 10, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8505221702591511, 'no_precision': 0.861714657027982, 'no_recall': 0.9616569978245105, 'yes_precision': 0.7783018867924528, 'yes_recall': 0.46588235294117647}
+
+	Fold 2:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 50, 'n_estimators': 50}
+	Tuning Set Score: {'accuracy': 0.8510847779457786, 'no_precision': 0.8616520610191496, 'no_recall': 0.9626070797262385, 'yes_precision': 0.7823793194407808, 'yes_recall': 0.4651819322459222}
+
+	Fold 3:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 10, 'n_estimators': 50}
+	Tuning Set Score: {'accuracy': 0.852420971201519, 'no_precision': 0.8621290741041024, 'no_recall': 0.963921497529801, 'yes_precision': 0.7889154070538319, 'yes_recall': 0.4665934755332497}
+
+	Fold 4:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 10, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8488290315774668, 'no_precision': 0.8597407857432159, 'no_recall': 0.9621085074559217, 'yes_precision': 0.7769477054429029, 'yes_recall': 0.4567843137254902}
+
+	Fold 5:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 50, 'n_estimators': 50}
+	Tuning Set Score: {'accuracy': 0.8519586468809339, 'no_precision': 0.8624974619289341, 'no_recall': 0.9626524044780855, 'yes_precision': 0.7838971938106478, 'yes_recall': 0.4688627450980392}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8396568093111572, 'no_precision': 0.8517402138091793, 'no_recall': 0.9605239303843365, 'yes_precision': 0.7551307281416925, 'yes_recall': 0.42133333333333334}
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8409226766060691, 'no_precision': 0.853167411703113, 'no_recall': 0.9602048678783484, 'yes_precision': 0.7566518847006651, 'yes_recall': 0.428168130489335}
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8391645275853581, 'no_precision': 0.8521889725723952, 'no_recall': 0.9590264243303268, 'yes_precision': 0.749584487534626, 'yes_recall': 0.42440401505646175}
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.837928124340671, 'no_precision': 0.8511023495333119, 'no_recall': 0.9588451253229389, 'yes_precision': 0.7465103294249023, 'yes_recall': 0.41945098039215684}
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8417610239819959, 'no_precision': 0.8547077594215777, 'no_recall': 0.9590717490821737, 'yes_precision': 0.7546862265688672, 'yes_recall': 0.43576470588235294}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'criterion': 'gini', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8417314251555962, 'no_precision': 0.8660025840870254, 'no_recall': 0.9417150108774475, 'yes_precision': 0.7107512370670266, 'yes_recall': 0.4956862745098039}
+
+	Fold 2:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.840746861703998, 'no_precision': 0.8634742951907131, 'no_recall': 0.9439786067171282, 'yes_precision': 0.7138226441305858, 'yes_recall': 0.48353199498117944}
+
+	Fold 3:
+	Best parameters: {'criterion': 'gini', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8408171876648265, 'no_precision': 0.8636665284114475, 'no_recall': 0.9437973077097402, 'yes_precision': 0.7135597135597136, 'yes_recall': 0.4844730238393977}
+
+	Fold 4:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8393698572332794, 'no_precision': 0.8602907862762058, 'no_recall': 0.9466980918279473, 'yes_precision': 0.7172397210867997, 'yes_recall': 0.467921568627451}
+
+	Fold 5:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8422533230184964, 'no_precision': 0.8669366623523026, 'no_recall': 0.9411231473507683, 'yes_precision': 0.7104969913082237, 'yes_recall': 0.500078431372549}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8429621294700939, 'no_precision': 0.8620987654320987, 'no_recall': 0.9494651921682379, 'yes_precision': 0.7306112587581541, 'yes_recall': 0.4743529411764706}
+
+	Fold 2:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8456696789619889, 'no_precision': 0.8627966171278431, 'no_recall': 0.9525449848162081, 'yes_precision': 0.7434452340112717, 'yes_recall': 0.4758469259723965}
+
+	Fold 3:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8439115299412778, 'no_precision': 0.8624845742492802, 'no_recall': 0.9503240719757059, 'yes_precision': 0.7345604262533301, 'yes_recall': 0.4756900878293601}
+
+	Fold 4:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.840143470004923, 'no_precision': 0.8533790599152713, 'no_recall': 0.9586638263155509, 'yes_precision': 0.7503421845058855, 'yes_recall': 0.4299607843137255}
+
+	Fold 5:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8414445460299599, 'no_precision': 0.8633465805596953, 'no_recall': 0.9452476997688438, 'yes_precision': 0.7178888369920597, 'yes_recall': 0.4821960784313726}
+
+Identifier: reg-class_month-circ-lat-long
+RandomForest, Fold 1: 85.05%
+RandomForest, Fold 2: 85.11%
+RandomForest, Fold 3: 85.24%
+RandomForest, Fold 4: 84.88%
+RandomForest, Fold 5: 85.20%
+KNN, Fold 1: 83.97%
+KNN, Fold 2: 84.09%
+KNN, Fold 3: 83.92%
+KNN, Fold 4: 83.79%
+KNN, Fold 5: 84.18%
+DecisionTree, Fold 1: 84.17%
+DecisionTree, Fold 2: 84.07%
+DecisionTree, Fold 3: 84.08%
+DecisionTree, Fold 4: 83.94%
+DecisionTree, Fold 5: 84.23%
+SGD, Fold 1: 84.30%
+SGD, Fold 2: 84.57%
+SGD, Fold 3: 84.39%
+SGD, Fold 4: 84.01%
+SGD, Fold 5: 84.14%
+
+
+
+Running pipeline for 'reg-class_month-circ-lat-long-wind-circ'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 50, 'n_estimators': 50}
+	Tuning Set Score: {'accuracy': 0.8504166813179085, 'no_precision': 0.8617565810854728, 'no_recall': 0.9614303843364757, 'yes_precision': 0.777399947685064, 'yes_recall': 0.46619607843137256}
+
+	Fold 2:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8517880375540631, 'no_precision': 0.8623812230975392, 'no_recall': 0.9625617549743916, 'yes_precision': 0.7833726724364017, 'yes_recall': 0.4684755332496863}
+
+	Fold 3:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 10, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8523506452406906, 'no_precision': 0.8626766282280331, 'no_recall': 0.9629696777410144, 'yes_precision': 0.785620572028339, 'yes_recall': 0.469573400250941}
+
+	Fold 4:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8480202545889303, 'no_precision': 0.8592022676655193, 'no_recall': 0.9617005846892989, 'yes_precision': 0.7742452578145872, 'yes_recall': 0.4545882352941176}
+
+	Fold 5:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 2, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8523454532667557, 'no_precision': 0.8639771801140994, 'no_recall': 0.9609753886597471, 'yes_precision': 0.7791174961518728, 'yes_recall': 0.4763921568627451}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8298111747951756, 'no_precision': 0.8419088454819755, 'no_recall': 0.961113125453227, 'yes_precision': 0.7360812057828361, 'yes_recall': 0.37537254901960787}
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8304792714230458, 'no_precision': 0.8432200015924834, 'no_recall': 0.9599782441191135, 'yes_precision': 0.7341162300511894, 'yes_recall': 0.38237139272271015}
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8317803016983719, 'no_precision': 0.8437512433851908, 'no_recall': 0.961156687667135, 'yes_precision': 0.7407743496672716, 'yes_recall': 0.3840966122961104}
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8279414867430902, 'no_precision': 0.8419773741236456, 'no_recall': 0.9580292797896931, 'yes_precision': 0.7222555488902219, 'yes_recall': 0.37772549019607843}
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8306139672269498, 'no_precision': 0.8437101403061225, 'no_recall': 0.9593890223451027, 'yes_precision': 0.7325373134328358, 'yes_recall': 0.38494117647058823}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'criterion': 'gini', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8424346847638806, 'no_precision': 0.8666638862242982, 'no_recall': 0.9418056562726613, 'yes_precision': 0.7122366651725683, 'yes_recall': 0.49850980392156863}
+
+	Fold 2:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8413094693906256, 'no_precision': 0.862963269358041, 'no_recall': 0.9456102977836196, 'yes_precision': 0.7185080928923293, 'yes_recall': 0.4803952321204517}
+
+	Fold 3:
+	Best parameters: {'criterion': 'gini', 'max_depth': 10, 'min_samples_split': 2}
+	Tuning Set Score: {'accuracy': 0.8395513203699145, 'no_precision': 0.8645833333333334, 'no_recall': 0.9404886008249105, 'yes_precision': 0.7042126605091237, 'yes_recall': 0.49027603513174406}
+
+	Fold 4:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8385259160278501, 'no_precision': 0.8609561588364117, 'no_recall': 0.9443865294837511, 'yes_precision': 0.710408307764928, 'yes_recall': 0.47215686274509805}
+
+	Fold 5:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8407060974752092, 'no_precision': 0.8638910796563032, 'no_recall': 0.9432987354394234, 'yes_precision': 0.7122153209109731, 'yes_recall': 0.48564705882352943}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8435599001371357, 'no_precision': 0.8629713579229342, 'no_recall': 0.9490572878897752, 'yes_precision': 0.7307139434595112, 'yes_recall': 0.47843137254901963}
+
+	Fold 2:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8455993530011604, 'no_precision': 0.8618049299811645, 'no_recall': 0.9539500521234646, 'yes_precision': 0.747074931540951, 'yes_recall': 0.4706712672521957}
+
+	Fold 3:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.843946692921692, 'no_precision': 0.8577808452762778, 'no_recall': 0.9576213570230703, 'yes_precision': 0.7544642857142857, 'yes_recall': 0.45059598494353825}
+
+	Fold 4:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8395808425346367, 'no_precision': 0.8510450515505276, 'no_recall': 0.9615192856819109, 'yes_precision': 0.7581885502705782, 'yes_recall': 0.4175686274509804}
+
+	Fold 5:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8420071735002461, 'no_precision': 0.865584685809405, 'no_recall': 0.9427548384172597, 'yes_precision': 0.713475499092559, 'yes_recall': 0.49333333333333335}
+
+Identifier: reg-class_month-circ-lat-long-wind-circ
+RandomForest, Fold 1: 85.04%
+RandomForest, Fold 2: 85.18%
+RandomForest, Fold 3: 85.24%
+RandomForest, Fold 4: 84.80%
+RandomForest, Fold 5: 85.23%
+KNN, Fold 1: 82.98%
+KNN, Fold 2: 83.05%
+KNN, Fold 3: 83.18%
+KNN, Fold 4: 82.79%
+KNN, Fold 5: 83.06%
+DecisionTree, Fold 1: 84.24%
+DecisionTree, Fold 2: 84.13%
+DecisionTree, Fold 3: 83.96%
+DecisionTree, Fold 4: 83.85%
+DecisionTree, Fold 5: 84.07%
+SGD, Fold 1: 84.36%
+SGD, Fold 2: 84.56%
+SGD, Fold 3: 84.39%
+SGD, Fold 4: 83.96%
+SGD, Fold 5: 84.20%
+
+
+
+Running pipeline for 'mean-mode_drop-loc+date'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': None, 'min_samples_split': 50, 'n_estimators': 50}
+	Tuning Set Score: {'accuracy': 0.8511902668870214, 'no_precision': 0.8662203236671322, 'no_recall': 0.9558103698332124, 'yes_precision': 0.7617884192523822, 'yes_recall': 0.4890980392156863}
+
+	Fold 2:
+	Best parameters: {'max_depth': None, 'min_samples_split': 10, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8543900981047153, 'no_precision': 0.8718257261410788, 'no_recall': 0.9523183610569732, 'yes_precision': 0.75754782207882, 'yes_recall': 0.5155269761606023}
+
+	Fold 3:
+	Best parameters: {'max_depth': 20, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8520341784169626, 'no_precision': 0.8674321932748899, 'no_recall': 0.9552644699270272, 'yes_precision': 0.7617093191694834, 'yes_recall': 0.49482434127979924}
+
+	Fold 4:
+	Best parameters: {'max_depth': 20, 'min_samples_split': 50, 'n_estimators': 50}
+	Tuning Set Score: {'accuracy': 0.8499894507349322, 'no_precision': 0.8653664545267912, 'no_recall': 0.9552644699270272, 'yes_precision': 0.7582659808963997, 'yes_recall': 0.48564705882352943}
+
+	Fold 5:
+	Best parameters: {'max_depth': None, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8521344679653984, 'no_precision': 0.8695166363184903, 'no_recall': 0.9523183610569732, 'yes_precision': 0.7538605521759476, 'yes_recall': 0.5054117647058823}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8417314251555962, 'no_precision': 0.8555695023687088, 'no_recall': 0.9576686004350979, 'yes_precision': 0.7504008551576697, 'yes_recall': 0.4404705882352941}
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8440521818629347, 'no_precision': 0.8575659229208925, 'no_recall': 0.9581199292933871, 'yes_precision': 0.7561361836896279, 'yes_recall': 0.44934127979924715}
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8423643588030522, 'no_precision': 0.8560434219053791, 'no_recall': 0.9578933055341522, 'yes_precision': 0.7523327112769927, 'yes_recall': 0.4425972396486826}
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8414797102468528, 'no_precision': 0.8544889140180122, 'no_recall': 0.9589810995784798, 'yes_precision': 0.7538754419363611, 'yes_recall': 0.4348235294117647}
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8396511709684226, 'no_precision': 0.8553908629441624, 'no_recall': 0.9547205729048633, 'yes_precision': 0.7380015735641228, 'yes_recall': 0.44141176470588234}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.840887513625655, 'no_precision': 0.8605731672217425, 'no_recall': 0.9486040609137056, 'yes_precision': 0.7246236036911122, 'yes_recall': 0.468078431372549}
+
+	Fold 2:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8389183867224586, 'no_precision': 0.8629380501577811, 'no_recall': 0.941984317635861, 'yes_precision': 0.7060849598163031, 'yes_recall': 0.48227728983688833}
+
+	Fold 3:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.841379795351454, 'no_precision': 0.8637267904509284, 'no_recall': 0.944567828491139, 'yes_precision': 0.7163071213175597, 'yes_recall': 0.48431618569636137}
+
+	Fold 4:
+	Best parameters: {'criterion': 'gini', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8368028694000985, 'no_precision': 0.8588022077601121, 'no_recall': 0.9450210760096088, 'yes_precision': 0.7084134615384615, 'yes_recall': 0.4622745098039216}
+
+	Fold 5:
+	Best parameters: {'criterion': 'gini', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8385259160278501, 'no_precision': 0.8693501331867575, 'no_recall': 0.9319222227258306, 'yes_precision': 0.6862335491957384, 'yes_recall': 0.5152941176470588}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8410984915081402, 'no_precision': 0.8571428571428571, 'no_recall': 0.9542240754169689, 'yes_precision': 0.739422084623323, 'yes_recall': 0.4495686274509804}
+
+	Fold 2:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8406413727627554, 'no_precision': 0.8587565996807597, 'no_recall': 0.9510039432534106, 'yes_precision': 0.7301547678482276, 'yes_recall': 0.4587515683814304}
+
+	Fold 3:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8395513203699145, 'no_precision': 0.8508420208500401, 'no_recall': 0.9617912341929928, 'yes_precision': 0.7590740211488997, 'yes_recall': 0.41656210790464243}
+
+	Fold 4:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8382446022927069, 'no_precision': 0.8608803471791693, 'no_recall': 0.9440692562208222, 'yes_precision': 0.7091680414800848, 'yes_recall': 0.472}
+
+	Fold 5:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.840776425908995, 'no_precision': 0.8608470181503889, 'no_recall': 0.9480125096315097, 'yes_precision': 0.7230137647911132, 'yes_recall': 0.4696470588235294}
+
+Identifier: mean-mode_drop-loc+date
+RandomForest, Fold 1: 85.12%
+RandomForest, Fold 2: 85.44%
+RandomForest, Fold 3: 85.20%
+RandomForest, Fold 4: 85.00%
+RandomForest, Fold 5: 85.21%
+KNN, Fold 1: 84.17%
+KNN, Fold 2: 84.41%
+KNN, Fold 3: 84.24%
+KNN, Fold 4: 84.15%
+KNN, Fold 5: 83.97%
+DecisionTree, Fold 1: 84.09%
+DecisionTree, Fold 2: 83.89%
+DecisionTree, Fold 3: 84.14%
+DecisionTree, Fold 4: 83.68%
+DecisionTree, Fold 5: 83.85%
+SGD, Fold 1: 84.11%
+SGD, Fold 2: 84.06%
+SGD, Fold 3: 83.96%
+SGD, Fold 4: 83.82%
+SGD, Fold 5: 84.08%
+
+
+
+Running pipeline for 'mean-mode_drop-loc-(month-disc)'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 20, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8510496149653645, 'no_precision': 0.8668312757201646, 'no_recall': 0.9546773023930384, 'yes_precision': 0.7583957477651607, 'yes_recall': 0.4923921568627451}
+
+	Fold 2:
+	Best parameters: {'max_depth': 20, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.852737438025247, 'no_precision': 0.8682074733242697, 'no_recall': 0.9551738204233332, 'yes_precision': 0.7626020163226116, 'yes_recall': 0.49827478042659973}
+
+	Fold 3:
+	Best parameters: {'max_depth': 20, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8520341784169626, 'no_precision': 0.8676743132490424, 'no_recall': 0.9549018719122513, 'yes_precision': 0.7607022607022607, 'yes_recall': 0.49607904642409034}
+
+	Fold 4:
+	Best parameters: {'max_depth': None, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8511850341092904, 'no_precision': 0.8661546675428149, 'no_recall': 0.9558990164528849, 'yes_precision': 0.7620445096600635, 'yes_recall': 0.4887843137254902}
+
+	Fold 5:
+	Best parameters: {'max_depth': None, 'min_samples_split': 50, 'n_estimators': 50}
+	Tuning Set Score: {'accuracy': 0.851325690976862, 'no_precision': 0.869086544431108, 'no_recall': 0.9517291392829624, 'yes_precision': 0.7509936871638999, 'yes_recall': 0.5038431372549019}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8407820246844122, 'no_precision': 0.8546638621470755, 'no_recall': 0.9576232777374909, 'yes_precision': 0.7484530535377993, 'yes_recall': 0.4363921568627451}
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.841696262175182, 'no_precision': 0.8559325469212372, 'no_recall': 0.9570321352490595, 'yes_precision': 0.7485411140583554, 'yes_recall': 0.4425972396486826}
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8402897429586131, 'no_precision': 0.8537166390761901, 'no_recall': 0.9583465530526221, 'yes_precision': 0.7497276688453159, 'yes_recall': 0.4317754077791719}
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8380687812082425, 'no_precision': 0.8524590163934426, 'no_recall': 0.9568961609935186, 'yes_precision': 0.7410130718954249, 'yes_recall': 0.4268235294117647}
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8412687249454954, 'no_precision': 0.8564985983017105, 'no_recall': 0.9554910936862621, 'yes_precision': 0.7432679738562091, 'yes_recall': 0.4459607843137255}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8409930025668976, 'no_precision': 0.8621387283236994, 'no_recall': 0.9463832487309645, 'yes_precision': 0.7196018013747334, 'yes_recall': 0.47623529411764703}
+
+	Fold 2:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.839305179507015, 'no_precision': 0.8622789214265004, 'no_recall': 0.9435706839505054, 'yes_precision': 0.710195530726257, 'yes_recall': 0.47851317440401503}
+
+	Fold 3:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8408523506452407, 'no_precision': 0.8627994538458356, 'no_recall': 0.9451570502651498, 'yes_precision': 0.7166276346604216, 'yes_recall': 0.47992471769134254}
+
+	Fold 4:
+	Best parameters: {'criterion': 'gini', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8372951684365989, 'no_precision': 0.8587949625483579, 'no_recall': 0.9457915967910075, 'yes_precision': 0.7111111111111111, 'yes_recall': 0.46180392156862743}
+
+	Fold 5:
+	Best parameters: {'criterion': 'gini', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8391940361488149, 'no_precision': 0.8683035714285714, 'no_recall': 0.9344604088292616, 'yes_precision': 0.691947166595654, 'yes_recall': 0.5094901960784314}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8413094693906256, 'no_precision': 0.8595779553370211, 'no_recall': 0.9507795503988398, 'yes_precision': 0.7307882994546356, 'yes_recall': 0.4624313725490196}
+
+	Fold 2:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.84201272899891, 'no_precision': 0.8632566986437314, 'no_recall': 0.9462448443094774, 'yes_precision': 0.7212690951821387, 'yes_recall': 0.48133626097867}
+
+	Fold 3:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8418720770772531, 'no_precision': 0.8608166954235478, 'no_recall': 0.9497348502016951, 'yes_precision': 0.7293141322919209, 'yes_recall': 0.46863237139272274}
+
+	Fold 4:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8388072297629932, 'no_precision': 0.8599612834136496, 'no_recall': 0.9463354938131714, 'yes_precision': 0.715316181774465, 'yes_recall': 0.4666666666666667}
+
+	Fold 5:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8404247837400661, 'no_precision': 0.8574342239445237, 'no_recall': 0.952726283823596, 'yes_precision': 0.7341320418047412, 'yes_recall': 0.45176470588235296}
+
+Identifier: mean-mode_drop-loc-(month-disc)
+RandomForest, Fold 1: 85.10%
+RandomForest, Fold 2: 85.27%
+RandomForest, Fold 3: 85.20%
+RandomForest, Fold 4: 85.12%
+RandomForest, Fold 5: 85.13%
+KNN, Fold 1: 84.08%
+KNN, Fold 2: 84.17%
+KNN, Fold 3: 84.03%
+KNN, Fold 4: 83.81%
+KNN, Fold 5: 84.13%
+DecisionTree, Fold 1: 84.10%
+DecisionTree, Fold 2: 83.93%
+DecisionTree, Fold 3: 84.09%
+DecisionTree, Fold 4: 83.73%
+DecisionTree, Fold 5: 83.92%
+SGD, Fold 1: 84.13%
+SGD, Fold 2: 84.20%
+SGD, Fold 3: 84.19%
+SGD, Fold 4: 83.88%
+SGD, Fold 5: 84.04%
+
+
+
+Running pipeline for 'mean-mode_drop-loc-(month-circ)'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 20, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8521748303386195, 'no_precision': 0.8666447692560355, 'no_recall': 0.9566715010877448, 'yes_precision': 0.7658584374234632, 'yes_recall': 0.4905098039215686}
+
+	Fold 2:
+	Best parameters: {'max_depth': None, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8541087942614016, 'no_precision': 0.8685704880256769, 'no_recall': 0.9567148619861306, 'yes_precision': 0.7691563935218757, 'yes_recall': 0.49905897114178166}
+
+	Fold 3:
+	Best parameters: {'max_depth': None, 'min_samples_split': 50, 'n_estimators': 50}
+	Tuning Set Score: {'accuracy': 0.8519990154365484, 'no_precision': 0.8675477602108037, 'no_recall': 0.9550378461677922, 'yes_precision': 0.7610214406167188, 'yes_recall': 0.4954516938519448}
+
+	Fold 4:
+	Best parameters: {'max_depth': None, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8509037203741473, 'no_precision': 0.8657500513030987, 'no_recall': 0.9560803154602728, 'yes_precision': 0.7620918242082003, 'yes_recall': 0.48690196078431375}
+
+	Fold 5:
+	Best parameters: {'max_depth': 20, 'min_samples_split': 50, 'n_estimators': 50}
+	Tuning Set Score: {'accuracy': 0.8512201983261832, 'no_precision': 0.8685515873015873, 'no_recall': 0.9523636858088202, 'yes_precision': 0.7524729156853509, 'yes_recall': 0.5011764705882353}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8374767045254756, 'no_precision': 0.8501284727798297, 'no_recall': 0.9597081218274112, 'yes_precision': 0.7482299631832342, 'yes_recall': 0.4144313725490196}
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8390590386441155, 'no_precision': 0.8520293122886133, 'no_recall': 0.9591170738340208, 'yes_precision': 0.7496530668887038, 'yes_recall': 0.4236198243412798}
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8364569780934632, 'no_precision': 0.84991961414791, 'no_recall': 0.958437202556316, 'yes_precision': 0.7423433548749648, 'yes_recall': 0.414366373902133}
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8351853154230255, 'no_precision': 0.8484398812865966, 'no_recall': 0.9588451253229389, 'yes_precision': 0.7408675799086758, 'yes_recall': 0.4072156862745098}
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8385962444616358, 'no_precision': 0.8519234642497482, 'no_recall': 0.9585731768118569, 'yes_precision': 0.7470246332687517, 'yes_recall': 0.42337254901960786}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8410281655473117, 'no_precision': 0.8604182931339114, 'no_recall': 0.9490572878897752, 'yes_precision': 0.7259873232569478, 'yes_recall': 0.4671372549019608}
+
+	Fold 2:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8392700165266008, 'no_precision': 0.8612855254461335, 'no_recall': 0.9450210760096088, 'yes_precision': 0.7133065469156228, 'yes_recall': 0.4733375156838143}
+
+	Fold 3:
+	Best parameters: {'criterion': 'gini', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8384964309574879, 'no_precision': 0.8611294856953862, 'no_recall': 0.9440692562208222, 'yes_precision': 0.7097153610915079, 'yes_recall': 0.4731806775407779}
+
+	Fold 4:
+	Best parameters: {'criterion': 'gini', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8375061537379562, 'no_precision': 0.8595399076517151, 'no_recall': 0.9449757512577619, 'yes_precision': 0.7097082735533238, 'yes_recall': 0.4655686274509804}
+
+	Fold 5:
+	Best parameters: {'criterion': 'gini', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8390182150643505, 'no_precision': 0.8678110143464176, 'no_recall': 0.9349136563477315, 'yes_precision': 0.6924394945384451, 'yes_recall': 0.5071372549019608}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8423291958226379, 'no_precision': 0.859921382360167, 'no_recall': 0.9518219724437998, 'yes_precision': 0.7353746577047547, 'yes_recall': 0.46337254901960784}
+
+	Fold 2:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8424346847638806, 'no_precision': 0.8653478513839249, 'no_recall': 0.9437519829578933, 'yes_precision': 0.7164724697281243, 'yes_recall': 0.4918444165621079}
+
+	Fold 3:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8408523506452407, 'no_precision': 0.8521910270313693, 'no_recall': 0.9616552599374518, 'yes_precision': 0.7611518915866742, 'yes_recall': 0.4228356336260979}
+
+	Fold 4:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8385962444616358, 'no_precision': 0.8588327103955313, 'no_recall': 0.9477405611204278, 'yes_precision': 0.7181618186262527, 'yes_recall': 0.4608627450980392}
+
+	Fold 5:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8408467543427808, 'no_precision': 0.8612747723620782, 'no_recall': 0.947468612609346, 'yes_precision': 0.7218622510199184, 'yes_recall': 0.47184313725490196}
+
+Identifier: mean-mode_drop-loc-(month-circ)
+RandomForest, Fold 1: 85.22%
+RandomForest, Fold 2: 85.41%
+RandomForest, Fold 3: 85.20%
+RandomForest, Fold 4: 85.09%
+RandomForest, Fold 5: 85.12%
+KNN, Fold 1: 83.75%
+KNN, Fold 2: 83.91%
+KNN, Fold 3: 83.65%
+KNN, Fold 4: 83.52%
+KNN, Fold 5: 83.86%
+DecisionTree, Fold 1: 84.10%
+DecisionTree, Fold 2: 83.93%
+DecisionTree, Fold 3: 83.85%
+DecisionTree, Fold 4: 83.75%
+DecisionTree, Fold 5: 83.90%
+SGD, Fold 1: 84.23%
+SGD, Fold 2: 84.24%
+SGD, Fold 3: 84.09%
+SGD, Fold 4: 83.86%
+SGD, Fold 5: 84.08%
+
+
+
+Running pipeline for 'mean-mode_drop-date-(lat-long)'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 2, 'n_estimators': 50}
+	Tuning Set Score: {'accuracy': 0.8508034741024649, 'no_precision': 0.8620829777723598, 'no_recall': 0.9615210297316896, 'yes_precision': 0.7783289817232376, 'yes_recall': 0.4676078431372549}
+
+	Fold 2:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8514012447695066, 'no_precision': 0.8618786772164739, 'no_recall': 0.9627430539817794, 'yes_precision': 0.783342119135477, 'yes_recall': 0.46612296110414053}
+
+	Fold 3:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 10, 'n_estimators': 50}
+	Tuning Set Score: {'accuracy': 0.8519638524561342, 'no_precision': 0.8615870701178758, 'no_recall': 0.964057471785342, 'yes_precision': 0.7886460554371002, 'yes_recall': 0.4640840652446675}
+
+	Fold 4:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 2, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8488290315774668, 'no_precision': 0.8595660270423447, 'no_recall': 0.9623804559670036, 'yes_precision': 0.7778372591006424, 'yes_recall': 0.45584313725490194}
+
+	Fold 5:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 2, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8512201983261832, 'no_precision': 0.8626454079557472, 'no_recall': 0.9612926619226759, 'yes_precision': 0.7782969885773624, 'yes_recall': 0.47027450980392155}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8442983227258343, 'no_precision': 0.8569751437130597, 'no_recall': 0.9594361856417694, 'yes_precision': 0.7605030773347605, 'yes_recall': 0.44580392156862747}
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8456696789619889, 'no_precision': 0.8577443122014412, 'no_recall': 0.9603408421338894, 'yes_precision': 0.7658549638747658, 'yes_recall': 0.44887076537013804}
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8443334857062484, 'no_precision': 0.8573802383075302, 'no_recall': 0.9588451253229389, 'yes_precision': 0.7588313413014608, 'yes_recall': 0.4480865746549561}
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8415852028975315, 'no_precision': 0.8548504446240905, 'no_recall': 0.9585731768118569, 'yes_precision': 0.7528393726338561, 'yes_recall': 0.43670588235294117}
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8440466980800337, 'no_precision': 0.857943469785575, 'no_recall': 0.9575307075193763, 'yes_precision': 0.7543261667540639, 'yes_recall': 0.45129411764705885}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8435599001371357, 'no_precision': 0.8643527903032309, 'no_recall': 0.946972443799855, 'yes_precision': 0.7257383966244726, 'yes_recall': 0.48564705882352943}
+
+	Fold 2:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8411688174689687, 'no_precision': 0.8627905053345464, 'no_recall': 0.9456556225354666, 'yes_precision': 0.7183462532299741, 'yes_recall': 0.4796110414052698}
+
+	Fold 3:
+	Best parameters: {'criterion': 'gini', 'max_depth': 10, 'min_samples_split': 2}
+	Tuning Set Score: {'accuracy': 0.839621646330743, 'no_precision': 0.8612234789069595, 'no_recall': 0.9456556225354666, 'yes_precision': 0.7154046997389034, 'yes_recall': 0.47271016311166875}
+
+	Fold 4:
+	Best parameters: {'criterion': 'gini', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8366973767494198, 'no_precision': 0.8591990761743721, 'no_recall': 0.9442505552282101, 'yes_precision': 0.7065139584824625, 'yes_recall': 0.46447058823529414}
+
+	Fold 5:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8408467543427808, 'no_precision': 0.8646704096485756, 'no_recall': 0.9423469156506368, 'yes_precision': 0.7104484407011155, 'yes_recall': 0.4895686274509804}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8369492598192623, 'no_precision': 0.8430646875861254, 'no_recall': 0.9704949238578681, 'yes_precision': 0.7858552631578948, 'yes_recall': 0.3747450980392157}
+
+	Fold 2:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8434895741763072, 'no_precision': 0.8548517085751128, 'no_recall': 0.9615192856819109, 'yes_precision': 0.765663814518355, 'yes_recall': 0.43506900878293603}
+
+	Fold 3:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8412743064102113, 'no_precision': 0.8626875542512297, 'no_recall': 0.9459728957983955, 'yes_precision': 0.7192651907677814, 'yes_recall': 0.4789836888331242}
+
+	Fold 4:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8408467543427808, 'no_precision': 0.8640043173232596, 'no_recall': 0.9433440601912705, 'yes_precision': 0.7125776040469073, 'yes_recall': 0.48611764705882354}
+
+	Fold 5:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.841409381813067, 'no_precision': 0.858531802769721, 'no_recall': 0.9525449848162081, 'yes_precision': 0.7355392775953523, 'yes_recall': 0.4567843137254902}
+
+Identifier: mean-mode_drop-date-(lat-long)
+RandomForest, Fold 1: 85.08%
+RandomForest, Fold 2: 85.14%
+RandomForest, Fold 3: 85.20%
+RandomForest, Fold 4: 84.88%
+RandomForest, Fold 5: 85.12%
+KNN, Fold 1: 84.43%
+KNN, Fold 2: 84.57%
+KNN, Fold 3: 84.43%
+KNN, Fold 4: 84.16%
+KNN, Fold 5: 84.40%
+DecisionTree, Fold 1: 84.36%
+DecisionTree, Fold 2: 84.12%
+DecisionTree, Fold 3: 83.96%
+DecisionTree, Fold 4: 83.67%
+DecisionTree, Fold 5: 84.08%
+SGD, Fold 1: 83.69%
+SGD, Fold 2: 84.35%
+SGD, Fold 3: 84.13%
+SGD, Fold 4: 84.08%
+SGD, Fold 5: 84.14%
+
+
+
+Running pipeline for 'mean-mode_disc-month-lat-long'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8506979851612223, 'no_precision': 0.8610976005188068, 'no_recall': 0.9628807106598984, 'yes_precision': 0.7825856118927529, 'yes_recall': 0.4624313725490196}
+
+	Fold 2:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 2, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8518583635148915, 'no_precision': 0.861540954387102, 'no_recall': 0.963966822281648, 'yes_precision': 0.7881694644284573, 'yes_recall': 0.4639272271016311}
+
+	Fold 3:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 50, 'n_estimators': 50}
+	Tuning Set Score: {'accuracy': 0.8504870072787369, 'no_precision': 0.8598908870478884, 'no_recall': 0.9644200698001179, 'yes_precision': 0.7874932322685436, 'yes_recall': 0.4562421580928482}
+
+	Fold 4:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 2, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8494619874815388, 'no_precision': 0.8592032967032966, 'no_recall': 0.963921497529801, 'yes_precision': 0.7840477482365709, 'yes_recall': 0.4533333333333333}
+
+	Fold 5:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.850974048807933, 'no_precision': 0.8623114760762632, 'no_recall': 0.9614286361782169, 'yes_precision': 0.7783276895024746, 'yes_recall': 0.4687058823529412}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 10, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8210204296916207, 'no_precision': 0.8392086330935252, 'no_recall': 0.951640681653372, 'yes_precision': 0.687920444574437, 'yes_recall': 0.3689411764705882}
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 10, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8209501037307922, 'no_precision': 0.8394878975795159, 'no_recall': 0.9510492680052577, 'yes_precision': 0.686411149825784, 'yes_recall': 0.3707653701380176}
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 10, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8191919547100812, 'no_precision': 0.8381629961229465, 'no_recall': 0.9504600462312469, 'yes_precision': 0.6804093567251462, 'yes_recall': 0.36496235884567124}
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8155285181799001, 'no_precision': 0.8287266898627781, 'no_recall': 0.9607940896523591, 'yes_precision': 0.6974466596712137, 'yes_recall': 0.3127843137254902}
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 10, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.824178915535551, 'no_precision': 0.8416016016016016, 'no_recall': 0.9526809590717491, 'yes_precision': 0.6985272884781981, 'yes_recall': 0.37945098039215686}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8433840852350645, 'no_precision': 0.8639632936507936, 'no_recall': 0.9472897026831038, 'yes_precision': 0.7261596421003061, 'yes_recall': 0.48376470588235293}
+
+	Fold 2:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8411336544885545, 'no_precision': 0.8628148393233798, 'no_recall': 0.9455649730317727, 'yes_precision': 0.718075117370892, 'yes_recall': 0.47976787954830613}
+
+	Fold 3:
+	Best parameters: {'criterion': 'gini', 'max_depth': 10, 'min_samples_split': 10}
+	Tuning Set Score: {'accuracy': 0.8389183867224586, 'no_precision': 0.860810699248741, 'no_recall': 0.9452023750169968, 'yes_precision': 0.7130310942321386, 'yes_recall': 0.4711417816813049}
+
+	Fold 4:
+	Best parameters: {'criterion': 'gini', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8370841831352416, 'no_precision': 0.8591148837975935, 'no_recall': 0.9449757512577619, 'yes_precision': 0.708872901678657, 'yes_recall': 0.46368627450980393}
+
+	Fold 5:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8408819185596736, 'no_precision': 0.8646153846153846, 'no_recall': 0.9424828899061778, 'yes_precision': 0.7108021877848678, 'yes_recall': 0.4892549019607843}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8380393122121031, 'no_precision': 0.8652301255230126, 'no_recall': 0.9372280638143582, 'yes_precision': 0.6948667107292356, 'yes_recall': 0.4947450980392157}
+
+	Fold 2:
+	Best parameters: {'alpha': 0.01, 'loss': 'log_loss', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8100847427827983, 'no_precision': 0.8082815275310835, 'no_recall': 0.9900285545936636, 'yes_precision': 0.8445229681978799, 'yes_recall': 0.1874215809284818}
+
+	Fold 3:
+	Best parameters: {'alpha': 0.01, 'loss': 'log_loss', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.7917296670065754, 'no_precision': 0.8881300500192382, 'no_recall': 0.8369668676063998, 'yes_precision': 0.5296194586112201, 'yes_recall': 0.6351944792973652}
+
+	Fold 4:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.48336732540966315, 'no_precision': 0.9725605846903449, 'no_recall': 0.34378824275937087, 'yes_precision': 0.29851252483162943, 'yes_recall': 0.9664313725490196}
+
+	Fold 5:
+	Best parameters: {'alpha': 0.01, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.7918278359940925, 'no_precision': 0.7892699709708634, 'no_recall': 0.9981870099261206, 'yes_precision': 0.9252336448598131, 'yes_recall': 0.07764705882352942}
+
+Identifier: mean-mode_disc-month-lat-long
+RandomForest, Fold 1: 85.07%
+RandomForest, Fold 2: 85.19%
+RandomForest, Fold 3: 85.05%
+RandomForest, Fold 4: 84.95%
+RandomForest, Fold 5: 85.10%
+KNN, Fold 1: 82.10%
+KNN, Fold 2: 82.10%
+KNN, Fold 3: 81.92%
+KNN, Fold 4: 81.55%
+KNN, Fold 5: 82.42%
+DecisionTree, Fold 1: 84.34%
+DecisionTree, Fold 2: 84.11%
+DecisionTree, Fold 3: 83.89%
+DecisionTree, Fold 4: 83.71%
+DecisionTree, Fold 5: 84.09%
+SGD, Fold 1: 83.80%
+SGD, Fold 2: 81.01%
+SGD, Fold 3: 79.17%
+SGD, Fold 4: 48.34%
+SGD, Fold 5: 79.18%
+
+
+
+Running pipeline for 'mean-mode_disc-month+loc'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 10, 'n_estimators': 50}
+	Tuning Set Score: {'accuracy': 0.8488695101796828, 'no_precision': 0.8598395851899863, 'no_recall': 0.9620195794053662, 'yes_precision': 0.7767119637623234, 'yes_recall': 0.45725490196078433}
+
+	Fold 2:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8479201097084988, 'no_precision': 0.8593889294108112, 'no_recall': 0.961247337170829, 'yes_precision': 0.7726668439244881, 'yes_recall': 0.455771643663739}
+
+	Fold 3:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 10, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8497134217096242, 'no_precision': 0.8596207496057898, 'no_recall': 0.9636495490187191, 'yes_precision': 0.7835941716135996, 'yes_recall': 0.45545796737766625}
+
+	Fold 4:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 10, 'n_estimators': 50}
+	Tuning Set Score: {'accuracy': 0.847457627118644, 'no_precision': 0.8574886047355895, 'no_recall': 0.9635135747631782, 'yes_precision': 0.7792706333973128, 'yes_recall': 0.44580392156862747}
+
+	Fold 5:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 10, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8506224066390041, 'no_precision': 0.8623438961884229, 'no_recall': 0.9608394144042062, 'yes_precision': 0.775875486381323, 'yes_recall': 0.4691764705882353}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8408171876648265, 'no_precision': 0.8535828057582967, 'no_recall': 0.9593908629441624, 'yes_precision': 0.7538461538461538, 'yes_recall': 0.4304313725490196}
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8413446323710397, 'no_precision': 0.8550677726077281, 'no_recall': 0.9578479807823053, 'yes_precision': 0.7502685284640171, 'yes_recall': 0.43820577164366376}
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.839938113154471, 'no_precision': 0.8535147575402754, 'no_recall': 0.9581199292933871, 'yes_precision': 0.7483660130718954, 'yes_recall': 0.43099121706398996}
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8407060974752092, 'no_precision': 0.8535021573450542, 'no_recall': 0.9593436975932557, 'yes_precision': 0.7535037098103875, 'yes_recall': 0.43011764705882355}
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8431324284408186, 'no_precision': 0.8563157894736843, 'no_recall': 0.9586638263155509, 'yes_precision': 0.7560192616372392, 'yes_recall': 0.44329411764705884}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8414852842926966, 'no_precision': 0.8579934747145188, 'no_recall': 0.9534989122552574, 'yes_precision': 0.73819852003062, 'yes_recall': 0.4538039215686275}
+
+	Fold 2:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.84043039488027, 'no_precision': 0.8672310464775156, 'no_recall': 0.9379050899696324, 'yes_precision': 0.7007426823940586, 'yes_recall': 0.5031367628607277}
+
+	Fold 3:
+	Best parameters: {'criterion': 'gini', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.83817996413376, 'no_precision': 0.8598870522280391, 'no_recall': 0.9454743235280787, 'yes_precision': 0.7122009569377991, 'yes_recall': 0.46690715181932246}
+
+	Fold 4:
+	Best parameters: {'criterion': 'gini', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8359589281946691, 'no_precision': 0.8604757168904359, 'no_recall': 0.9411684721026152, 'yes_precision': 0.6985601486298189, 'yes_recall': 0.47184313725490196}
+
+	Fold 5:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 10}
+	Tuning Set Score: {'accuracy': 0.841092903861031, 'no_precision': 0.8640438247011952, 'no_recall': 0.9436613334541993, 'yes_precision': 0.713726393367112, 'yes_recall': 0.48611764705882354}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8405358838215127, 'no_precision': 0.8506501300260052, 'no_recall': 0.9636511965192168, 'yes_precision': 0.7671312427409989, 'yes_recall': 0.4144313725490196}
+
+	Fold 2:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8423291958226379, 'no_precision': 0.8624685554043465, 'no_recall': 0.9479218601278158, 'yes_precision': 0.7257756563245823, 'yes_recall': 0.47694479297365117}
+
+	Fold 3:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8397622982523999, 'no_precision': 0.852772851845881, 'no_recall': 0.9590264243303268, 'yes_precision': 0.7507582023711056, 'yes_recall': 0.4270702634880803}
+
+	Fold 4:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8392643645826008, 'no_precision': 0.8602438421616279, 'no_recall': 0.9466074423242533, 'yes_precision': 0.7168269230769231, 'yes_recall': 0.4677647058823529}
+
+	Fold 5:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8401786342218159, 'no_precision': 0.854902755267423, 'no_recall': 0.9563069392195078, 'yes_precision': 0.7434805747738159, 'yes_recall': 0.4382745098039216}
+
+Identifier: mean-mode_disc-month+loc
+RandomForest, Fold 1: 84.89%
+RandomForest, Fold 2: 84.79%
+RandomForest, Fold 3: 84.97%
+RandomForest, Fold 4: 84.75%
+RandomForest, Fold 5: 85.06%
+KNN, Fold 1: 84.08%
+KNN, Fold 2: 84.13%
+KNN, Fold 3: 83.99%
+KNN, Fold 4: 84.07%
+KNN, Fold 5: 84.31%
+DecisionTree, Fold 1: 84.15%
+DecisionTree, Fold 2: 84.04%
+DecisionTree, Fold 3: 83.82%
+DecisionTree, Fold 4: 83.60%
+DecisionTree, Fold 5: 84.11%
+SGD, Fold 1: 84.05%
+SGD, Fold 2: 84.23%
+SGD, Fold 3: 83.98%
+SGD, Fold 4: 83.93%
+SGD, Fold 5: 84.02%
+
+
+
+Running pipeline for 'mean-mode_month-circ-lat-long'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8499595625725237, 'no_precision': 0.8595498808032648, 'no_recall': 0.9641497461928934, 'yes_precision': 0.7856368563685637, 'yes_recall': 0.4547450980392157}
+
+	Fold 2:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 10, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.850662822180808, 'no_precision': 0.8609985410925596, 'no_recall': 0.9629696777410144, 'yes_precision': 0.7828859952165825, 'yes_recall': 0.46204516938519447}
+
+	Fold 3:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8514364077499209, 'no_precision': 0.8608301642527713, 'no_recall': 0.9644200698001179, 'yes_precision': 0.7890352055898951, 'yes_recall': 0.4604767879548306}
+
+	Fold 4:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 2, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8485477178423236, 'no_precision': 0.858678086619263, 'no_recall': 0.9633322757557903, 'yes_precision': 0.7805208898534998, 'yes_recall': 0.45129411764705885}
+
+	Fold 5:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 2, 'n_estimators': 50}
+	Tuning Set Score: {'accuracy': 0.8526267670018989, 'no_precision': 0.8633997559983734, 'no_recall': 0.9622898064633096, 'yes_precision': 0.7837837837837838, 'yes_recall': 0.4730980392156863}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8387074088399733, 'no_precision': 0.8507043384034996, 'no_recall': 0.9607052211747643, 'yes_precision': 0.7538330494037478, 'yes_recall': 0.4164705882352941}
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8391996905657724, 'no_precision': 0.8513459220570511, 'no_recall': 0.9604314916375832, 'yes_precision': 0.7540152155536771, 'yes_recall': 0.41969887076537016}
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8396919722915714, 'no_precision': 0.8514012687705774, 'no_recall': 0.9611113629152881, 'yes_precision': 0.7571469006510048, 'yes_recall': 0.41954203262233375}
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8384555875940642, 'no_precision': 0.8507972207719185, 'no_recall': 0.9601595431265014, 'yes_precision': 0.7516247527550155, 'yes_recall': 0.4172549019607843}
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8403544553062803, 'no_precision': 0.8531581280986739, 'no_recall': 0.9593436975932557, 'yes_precision': 0.7528244695508405, 'yes_recall': 0.42854901960784314}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8438060410000352, 'no_precision': 0.8634601105519346, 'no_recall': 0.9486947063089195, 'yes_precision': 0.7302835358589469, 'yes_recall': 0.4807843137254902}
+
+	Fold 2:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8411336544885545, 'no_precision': 0.863657090743274, 'no_recall': 0.9442958799800572, 'yes_precision': 0.7152455977757183, 'yes_recall': 0.48415934755332496}
+
+	Fold 3:
+	Best parameters: {'criterion': 'gini', 'max_depth': 10, 'min_samples_split': 10}
+	Tuning Set Score: {'accuracy': 0.8402194169977847, 'no_precision': 0.8620076869033352, 'no_recall': 0.9453836740243847, 'yes_precision': 0.7159358793022159, 'yes_recall': 0.47631744040150564}
+
+	Fold 4:
+	Best parameters: {'criterion': 'gini', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8371896757859203, 'no_precision': 0.8589843910876818, 'no_recall': 0.9453383492725377, 'yes_precision': 0.7098869376954534, 'yes_recall': 0.4629019607843137}
+
+	Fold 5:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.839510514100851, 'no_precision': 0.8643651355515762, 'no_recall': 0.9407605493359924, 'yes_precision': 0.704632768361582, 'yes_recall': 0.4890980392156863}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8434544111958929, 'no_precision': 0.8668860928255979, 'no_recall': 0.9430293691080494, 'yes_precision': 0.7167004732927654, 'yes_recall': 0.4988235294117647}
+
+	Fold 2:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8438763669608637, 'no_precision': 0.8591985650809181, 'no_recall': 0.9553097946788741, 'yes_precision': 0.7476970317297851, 'yes_recall': 0.4582810539523212}
+
+	Fold 3:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8431731073525792, 'no_precision': 0.857537474103262, 'no_recall': 0.9568055114898246, 'yes_precision': 0.750654107796965, 'yes_recall': 0.44996863237139273}
+
+	Fold 4:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8413390533792813, 'no_precision': 0.8622198373715276, 'no_recall': 0.9467887413316413, 'yes_precision': 0.7212063642840181, 'yes_recall': 0.4763921568627451}
+
+	Fold 5:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.842077501934032, 'no_precision': 0.8638095238095238, 'no_recall': 0.9455196482799256, 'yes_precision': 0.7196828358208955, 'yes_recall': 0.484078431372549}
+
+Identifier: mean-mode_month-circ-lat-long
+RandomForest, Fold 1: 85.00%
+RandomForest, Fold 2: 85.07%
+RandomForest, Fold 3: 85.14%
+RandomForest, Fold 4: 84.85%
+RandomForest, Fold 5: 85.26%
+KNN, Fold 1: 83.87%
+KNN, Fold 2: 83.92%
+KNN, Fold 3: 83.97%
+KNN, Fold 4: 83.85%
+KNN, Fold 5: 84.04%
+DecisionTree, Fold 1: 84.38%
+DecisionTree, Fold 2: 84.11%
+DecisionTree, Fold 3: 84.02%
+DecisionTree, Fold 4: 83.72%
+DecisionTree, Fold 5: 83.95%
+SGD, Fold 1: 84.35%
+SGD, Fold 2: 84.39%
+SGD, Fold 3: 84.32%
+SGD, Fold 4: 84.13%
+SGD, Fold 5: 84.21%
+
+
+
+Running pipeline for 'mean-mode_month-circ-lat-long-wind-circ'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8505221702591511, 'no_precision': 0.8613917630350983, 'no_recall': 0.9621555474981871, 'yes_precision': 0.7799156562994202, 'yes_recall': 0.46415686274509804}
+
+	Fold 2:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8516473856324062, 'no_precision': 0.861595201426603, 'no_recall': 0.9635588995150252, 'yes_precision': 0.7864541832669323, 'yes_recall': 0.46439774153074026}
+
+	Fold 3:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 50, 'n_estimators': 50}
+	Tuning Set Score: {'accuracy': 0.8510496149653645, 'no_precision': 0.8608850560751448, 'no_recall': 0.9637401985224131, 'yes_precision': 0.786096256684492, 'yes_recall': 0.4611041405269762}
+
+	Fold 4:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8483367325409663, 'no_precision': 0.8582384758214257, 'no_recall': 0.9636948737705661, 'yes_precision': 0.7813864628820961, 'yes_recall': 0.44909803921568625}
+
+	Fold 5:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 10, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.851923482664041, 'no_precision': 0.8629340489550297, 'no_recall': 0.9619272084485337, 'yes_precision': 0.7814776274713839, 'yes_recall': 0.4712156862745098}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8272442772249375, 'no_precision': 0.8389391723647287, 'no_recall': 0.9620195794053662, 'yes_precision': 0.7329509241555131, 'yes_recall': 0.3607843137254902}
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8295650339322761, 'no_precision': 0.84088389038492, 'no_recall': 0.9624257807188505, 'yes_precision': 0.7398807656102918, 'yes_recall': 0.36982434127979924}
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8299869896972467, 'no_precision': 0.8409594680177327, 'no_recall': 0.9629696777410144, 'yes_precision': 0.7426771653543307, 'yes_recall': 0.36982434127979924}
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8273085308390182, 'no_precision': 0.8392673471002453, 'no_recall': 0.9615646104337578, 'yes_precision': 0.7316455696202532, 'yes_recall': 0.3626666666666667}
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8282579646951262, 'no_precision': 0.8411103609864581, 'no_recall': 0.9599782441191135, 'yes_precision': 0.7288916180534234, 'yes_recall': 0.37239215686274507}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8431027813917508, 'no_precision': 0.862389854237009, 'no_recall': 0.949238578680203, 'yes_precision': 0.7303154346255719, 'yes_recall': 0.4757647058823529}
+
+	Fold 2:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8416259362143536, 'no_precision': 0.8640982042881433, 'no_recall': 0.9443865294837511, 'yes_precision': 0.7163661581137309, 'yes_recall': 0.4860414052697616}
+
+	Fold 3:
+	Best parameters: {'criterion': 'gini', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8394458314286719, 'no_precision': 0.8612544906470662, 'no_recall': 0.9453383492725377, 'yes_precision': 0.7143533870203695, 'yes_recall': 0.4730238393977415}
+
+	Fold 4:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 10}
+	Tuning Set Score: {'accuracy': 0.8383149307264928, 'no_precision': 0.8605044792139702, 'no_recall': 0.9447491274985269, 'yes_precision': 0.7107947805456702, 'yes_recall': 0.4699607843137255}
+
+	Fold 5:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8401083057880301, 'no_precision': 0.8638856573043044, 'no_recall': 0.9423922404024838, 'yes_precision': 0.7091533180778032, 'yes_recall': 0.48611764705882354}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8425050107247091, 'no_precision': 0.8607179487179487, 'no_recall': 0.9508701957940536, 'yes_precision': 0.7332677165354331, 'yes_recall': 0.4674509803921569}
+
+	Fold 2:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8438763669608637, 'no_precision': 0.8624789172734378, 'no_recall': 0.950278747223859, 'yes_precision': 0.7343825665859565, 'yes_recall': 0.4756900878293601}
+
+	Fold 3:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8415556102535251, 'no_precision': 0.8522531198587536, 'no_recall': 0.9626524044780855, 'yes_precision': 0.7657760090960773, 'yes_recall': 0.42252195734002507}
+
+	Fold 4:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8368731978338843, 'no_precision': 0.8468705207835643, 'no_recall': 0.964057471785342, 'yes_precision': 0.7612883804936785, 'yes_recall': 0.3967058823529412}
+
+	Fold 5:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.842358815669175, 'no_precision': 0.8584536334719843, 'no_recall': 0.9541313511308526, 'yes_precision': 0.7415730337078652, 'yes_recall': 0.4555294117647059}
+
+Identifier: mean-mode_month-circ-lat-long-wind-circ
+RandomForest, Fold 1: 85.05%
+RandomForest, Fold 2: 85.16%
+RandomForest, Fold 3: 85.10%
+RandomForest, Fold 4: 84.83%
+RandomForest, Fold 5: 85.19%
+KNN, Fold 1: 82.72%
+KNN, Fold 2: 82.96%
+KNN, Fold 3: 83.00%
+KNN, Fold 4: 82.73%
+KNN, Fold 5: 82.83%
+DecisionTree, Fold 1: 84.31%
+DecisionTree, Fold 2: 84.16%
+DecisionTree, Fold 3: 83.94%
+DecisionTree, Fold 4: 83.83%
+DecisionTree, Fold 5: 84.01%
+SGD, Fold 1: 84.25%
+SGD, Fold 2: 84.39%
+SGD, Fold 3: 84.16%
+SGD, Fold 4: 83.69%
+SGD, Fold 5: 84.24%
+
+
+
+Running pipeline for 'hybrid_drop-loc+date'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 20, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8509441260241218, 'no_precision': 0.8670263147057612, 'no_recall': 0.9542240754169689, 'yes_precision': 0.7569778633301251, 'yes_recall': 0.49349019607843136}
+
+	Fold 2:
+	Best parameters: {'max_depth': 20, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8508386370828791, 'no_precision': 0.866792903305479, 'no_recall': 0.9544032996419345, 'yes_precision': 0.7573564881813797, 'yes_recall': 0.49247176913425345}
+
+	Fold 3:
+	Best parameters: {'max_depth': None, 'min_samples_split': 50, 'n_estimators': 50}
+	Tuning Set Score: {'accuracy': 0.8503111923766659, 'no_precision': 0.8667106021912843, 'no_recall': 0.9537234283642297, 'yes_precision': 0.7546262917567892, 'yes_recall': 0.49247176913425345}
+
+	Fold 4:
+	Best parameters: {'max_depth': None, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8483367325409663, 'no_precision': 0.8644464520367937, 'no_recall': 0.9541313511308526, 'yes_precision': 0.7523250122369065, 'yes_recall': 0.4821960784313726}
+
+	Fold 5:
+	Best parameters: {'max_depth': 20, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.851642168928898, 'no_precision': 0.8682212133718531, 'no_recall': 0.9534968046049948, 'yes_precision': 0.7561787072243346, 'yes_recall': 0.49913725490196076}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8415556102535251, 'no_precision': 0.8562616670724779, 'no_recall': 0.956308919506889, 'yes_precision': 0.7461153542270214, 'yes_recall': 0.4443921568627451}
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8449312563732903, 'no_precision': 0.8586695924255354, 'no_recall': 0.9577573312786113, 'yes_precision': 0.7566579634464752, 'yes_recall': 0.4545169385194479}
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.840746861703998, 'no_precision': 0.8554573467401881, 'no_recall': 0.9563069392195078, 'yes_precision': 0.7446357615894039, 'yes_recall': 0.4408720200752823}
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8392292003657078, 'no_precision': 0.8539398599700514, 'no_recall': 0.9563522639713548, 'yes_precision': 0.7417538213998391, 'yes_recall': 0.4338823529411765}
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8403896195231733, 'no_precision': 0.8560920100788426, 'no_recall': 0.9547658976567104, 'yes_precision': 0.7395615866388309, 'yes_recall': 0.44454901960784315}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8380393122121031, 'no_precision': 0.8616889036214469, 'no_recall': 0.9425308194343728, 'yes_precision': 0.705458768873403, 'yes_recall': 0.4763921568627451}
+
+	Fold 2:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.838355779035831, 'no_precision': 0.8632393311704517, 'no_recall': 0.9406698998322984, 'yes_precision': 0.702297020695929, 'yes_recall': 0.48431618569636137}
+
+	Fold 3:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.839305179507015, 'no_precision': 0.8606655395653787, 'no_recall': 0.9460182205502425, 'yes_precision': 0.7156160458452722, 'yes_recall': 0.4700439146800502}
+
+	Fold 4:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8359237639777762, 'no_precision': 0.8590712074303406, 'no_recall': 0.9432534106875765, 'yes_precision': 0.7028245905530501, 'yes_recall': 0.46447058823529414}
+
+	Fold 5:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.839826992052887, 'no_precision': 0.8692424498059727, 'no_recall': 0.9340524860626388, 'yes_precision': 0.6923890063424947, 'yes_recall': 0.5137254901960784}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8406062097823411, 'no_precision': 0.8556705214039358, 'no_recall': 0.9557650471356055, 'yes_precision': 0.742751713231418, 'yes_recall': 0.4420392156862745}
+
+	Fold 2:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8417314251555962, 'no_precision': 0.8551897095704231, 'no_recall': 0.9582559035489281, 'yes_precision': 0.7522195318805488, 'yes_recall': 0.4385194479297365}
+
+	Fold 3:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8428566405288512, 'no_precision': 0.8603555628379486, 'no_recall': 0.9519557630421973, 'yes_precision': 0.7367767568909859, 'yes_recall': 0.4653387703889586}
+
+	Fold 4:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8400379773542443, 'no_precision': 0.8605187319884726, 'no_recall': 0.947377963105652, 'yes_precision': 0.720106075216972, 'yes_recall': 0.4685490196078431}
+
+	Fold 5:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.840143470004923, 'no_precision': 0.8611008039579469, 'no_recall': 0.9466527670761002, 'yes_precision': 0.7186229978484341, 'yes_recall': 0.47152941176470586}
+
+Identifier: hybrid_drop-loc+date
+RandomForest, Fold 1: 85.09%
+RandomForest, Fold 2: 85.08%
+RandomForest, Fold 3: 85.03%
+RandomForest, Fold 4: 84.83%
+RandomForest, Fold 5: 85.16%
+KNN, Fold 1: 84.16%
+KNN, Fold 2: 84.49%
+KNN, Fold 3: 84.07%
+KNN, Fold 4: 83.92%
+KNN, Fold 5: 84.04%
+DecisionTree, Fold 1: 83.80%
+DecisionTree, Fold 2: 83.84%
+DecisionTree, Fold 3: 83.93%
+DecisionTree, Fold 4: 83.59%
+DecisionTree, Fold 5: 83.98%
+SGD, Fold 1: 84.06%
+SGD, Fold 2: 84.17%
+SGD, Fold 3: 84.29%
+SGD, Fold 4: 84.00%
+SGD, Fold 5: 84.01%
+
+
+
+Running pipeline for 'hybrid_drop-loc-(month-disc)'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': None, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8502057034354232, 'no_precision': 0.8663374485596708, 'no_recall': 0.9541334300217549, 'yes_precision': 0.7554964967383426, 'yes_recall': 0.4905098039215686}
+
+	Fold 2:
+	Best parameters: {'max_depth': None, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8515067337107494, 'no_precision': 0.867108403983867, 'no_recall': 0.9549471966640982, 'yes_precision': 0.7599613619898575, 'yes_recall': 0.49356963613550814}
+
+	Fold 3:
+	Best parameters: {'max_depth': 20, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8508738000632934, 'no_precision': 0.8661653517422748, 'no_recall': 0.9554004441825681, 'yes_precision': 0.760175481355106, 'yes_recall': 0.4891781681304893}
+
+	Fold 4:
+	Best parameters: {'max_depth': None, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8486532104930024, 'no_precision': 0.8647360854384883, 'no_recall': 0.9541766758826995, 'yes_precision': 0.7529929147324701, 'yes_recall': 0.48345098039215684}
+
+	Fold 5:
+	Best parameters: {'max_depth': None, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8513608551937548, 'no_precision': 0.8675403890537422, 'no_recall': 0.9540860263790055, 'yes_precision': 0.7573071394345952, 'yes_recall': 0.495843137254902}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8388480607616302, 'no_precision': 0.8540814259671865, 'no_recall': 0.9555384336475707, 'yes_precision': 0.7386787426744805, 'yes_recall': 0.43498039215686274}
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8439818559021063, 'no_precision': 0.8578447295760923, 'no_recall': 0.9575760322712233, 'yes_precision': 0.7543951718709, 'yes_recall': 0.450909661229611}
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.840254579978199, 'no_precision': 0.8542829410337297, 'no_recall': 0.9573947332638354, 'yes_precision': 0.7468354430379747, 'yes_recall': 0.4349121706398996}
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8392995287994937, 'no_precision': 0.8541523261934648, 'no_recall': 0.9561256402121199, 'yes_precision': 0.7412456562416466, 'yes_recall': 0.43498039215686274}
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8415500386806386, 'no_precision': 0.8559380448445039, 'no_recall': 0.9568055114898246, 'yes_precision': 0.7475496688741722, 'yes_recall': 0.44266666666666665}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8390942016245297, 'no_precision': 0.8648806543148055, 'no_recall': 0.9393582306018854, 'yes_precision': 0.7010055865921788, 'yes_recall': 0.49207843137254903}
+
+	Fold 2:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8392348535461865, 'no_precision': 0.8633813936095068, 'no_recall': 0.941803018628473, 'yes_precision': 0.7063129002744739, 'yes_recall': 0.48431618569636137}
+
+	Fold 3:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 2}
+	Tuning Set Score: {'accuracy': 0.8382151271141742, 'no_precision': 0.8615021530308049, 'no_recall': 0.9430721116801886, 'yes_precision': 0.7070212269652437, 'yes_recall': 0.4753764115432873}
+
+	Fold 4:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8364160630142766, 'no_precision': 0.8589748876334996, 'no_recall': 0.9441599057245161, 'yes_precision': 0.7057559111535706, 'yes_recall': 0.46352941176470586}
+
+	Fold 5:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8403544553062803, 'no_precision': 0.8685793614067562, 'no_recall': 0.9358201513846711, 'yes_precision': 0.696593100492822, 'yes_recall': 0.5099607843137255}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8401139280565421, 'no_precision': 0.8485692681179607, 'no_recall': 0.9663705583756346, 'yes_precision': 0.7759661835748792, 'yes_recall': 0.4031372549019608}
+
+	Fold 2:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8422588698618095, 'no_precision': 0.860701826390314, 'no_recall': 0.9505053709830938, 'yes_precision': 0.7319587628865979, 'yes_recall': 0.4676913425345044}
+
+	Fold 3:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8405358838215127, 'no_precision': 0.85307388606881, 'no_recall': 0.9597516203598785, 'yes_precision': 0.7544926734863147, 'yes_recall': 0.42801129234629864}
+
+	Fold 4:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8387369013292074, 'no_precision': 0.85056364584587, 'no_recall': 0.9609753886597471, 'yes_precision': 0.7547707205924238, 'yes_recall': 0.41568627450980394}
+
+	Fold 5:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8390533792812435, 'no_precision': 0.8545130159759955, 'no_recall': 0.9551738204233332, 'yes_precision': 0.738082627118644, 'yes_recall': 0.4371764705882353}
+
+Identifier: hybrid_drop-loc-(month-disc)
+RandomForest, Fold 1: 85.02%
+RandomForest, Fold 2: 85.15%
+RandomForest, Fold 3: 85.09%
+RandomForest, Fold 4: 84.87%
+RandomForest, Fold 5: 85.14%
+KNN, Fold 1: 83.88%
+KNN, Fold 2: 84.40%
+KNN, Fold 3: 84.03%
+KNN, Fold 4: 83.93%
+KNN, Fold 5: 84.16%
+DecisionTree, Fold 1: 83.91%
+DecisionTree, Fold 2: 83.92%
+DecisionTree, Fold 3: 83.82%
+DecisionTree, Fold 4: 83.64%
+DecisionTree, Fold 5: 84.04%
+SGD, Fold 1: 84.01%
+SGD, Fold 2: 84.23%
+SGD, Fold 3: 84.05%
+SGD, Fold 4: 83.87%
+SGD, Fold 5: 83.91%
+
+
+
+Running pipeline for 'hybrid_drop-loc-(month-circ)'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 10, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8479201097084988, 'no_precision': 0.860739415138081, 'no_recall': 0.9591642494561277, 'yes_precision': 0.7660955347871236, 'yes_recall': 0.4629019607843137}
+
+	Fold 2:
+	Best parameters: {'max_depth': None, 'min_samples_split': 50, 'n_estimators': 50}
+	Tuning Set Score: {'accuracy': 0.8517880375540631, 'no_precision': 0.8668502836471266, 'no_recall': 0.955763042197344, 'yes_precision': 0.762703622659859, 'yes_recall': 0.4920012547051443}
+
+	Fold 3:
+	Best parameters: {'max_depth': None, 'min_samples_split': 50, 'n_estimators': 50}
+	Tuning Set Score: {'accuracy': 0.8515770596715777, 'no_precision': 0.8664256962129303, 'no_recall': 0.9560803154602728, 'yes_precision': 0.7632543366723674, 'yes_recall': 0.48996235884567124}
+
+	Fold 4:
+	Best parameters: {'max_depth': None, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8483015683240734, 'no_precision': 0.8639028990855784, 'no_recall': 0.9549018719122513, 'yes_precision': 0.7543816341644038, 'yes_recall': 0.47937254901960785}
+
+	Fold 5:
+	Best parameters: {'max_depth': None, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8511850341092904, 'no_precision': 0.8670289407599523, 'no_recall': 0.9545845986493224, 'yes_precision': 0.7583795514829997, 'yes_recall': 0.49333333333333335}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8369492598192623, 'no_precision': 0.8501788369569586, 'no_recall': 0.958801667875272, 'yes_precision': 0.7443757030371203, 'yes_recall': 0.4152156862745098}
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8388480607616302, 'no_precision': 0.8530742506261614, 'no_recall': 0.9571227847527535, 'yes_precision': 0.7432835820895523, 'yes_recall': 0.4295796737766625}
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8382854530750027, 'no_precision': 0.8518130539887188, 'no_recall': 0.9582559035489281, 'yes_precision': 0.7455098093395965, 'yes_recall': 0.42314930991217065}
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8359237639777762, 'no_precision': 0.8499698249849125, 'no_recall': 0.9575307075193763, 'yes_precision': 0.7384873011442925, 'yes_recall': 0.41505882352941176}
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.838877558196779, 'no_precision': 0.8528521254692988, 'no_recall': 0.9575307075193763, 'yes_precision': 0.7444777747477502, 'yes_recall': 0.42823529411764705}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8388480607616302, 'no_precision': 0.8642633882058762, 'no_recall': 0.939902102973169, 'yes_precision': 0.7016201620162016, 'yes_recall': 0.4890980392156863}
+
+	Fold 2:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8389535497028728, 'no_precision': 0.8627328934810573, 'no_recall': 0.9423469156506368, 'yes_precision': 0.7069124423963133, 'yes_recall': 0.48117942283563364}
+
+	Fold 3:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 2}
+	Tuning Set Score: {'accuracy': 0.8384964309574879, 'no_precision': 0.86056303145381, 'no_recall': 0.9449304265059149, 'yes_precision': 0.7116069309280798, 'yes_recall': 0.4702007528230866}
+
+	Fold 4:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8358534355439904, 'no_precision': 0.8602493476369962, 'no_recall': 0.9413497711100032, 'yes_precision': 0.6987194412107102, 'yes_recall': 0.47074509803921566}
+
+	Fold 5:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.840776425908995, 'no_precision': 0.8678414096916299, 'no_recall': 0.9375424919548565, 'yes_precision': 0.7006300238974582, 'yes_recall': 0.5058823529411764}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8426456626463659, 'no_precision': 0.8587395472159902, 'no_recall': 0.9541334300217549, 'yes_precision': 0.7420998980632009, 'yes_recall': 0.4567843137254902}
+
+	Fold 2:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8435950631175498, 'no_precision': 0.8702964052974563, 'no_recall': 0.9382223632325613, 'yes_precision': 0.7071336484744306, 'yes_recall': 0.5161543287327478}
+
+	Fold 3:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8441928337845915, 'no_precision': 0.8628879558738783, 'no_recall': 0.950142772968318, 'yes_precision': 0.7346200241254524, 'yes_recall': 0.47757214554579674}
+
+	Fold 4:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8404247837400661, 'no_precision': 0.8604335485993995, 'no_recall': 0.9481031591352037, 'yes_precision': 0.722558759389387, 'yes_recall': 0.4677647058823529}
+
+	Fold 5:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.841092903861031, 'no_precision': 0.8653782072642453, 'no_recall': 0.941667044372932, 'yes_precision': 0.7094808126410835, 'yes_recall': 0.49301960784313725}
+
+Identifier: hybrid_drop-loc-(month-circ)
+RandomForest, Fold 1: 84.79%
+RandomForest, Fold 2: 85.18%
+RandomForest, Fold 3: 85.16%
+RandomForest, Fold 4: 84.83%
+RandomForest, Fold 5: 85.12%
+KNN, Fold 1: 83.69%
+KNN, Fold 2: 83.88%
+KNN, Fold 3: 83.83%
+KNN, Fold 4: 83.59%
+KNN, Fold 5: 83.89%
+DecisionTree, Fold 1: 83.88%
+DecisionTree, Fold 2: 83.90%
+DecisionTree, Fold 3: 83.85%
+DecisionTree, Fold 4: 83.59%
+DecisionTree, Fold 5: 84.08%
+SGD, Fold 1: 84.26%
+SGD, Fold 2: 84.36%
+SGD, Fold 3: 84.42%
+SGD, Fold 4: 84.04%
+SGD, Fold 5: 84.11%
+
+
+
+Running pipeline for 'hybrid_drop-date-(lat-long)'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 10, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8502408664158374, 'no_precision': 0.8619932501118205, 'no_recall': 0.9607958665699783, 'yes_precision': 0.7750910036401456, 'yes_recall': 0.4676078431372549}
+
+	Fold 2:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 10, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8523858082211048, 'no_precision': 0.8626527546587633, 'no_recall': 0.9630603272447084, 'yes_precision': 0.7859768907563025, 'yes_recall': 0.46941656210790467}
+
+	Fold 3:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8515067337107494, 'no_precision': 0.8618661257606491, 'no_recall': 0.9629243529891673, 'yes_precision': 0.7841119028767485, 'yes_recall': 0.4659661229611041}
+
+	Fold 4:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 10, 'n_estimators': 50}
+	Tuning Set Score: {'accuracy': 0.8486883747098952, 'no_precision': 0.8603896103896104, 'no_recall': 0.9608847391560531, 'yes_precision': 0.7727751448130595, 'yes_recall': 0.4603921568627451}
+
+	Fold 5:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8512201983261832, 'no_precision': 0.8633844147375286, 'no_recall': 0.9601595431265014, 'yes_precision': 0.7747309072270631, 'yes_recall': 0.47419607843137257}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8441928337845915, 'no_precision': 0.8574498276910602, 'no_recall': 0.9585297316896302, 'yes_precision': 0.7575516693163752, 'yes_recall': 0.4484705882352941}
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8452828861774324, 'no_precision': 0.858610468185325, 'no_recall': 0.958391877804469, 'yes_precision': 0.7591815320041972, 'yes_recall': 0.4538895859473024}
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8446147895495623, 'no_precision': 0.8572238419177195, 'no_recall': 0.9595249966006436, 'yes_precision': 0.7614213197969543, 'yes_recall': 0.44698870765370136}
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 20, 'weights': 'uniform'}
+	Tuning Set Score: {'accuracy': 0.8389478866305647, 'no_precision': 0.8491711603754744, 'no_recall': 0.9635588995150252, 'yes_precision': 0.7637378783426388, 'yes_recall': 0.40768627450980394}
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8440115338631409, 'no_precision': 0.8579667763291499, 'no_recall': 0.9574400580156823, 'yes_precision': 0.7539952842546502, 'yes_recall': 0.45145098039215686}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8427511515876086, 'no_precision': 0.8645254869457107, 'no_recall': 0.9454767947788252, 'yes_precision': 0.7208168948711998, 'yes_recall': 0.4872156862745098}
+
+	Fold 2:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.841063328527726, 'no_precision': 0.8634047313253511, 'no_recall': 0.944567828491139, 'yes_precision': 0.7157136215713622, 'yes_recall': 0.48290464240903386}
+
+	Fold 3:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8428918035092654, 'no_precision': 0.867128489755039, 'no_recall': 0.941803018628473, 'yes_precision': 0.7131367292225201, 'yes_recall': 0.5006273525721455}
+
+	Fold 4:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8396160067515297, 'no_precision': 0.8618508104531922, 'no_recall': 0.94470380274668, 'yes_precision': 0.7132110954395863, 'yes_recall': 0.475921568627451}
+
+	Fold 5:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8416906955482102, 'no_precision': 0.8684177401082532, 'no_recall': 0.9380863889770203, 'yes_precision': 0.7033659066232356, 'yes_recall': 0.508078431372549}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8423995217834663, 'no_precision': 0.8568934719064631, 'no_recall': 0.9566261783901377, 'yes_precision': 0.7486209613869188, 'yes_recall': 0.4470588235294118}
+
+	Fold 2:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8444389746474911, 'no_precision': 0.8651815659807047, 'no_recall': 0.9470606898427231, 'yes_precision': 0.7276119402985075, 'yes_recall': 0.4893350062735257}
+
+	Fold 3:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8433489222546503, 'no_precision': 0.8597874948917041, 'no_recall': 0.9535874541086887, 'yes_precision': 0.7420005039052658, 'yes_recall': 0.4618883312421581}
+
+	Fold 4:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8408467543427808, 'no_precision': 0.8589969293756398, 'no_recall': 0.9509586185015637, 'yes_precision': 0.7303762770994269, 'yes_recall': 0.45976470588235296}
+
+	Fold 5:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8401786342218159, 'no_precision': 0.8580655710898536, 'no_recall': 0.9513665412681865, 'yes_precision': 0.7301307847082495, 'yes_recall': 0.45537254901960783}
+
+Identifier: hybrid_drop-date-(lat-long)
+RandomForest, Fold 1: 85.02%
+RandomForest, Fold 2: 85.24%
+RandomForest, Fold 3: 85.15%
+RandomForest, Fold 4: 84.87%
+RandomForest, Fold 5: 85.12%
+KNN, Fold 1: 84.42%
+KNN, Fold 2: 84.53%
+KNN, Fold 3: 84.46%
+KNN, Fold 4: 83.89%
+KNN, Fold 5: 84.40%
+DecisionTree, Fold 1: 84.28%
+DecisionTree, Fold 2: 84.11%
+DecisionTree, Fold 3: 84.29%
+DecisionTree, Fold 4: 83.96%
+DecisionTree, Fold 5: 84.17%
+SGD, Fold 1: 84.24%
+SGD, Fold 2: 84.44%
+SGD, Fold 3: 84.33%
+SGD, Fold 4: 84.08%
+SGD, Fold 5: 84.02%
+
+
+
+Running pipeline for 'hybrid_disc-month-lat-long'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 10, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8516825486128204, 'no_precision': 0.8626056566970091, 'no_recall': 0.9620649021029731, 'yes_precision': 0.7815191855912295, 'yes_recall': 0.4696470588235294}
+
+	Fold 2:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 2, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8514364077499209, 'no_precision': 0.8621781856574352, 'no_recall': 0.9623351312151566, 'yes_precision': 0.7820613690007868, 'yes_recall': 0.4676913425345044}
+
+	Fold 3:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 2, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8512605928478498, 'no_precision': 0.8619737750172533, 'no_recall': 0.9623804559670036, 'yes_precision': 0.7819232790331057, 'yes_recall': 0.46675031367628605}
+
+	Fold 4:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 10, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8488290315774668, 'no_precision': 0.8597407857432159, 'no_recall': 0.9621085074559217, 'yes_precision': 0.7769477054429029, 'yes_recall': 0.4567843137254902}
+
+	Fold 5:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8514663478444335, 'no_precision': 0.863304957028227, 'no_recall': 0.9606581153968182, 'yes_precision': 0.7766915358888603, 'yes_recall': 0.4735686274509804}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 10, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8224269489081895, 'no_precision': 0.8412080859939034, 'no_recall': 0.9505529369108049, 'yes_precision': 0.6889078984887368, 'yes_recall': 0.37898039215686274}
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 10, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8245367277330427, 'no_precision': 0.8432586754594072, 'no_recall': 0.9505053709830938, 'yes_precision': 0.6941176470588235, 'yes_recall': 0.3886449184441656}
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 10, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8222862969865325, 'no_precision': 0.8416696798039452, 'no_recall': 0.9495535511943072, 'yes_precision': 0.6863021420518602, 'yes_recall': 0.381900878293601}
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 10, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8192910893874393, 'no_precision': 0.8401945806866608, 'no_recall': 0.947241988850111, 'yes_precision': 0.6734006734006734, 'yes_recall': 0.3764705882352941}
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 10, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8250580209578733, 'no_precision': 0.8435740710953836, 'no_recall': 0.9508226442460228, 'yes_precision': 0.696078431372549, 'yes_recall': 0.3898039215686275}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8431379443721649, 'no_precision': 0.8642552663162687, 'no_recall': 0.9464738941261784, 'yes_precision': 0.7238072965388214, 'yes_recall': 0.48549019607843136}
+
+	Fold 2:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8413094693906256, 'no_precision': 0.8627831982801389, 'no_recall': 0.9458822462947015, 'yes_precision': 0.7191249117854622, 'yes_recall': 0.47945420326223337}
+
+	Fold 3:
+	Best parameters: {'criterion': 'gini', 'max_depth': 10, 'min_samples_split': 2}
+	Tuning Set Score: {'accuracy': 0.8419424030380815, 'no_precision': 0.8646023576290885, 'no_recall': 0.9441145809726692, 'yes_precision': 0.7163561076604554, 'yes_recall': 0.4883939774153074}
+
+	Fold 4:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8389830508474576, 'no_precision': 0.8611799702528508, 'no_recall': 0.9447491274985269, 'yes_precision': 0.7120925838450638, 'yes_recall': 0.47294117647058825}
+
+	Fold 5:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8415148744637457, 'no_precision': 0.8683901292596945, 'no_recall': 0.9378597652177855, 'yes_precision': 0.7026030368763557, 'yes_recall': 0.508078431372549}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.01, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8055487183093639, 'no_precision': 0.8914669949805852, 'no_recall': 0.8532451051486585, 'yes_precision': 0.5577106952602103, 'yes_recall': 0.6404705882352941}
+
+	Fold 2:
+	Best parameters: {'alpha': 0.01, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8215830373782482, 'no_precision': 0.8237603384533293, 'no_recall': 0.9796038616688574, 'yes_precision': 0.7956403269754768, 'yes_recall': 0.27478042659974905}
+
+	Fold 3:
+	Best parameters: {'alpha': 0.01, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8117374028622666, 'no_precision': 0.8100345121905963, 'no_recall': 0.9893486833159588, 'yes_precision': 0.8424932975871313, 'yes_recall': 0.19714554579673776}
+
+	Fold 4:
+	Best parameters: {'alpha': 0.01, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.7882410858710176, 'no_precision': 0.7859664135201626, 'no_recall': 0.9991388297149073, 'yes_precision': 0.9514066496163683, 'yes_recall': 0.05835294117647059}
+
+	Fold 5:
+	Best parameters: {'alpha': 0.01, 'loss': 'hinge', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8311062662634503, 'no_precision': 0.849336139896373, 'no_recall': 0.9510039432534106, 'yes_precision': 0.7104981253347616, 'yes_recall': 0.41615686274509806}
+
+Identifier: hybrid_disc-month-lat-long
+RandomForest, Fold 1: 85.17%
+RandomForest, Fold 2: 85.14%
+RandomForest, Fold 3: 85.13%
+RandomForest, Fold 4: 84.88%
+RandomForest, Fold 5: 85.15%
+KNN, Fold 1: 82.24%
+KNN, Fold 2: 82.45%
+KNN, Fold 3: 82.23%
+KNN, Fold 4: 81.93%
+KNN, Fold 5: 82.51%
+DecisionTree, Fold 1: 84.31%
+DecisionTree, Fold 2: 84.13%
+DecisionTree, Fold 3: 84.19%
+DecisionTree, Fold 4: 83.90%
+DecisionTree, Fold 5: 84.15%
+SGD, Fold 1: 80.55%
+SGD, Fold 2: 82.16%
+SGD, Fold 3: 81.17%
+SGD, Fold 4: 78.82%
+SGD, Fold 5: 83.11%
+
+
+
+Running pipeline for 'hybrid_disc-month+loc'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 2, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.849221139983825, 'no_precision': 0.861183355006502, 'no_recall': 0.9604786076867295, 'yes_precision': 0.7723831897676847, 'yes_recall': 0.46415686274509804}
+
+	Fold 2:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 2, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8487991842188544, 'no_precision': 0.860699346139788, 'no_recall': 0.9605674658931243, 'yes_precision': 0.7720125786163522, 'yes_recall': 0.46204516938519447}
+
+	Fold 3:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 2, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.850029888533352, 'no_precision': 0.8606045870816111, 'no_recall': 0.9626070797262385, 'yes_precision': 0.78064344589205, 'yes_recall': 0.4604767879548306}
+
+	Fold 4:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 2, 'n_estimators': 50}
+	Tuning Set Score: {'accuracy': 0.8471059849497151, 'no_precision': 0.8591121021690655, 'no_recall': 0.9604314916375832, 'yes_precision': 0.7686191359660748, 'yes_recall': 0.4549019607843137}
+
+	Fold 5:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8503410929038611, 'no_precision': 0.8625055983062578, 'no_recall': 0.9601595431265014, 'yes_precision': 0.7732783079700799, 'yes_recall': 0.47027450980392155}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8408523506452407, 'no_precision': 0.8548191308570041, 'no_recall': 0.9574873096446701, 'yes_precision': 0.7481879194630873, 'yes_recall': 0.4371764705882353}
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.84201272899891, 'no_precision': 0.8562738259388434, 'no_recall': 0.9569868104972126, 'yes_precision': 0.7490081988891828, 'yes_recall': 0.44416562107904645}
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8403600689194416, 'no_precision': 0.8541001495372429, 'no_recall': 0.9578479807823053, 'yes_precision': 0.7483766233766234, 'yes_recall': 0.4338143036386449}
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.841409381813067, 'no_precision': 0.855165715673182, 'no_recall': 0.9578026560304582, 'yes_precision': 0.7502012342366514, 'yes_recall': 0.43858823529411767}
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 20, 'weights': 'uniform'}
+	Tuning Set Score: {'accuracy': 0.8397214994022083, 'no_precision': 0.8488302578613846, 'no_recall': 0.9653265648370575, 'yes_precision': 0.7714371078577831, 'yes_recall': 0.40501960784313723}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8407820246844122, 'no_precision': 0.8649076077909106, 'no_recall': 0.9418963016678753, 'yes_precision': 0.7093629562457493, 'yes_recall': 0.4908235294117647}
+
+	Fold 2:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 10}
+	Tuning Set Score: {'accuracy': 0.8402194169977847, 'no_precision': 0.8636910940419348, 'no_recall': 0.9428454879209537, 'yes_precision': 0.7103812586127699, 'yes_recall': 0.4851003764115433}
+
+	Fold 3:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.841696262175182, 'no_precision': 0.8645024700070572, 'no_recall': 0.9438879572134342, 'yes_precision': 0.7154022988505747, 'yes_recall': 0.4880803011292346}
+
+	Fold 4:
+	Best parameters: {'criterion': 'gini', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8343765384344891, 'no_precision': 0.8605743257282965, 'no_recall': 0.9385849612473371, 'yes_precision': 0.6902857142857143, 'yes_recall': 0.47372549019607846}
+
+	Fold 5:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 2}
+	Tuning Set Score: {'accuracy': 0.8400379773542443, 'no_precision': 0.8678484415693523, 'no_recall': 0.936409373158682, 'yes_precision': 0.6971070811744386, 'yes_recall': 0.5065098039215686}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8423643588030522, 'no_precision': 0.8591624106230847, 'no_recall': 0.9530456852791879, 'yes_precision': 0.7386478304742684, 'yes_recall': 0.4592941176470588}
+
+	Fold 2:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8417314251555962, 'no_precision': 0.8671600602107375, 'no_recall': 0.9399900285545937, 'yes_precision': 0.707273933230157, 'yes_recall': 0.5017252195734002}
+
+	Fold 3:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8431731073525792, 'no_precision': 0.8647080760783988, 'no_recall': 0.9458369215428546, 'yes_precision': 0.722480260102183, 'yes_recall': 0.48792346298619826}
+
+	Fold 4:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8412335607286026, 'no_precision': 0.8609214315096668, 'no_recall': 0.9486017314055205, 'yes_precision': 0.7252906976744186, 'yes_recall': 0.4696470588235294}
+
+	Fold 5:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8387017371123145, 'no_precision': 0.849911901329489, 'no_recall': 0.9619725332003807, 'yes_precision': 0.757934218118869, 'yes_recall': 0.412078431372549}
+
+Identifier: hybrid_disc-month+loc
+RandomForest, Fold 1: 84.92%
+RandomForest, Fold 2: 84.88%
+RandomForest, Fold 3: 85.00%
+RandomForest, Fold 4: 84.71%
+RandomForest, Fold 5: 85.03%
+KNN, Fold 1: 84.09%
+KNN, Fold 2: 84.20%
+KNN, Fold 3: 84.04%
+KNN, Fold 4: 84.14%
+KNN, Fold 5: 83.97%
+DecisionTree, Fold 1: 84.08%
+DecisionTree, Fold 2: 84.02%
+DecisionTree, Fold 3: 84.17%
+DecisionTree, Fold 4: 83.44%
+DecisionTree, Fold 5: 84.00%
+SGD, Fold 1: 84.24%
+SGD, Fold 2: 84.17%
+SGD, Fold 3: 84.32%
+SGD, Fold 4: 84.12%
+SGD, Fold 5: 83.87%
+
+
+
+Running pipeline for 'hybrid_month-circ-lat-long'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 2, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8511551039066071, 'no_precision': 0.8621684201974246, 'no_recall': 0.9619289340101523, 'yes_precision': 0.7802197802197802, 'yes_recall': 0.4677647058823529}
+
+	Fold 2:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8519638524561342, 'no_precision': 0.8622620835193376, 'no_recall': 0.9630150024928613, 'yes_precision': 0.7851500789889415, 'yes_recall': 0.4676913425345044}
+
+	Fold 3:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 10, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.851612222651992, 'no_precision': 0.8615602836879432, 'no_recall': 0.9635588995150252, 'yes_precision': 0.7863974495217854, 'yes_recall': 0.4642409033877039}
+
+	Fold 4:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 10, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8483367325409663, 'no_precision': 0.8590210355987055, 'no_recall': 0.9624711054706976, 'yes_precision': 0.7772996234534696, 'yes_recall': 0.4533333333333333}
+
+	Fold 5:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8521344679653984, 'no_precision': 0.8637659903853988, 'no_recall': 0.9609753886597471, 'yes_precision': 0.7787769784172662, 'yes_recall': 0.4754509803921569}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8393403424874293, 'no_precision': 0.8519979075288721, 'no_recall': 0.9596174764321972, 'yes_precision': 0.7516722408026756, 'yes_recall': 0.42305882352941176}
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.840571046801927, 'no_precision': 0.853507038276933, 'no_recall': 0.9591170738340208, 'yes_precision': 0.7526055951727921, 'yes_recall': 0.43036386449184444}
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8394458314286719, 'no_precision': 0.8523216946558737, 'no_recall': 0.9592530480895617, 'yes_precision': 0.7508314855875832, 'yes_recall': 0.4248745294855709}
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8389830508474576, 'no_precision': 0.8520741039065647, 'no_recall': 0.9589357748266328, 'yes_precision': 0.7488913525498891, 'yes_recall': 0.42384313725490197}
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8413038891623884, 'no_precision': 0.8548608864445163, 'no_recall': 0.9581199292933871, 'yes_precision': 0.7509433962264151, 'yes_recall': 0.43701960784313726}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8425401737051232, 'no_precision': 0.8641295345370217, 'no_recall': 0.945748730964467, 'yes_precision': 0.7210440456769984, 'yes_recall': 0.48533333333333334}
+
+	Fold 2:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8418369140968388, 'no_precision': 0.8637399047421827, 'no_recall': 0.9452476997688438, 'yes_precision': 0.7186772240335352, 'yes_recall': 0.4840025094102886}
+
+	Fold 3:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8435599001371357, 'no_precision': 0.8680932876368804, 'no_recall': 0.9413950958618501, 'yes_precision': 0.7134943496565478, 'yes_recall': 0.5050188205771644}
+
+	Fold 4:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8398621562697799, 'no_precision': 0.8628808290155441, 'no_recall': 0.9435253591986584, 'yes_precision': 0.7111059587294227, 'yes_recall': 0.4810980392156863}
+
+	Fold 5:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8416203671144243, 'no_precision': 0.8686542095318077, 'no_recall': 0.9376331414585505, 'yes_precision': 0.7023577763357127, 'yes_recall': 0.5093333333333333}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8427863145680228, 'no_precision': 0.8628470073835747, 'no_recall': 0.948060188542422, 'yes_precision': 0.726882745471878, 'yes_recall': 0.47843137254901963}
+
+	Fold 2:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8442279967650058, 'no_precision': 0.8579141801648196, 'no_recall': 0.9578479807823053, 'yes_precision': 0.7556489753021545, 'yes_recall': 0.4510664993726474}
+
+	Fold 3:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8446851155103907, 'no_precision': 0.8623706259241005, 'no_recall': 0.9516838145311154, 'yes_precision': 0.7394280127108287, 'yes_recall': 0.474435382685069}
+
+	Fold 4:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8405654406076377, 'no_precision': 0.8618554147227613, 'no_recall': 0.9461541948057834, 'yes_precision': 0.7182831396727531, 'yes_recall': 0.4751372549019608}
+
+	Fold 5:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8422884872353893, 'no_precision': 0.8679561249267354, 'no_recall': 0.9396727552916648, 'yes_precision': 0.7076010544815465, 'yes_recall': 0.5052549019607843}
+
+Identifier: hybrid_month-circ-lat-long
+RandomForest, Fold 1: 85.12%
+RandomForest, Fold 2: 85.20%
+RandomForest, Fold 3: 85.16%
+RandomForest, Fold 4: 84.83%
+RandomForest, Fold 5: 85.21%
+KNN, Fold 1: 83.93%
+KNN, Fold 2: 84.06%
+KNN, Fold 3: 83.94%
+KNN, Fold 4: 83.90%
+KNN, Fold 5: 84.13%
+DecisionTree, Fold 1: 84.25%
+DecisionTree, Fold 2: 84.18%
+DecisionTree, Fold 3: 84.36%
+DecisionTree, Fold 4: 83.99%
+DecisionTree, Fold 5: 84.16%
+SGD, Fold 1: 84.28%
+SGD, Fold 2: 84.42%
+SGD, Fold 3: 84.47%
+SGD, Fold 4: 84.06%
+SGD, Fold 5: 84.23%
+
+
+
+Running pipeline for 'hybrid_month-circ-lat-long-wind-circ'
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 50, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8507331481416365, 'no_precision': 0.8624842345091338, 'no_recall': 0.9607958665699783, 'yes_precision': 0.7759067357512953, 'yes_recall': 0.46980392156862744}
+
+	Fold 2:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 10, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8516825486128204, 'no_precision': 0.8620116038463099, 'no_recall': 0.9629696777410144, 'yes_precision': 0.7845464135021097, 'yes_recall': 0.4665934755332497}
+
+	Fold 3:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 10, 'n_estimators': 50}
+	Tuning Set Score: {'accuracy': 0.8516473856324062, 'no_precision': 0.8626534428095277, 'no_recall': 0.9619272084485337, 'yes_precision': 0.781078967943706, 'yes_recall': 0.4700439146800502}
+
+	Fold 4:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 10, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8496378085660032, 'no_precision': 0.8601336302895323, 'no_recall': 0.9627430539817794, 'yes_precision': 0.7803900614480364, 'yes_recall': 0.45819607843137256}
+
+	Fold 5:
+	Best parameters: {'max_depth': 10, 'min_samples_split': 10, 'n_estimators': 100}
+	Tuning Set Score: {'accuracy': 0.8528377523032562, 'no_precision': 0.8644406392694064, 'no_recall': 0.9610207134115941, 'yes_precision': 0.7800511508951407, 'yes_recall': 0.47843137254901963}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8303737824818032, 'no_precision': 0.8424984106802289, 'no_recall': 0.961022480058013, 'yes_precision': 0.7370834607153776, 'yes_recall': 0.37819607843137254}
+
+	Fold 2:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8315693238158867, 'no_precision': 0.8439877325048791, 'no_recall': 0.9604314916375832, 'yes_precision': 0.7379951980792316, 'yes_recall': 0.3856649937264743}
+
+	Fold 3:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8321319315025142, 'no_precision': 0.8439501850157164, 'no_recall': 0.9613833114263699, 'yes_precision': 0.7422867513611615, 'yes_recall': 0.38488080301129235}
+
+	Fold 4:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8298051902384134, 'no_precision': 0.8427735541137603, 'no_recall': 0.9596609708561845, 'yes_precision': 0.7315233785822021, 'yes_recall': 0.3803921568627451}
+
+	Fold 5:
+	Best parameters: {'n_neighbors': 20, 'weights': 'distance'}
+	Tuning Set Score: {'accuracy': 0.8310711020465574, 'no_precision': 0.8440103647598166, 'no_recall': 0.9596156461043376, 'yes_precision': 0.7342678198628094, 'yes_recall': 0.38619607843137255}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8419775660184957, 'no_precision': 0.8641601724423811, 'no_recall': 0.9448422770123278, 'yes_precision': 0.7179606025492468, 'yes_recall': 0.48596078431372547}
+
+	Fold 2:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8420830549597383, 'no_precision': 0.863358147229115, 'no_recall': 0.9461995195576304, 'yes_precision': 0.7212960788917586, 'yes_recall': 0.48180677540777916}
+
+	Fold 3:
+	Best parameters: {'criterion': 'gini', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8418369140968388, 'no_precision': 0.8665025247256186, 'no_recall': 0.9411231473507683, 'yes_precision': 0.7097855227882037, 'yes_recall': 0.49827478042659973}
+
+	Fold 4:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8395808425346367, 'no_precision': 0.8636495865020987, 'no_recall': 0.941938992884014, 'yes_precision': 0.7072, 'yes_recall': 0.48533333333333334}
+
+	Fold 5:
+	Best parameters: {'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 50}
+	Tuning Set Score: {'accuracy': 0.8409522469934595, 'no_precision': 0.866730785314042, 'no_recall': 0.9394461315324298, 'yes_precision': 0.7046861184792219, 'yes_recall': 0.500078431372549}
+
+Executing fold 1
+Executing fold 2
+Executing fold 3
+Executing fold 4
+Executing fold 5
+	Fold 1:
+	Best parameters: {'alpha': 0.0001, 'loss': 'log_loss', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8425050107247091, 'no_precision': 0.8648188871831044, 'no_recall': 0.9446609862219, 'yes_precision': 0.7185338865836791, 'yes_recall': 0.4889411764705882}
+
+	Fold 2:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8435599001371357, 'no_precision': 0.853552790044159, 'no_recall': 0.9636948737705661, 'yes_precision': 0.7730235194105979, 'yes_recall': 0.42785445420326224}
+
+	Fold 3:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8438763669608637, 'no_precision': 0.8560633612155009, 'no_recall': 0.9602048678783484, 'yes_precision': 0.7621885157096425, 'yes_recall': 0.4413425345043915}
+
+	Fold 4:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'elasticnet'}
+	Tuning Set Score: {'accuracy': 0.8395456783177438, 'no_precision': 0.8557199772339215, 'no_recall': 0.9540407016271586, 'yes_precision': 0.7359375, 'yes_recall': 0.44329411764705884}
+
+	Fold 5:
+	Best parameters: {'alpha': 0.0001, 'loss': 'hinge', 'penalty': 'l2'}
+	Tuning Set Score: {'accuracy': 0.8389478866305647, 'no_precision': 0.848753241571913, 'no_recall': 0.9642387707927299, 'yes_precision': 0.7660836050993182, 'yes_recall': 0.4053333333333333}
+
+Identifier: hybrid_month-circ-lat-long-wind-circ
+RandomForest, Fold 1: 85.07%
+RandomForest, Fold 2: 85.17%
+RandomForest, Fold 3: 85.16%
+RandomForest, Fold 4: 84.96%
+RandomForest, Fold 5: 85.28%
+KNN, Fold 1: 83.04%
+KNN, Fold 2: 83.16%
+KNN, Fold 3: 83.21%
+KNN, Fold 4: 82.98%
+KNN, Fold 5: 83.11%
+DecisionTree, Fold 1: 84.20%
+DecisionTree, Fold 2: 84.21%
+DecisionTree, Fold 3: 84.18%
+DecisionTree, Fold 4: 83.96%
+DecisionTree, Fold 5: 84.10%
+SGD, Fold 1: 84.25%
+SGD, Fold 2: 84.36%
+SGD, Fold 3: 84.39%
+SGD, Fold 4: 83.95%
+SGD, Fold 5: 83.89%

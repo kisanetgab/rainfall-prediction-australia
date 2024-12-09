@@ -189,10 +189,11 @@ def new_runPipeline(data, identifier=""):
     return runPipeline(data.drop(columns=['RainTomorrow']), data['RainTomorrow'], identifier=identifier)
 
 
-imputations = ['remove', 'reg-class', 'mean-mode', 'hybrid']
+imputations = ['reg-class', 'mean-mode', 'hybrid']
 variations = ['drop-loc+date', 'drop-loc-(month-disc)', 'drop-loc-(month-circ)', 'drop-date-(lat-long)', 
               'disc-month-lat-long', 'disc-month+loc', 'month-circ-lat-long', 'month-circ-lat-long-wind-circ']
-'''variations = ['drop-loc+date', 'drop-loc-(month-disc)', 'drop-loc-(month-circ)', 'drop-date-(lat-long)', 
+'''imputations = ['remove', 'reg-class', 'mean-mode', 'hybrid']
+variations = ['drop-loc+date', 'drop-loc-(month-disc)', 'drop-loc-(month-circ)', 'drop-date-(lat-long)', 
               'disc-month-lat-long', 'disc-month+loc', 'month-circ-lat-long', 'month-circ-lat-long-wind-circ', 
               'split-loc-(drop-date)', 'split-season-(drop-loc)', 'split-loc+season',
               'split-loc-(month-disc)', 'split-loc-(month-circ)', 'split-season-(lat-long)',

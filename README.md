@@ -1,6 +1,7 @@
-# TODO: Put A Project Title Here
+# Optimizing Next-Day Rainfall Predictions in Australia Using Machine Learning Models
 
-Insert a short description of your project here (just a couple of sentences).
+## Abstract
+This project uses ten years of daily weather data from Australia to find the best machine-learning models for predicting whether or not it rains the next day. We compare KNN, Logistic Regression, Decision Trees, and Random Forests performance under a range of preprocessing conditions to understand how data cleaning affects model performance. These conditions include different strategies for handling missing values, altering the feature set, and examining the impact of different representations of time, location, and other discrete features such as wind direction. Through exploring various data preprocessing techniques, we aimed to identify the most accurate model and preprocessing pipeline for our chosen dataset. Ultimately, we found that despite implementing various data processing techniques, there was minimal change in the accuracy of the models.
 
 
 ## Instructions for how to use this repo

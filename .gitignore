@@ -24,3 +24,6 @@ __pycache__/
 .ipynb_checkpoints/
 .venv
 
+paper_grade.txt
+presentation_grade.txt
+code/anaconda_projects/
